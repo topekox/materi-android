@@ -3,9 +3,9 @@
 Cara kerja aplikasi Android dan bagian-bagian penyusunnya.
 
 !!! info "Sedang disusun"
-    Materi bab ini belum tersedia. Berikut topik yang direncanakan.
+    Topik yang bertautan sudah bisa dibaca. Sisanya masih direncanakan.
 
-- Struktur proyek dan Gradle
+- [Struktur proyek dan Gradle](struktur-proyek-dan-gradle.md)
 - Manifest dan resources
 - Dukungan multi-bahasa
 - Activity dan lifecycle

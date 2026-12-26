@@ -29,6 +29,9 @@ Kita memakai proyek [Halo Android](../persiapan/proyek-halo-android.md) dan mena
 
 4. Klik **Finish**, lalu tunggu sampai Gradle sync selesai.
 
+!!! warning "Hapus dulu isi bawaannya"
+    Kolom **Library name** bisa sudah berisi `:app:lib`. Hapus semuanya, lalu ketik `latihan-kotlin`. Kalau `:app:` tertinggal, modulnya dibuat di dalam `app`.
+
 !!! tip "Ingin mencoba tanpa memasang apa pun?"
     Buka [Kotlin Playground](https://play.kotlinlang.org) di browser. Playground cocok untuk contoh tanpa input. Untuk contoh yang memakai `readln`, gunakan Android Studio.
 
@@ -203,6 +206,9 @@ Budi, tahun depan umurmu 21 tahun.
 
 ??? question "Segitiga hijau tidak muncul"
     Pastikan Gradle sync sudah selesai dan nama fungsinya tepat `main`, dengan huruf kecil semua.
+
+??? question "Tombol Run menjalankan latihan, bukan aplikasi"
+    Setelah menjalankan latihan, konfigurasi di samping tombol Run ikut berganti. Klik nama konfigurasi itu, lalu pilih **app**.
 
 ??? question "Yang berjalan malah aplikasi Android"
     Tombol Run di bagian atas masih memakai konfigurasi **app**. Gunakan segitiga hijau di samping `fun main()`.

@@ -39,7 +39,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 ??? abstract "3. Dasar Android"
     Cara kerja aplikasi Android dan bagian-bagian penyusunnya.
 
-    - 3.1 Struktur proyek dan Gradle
+    - 3.1 [Struktur proyek dan Gradle](dasar-android/struktur-proyek-dan-gradle.md)
     - 3.2 Manifest dan resources
     - 3.3 Dukungan multi-bahasa
     - 3.4 Activity dan lifecycle

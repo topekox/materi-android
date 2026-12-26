@@ -31,6 +31,7 @@ Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pen
 - Repo: `https://github.com/topekox/materi-android`. Alamat situs (`site_url`): `https://topekox.github.io/materi-android/`; belum di-deploy.
 - Plugin `glightbox` aktif: semua gambar di artikel bisa diklik untuk diperbesar. Tambahkan `{ .off-glb }` pada gambar yang tidak perlu.
 - `pymdownx.snippets` membaca dari `android/halo-android`, sehingga kode di artikel diambil langsung dari file contoh.
+- Mulai Bab 3, bahas setiap topik secara rinci dan lengkap untuk pemula (permintaan pengguna, 2026-12-26): jelaskan istilah baru, alasan di balik langkah, dan contoh yang bisa langsung dicoba.
 - Setiap artikel yang memuat kode ditutup dengan bagian `## Kode lengkap` sebelum `## Referensi` (permintaan pengguna, 2026-12-26): satu blok `??? example` per file, isinya lewat snippet `--8<--`, lengkap dengan `package` dan `import`.
 
 ## Lingkungan Android (dicek 2026-12-26)
