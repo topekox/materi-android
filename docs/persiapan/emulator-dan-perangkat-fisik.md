@@ -155,7 +155,7 @@ emulator-5554	device
 
 Saat proyek terbuka, bagian atas Android Studio menampilkan nama perangkat, misalnya **Medium Phone API 37.0**. Klik nama itu untuk memilih perangkat lain, lalu klik **Run** untuk memasang dan membuka aplikasi di sana.
 
-Kita akan mempraktikkannya di proyek mini **Halo Android** di akhir bab ini.
+Kita akan mempraktikkannya di proyek mini [**Halo Android**](proyek-halo-android.md) di akhir bab ini.
 
 ## Masalah yang sering muncul
 

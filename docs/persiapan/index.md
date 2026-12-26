@@ -2,9 +2,6 @@
 
 Menyiapkan komputer dan kebiasaan kerja sebelum menulis kode.
 
-!!! info "Sedang disusun"
-    Topik yang bertautan sudah bisa dibaca. Sisanya masih direncanakan.
-
 - [Mengenal Android dan Kotlin](mengenal-android-dan-kotlin.md)
 - [Instalasi Android Studio dan SDK](instalasi-android-studio.md)
 - [Emulator dan perangkat fisik](emulator-dan-perangkat-fisik.md)
@@ -13,4 +10,4 @@ Menyiapkan komputer dan kebiasaan kerja sebelum menulis kode.
 
 ## Proyek mini
 
-**Halo Android**: menjalankan aplikasi pertama di emulator, lalu menyimpannya ke GitHub.
+[**Halo Android**](proyek-halo-android.md): menjalankan aplikasi pertama di emulator, lalu menyimpannya ke GitHub.

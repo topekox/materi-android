@@ -16,7 +16,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 1.3 [Emulator dan perangkat fisik](persiapan/emulator-dan-perangkat-fisik.md)
     - 1.4 [Dasar Git: commit, branch, merge, dan konflik](persiapan/dasar-git.md)
     - 1.5 [Repository di GitHub](persiapan/repository-di-github.md)
-    - Proyek mini: **Halo Android**
+    - Proyek mini: [**Halo Android**](persiapan/proyek-halo-android.md)
 
     [Buka halaman bab](persiapan/index.md)
 
