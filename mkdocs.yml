@@ -55,7 +55,25 @@ theme:
 
 # --- Navigation (EDIT PER SUBJECT) -----------------------------------------
 nav:
-  - Home: index.md
+  - Beranda: index.md
+  - Persiapan dan Git:
+      - persiapan/index.md
+  - Kotlin:
+      - kotlin/index.md
+  - Dasar Android:
+      - dasar-android/index.md
+  - Jetpack Compose:
+      - compose/index.md
+  - Data Lokal:
+      - data-lokal/index.md
+  - REST API dan Firebase:
+      - api-firebase/index.md
+  - Proyek:
+      - proyek/index.md
+  - Rilis:
+      - rilis/index.md
+  - "Pelengkap: Views/XML":
+      - views/index.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

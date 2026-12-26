@@ -1,0 +1,131 @@
+# Belajar Android
+
+Blog materi belajar pengembangan aplikasi Android dalam bahasa Indonesia, dibuat dengan MkDocs + Material for MkDocs. Pembaca utama: pemula.
+
+Contoh kode dijalankan, dan screenshot materi diambil, memakai Android Studio dan emulator di komputer ini.
+
+## Struktur
+
+- `mkdocs.yml`: identitas situs, tema, `nav`, ekstensi Markdown, aset.
+- `docs/`: semua konten yang dipublikasikan. Setiap bab punya folder sendiri; saat ini isinya baru halaman pengantar.
+- `android/`: proyek contoh Android, tidak ikut dipublikasikan. `.gitignore` di dalamnya mengecualikan hasil build, keystore, dan `google-services.json`.
+- `docs/assets/vendor/mermaid/`: Mermaid yang di-vendor; jangan diedit manual.
+- `docs/javascripts/`, `docs/stylesheets/extra.css`: konfigurasi MathJax/Mermaid dan override tema. Warna harus lewat variabel `var(--md-*)`.
+- `.venv/`, `site/`, dan `.shots/` diabaikan git.
+
+## Perintah situs
+
+```bash
+.venv/bin/mkdocs serve            # pratinjau di http://127.0.0.1:8000
+.venv/bin/mkdocs build --strict   # wajib lolos setelah mengubah konten atau konfigurasi
+```
+
+Kalau `.venv` belum ada: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`.
+
+Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pengumuman upstream, bukan error proyek.
+
+## Aturan konfigurasi
+
+- Setiap halaman baru harus didaftarkan di `nav`; kalau tidak, build `--strict` gagal.
+- Link GitHub di navigasi sengaja disembunyikan: `repo_url`, `repo_name`, dan `edit_uri` dijadikan komentar. Jangan diaktifkan tanpa diminta.
+- `site_url` dan link demo di `README.md` masih memakai alamat template lama (`mkdocs-template`). Ganti sebelum deploy, setelah alamat repo baru diketahui.
+- `mkdocs-glightbox` sudah terpasang, tetapi belum diaktifkan di `plugins`.
+- `pymdownx.snippets` membaca dari folder `examples/` di root. Folder itu sudah dihapus; buat lagi kalau snippet dipakai.
+
+## Lingkungan Android (dicek 2026-12-26)
+
+| Komponen | Nilai |
+|---|---|
+| Komputer | Mac Apple Silicon (arm64), RAM 16 GB |
+| Android Studio | 2026.2, di `/Applications` |
+| JDK bawaan Studio (JBR) | OpenJDK 25.0.4.1 |
+| JDK di shell | 21.0.9, lewat SDKMAN |
+| SDK | `~/Library/Android/sdk` |
+| Platform / build-tools | `android-37.0` / `36.0.0` |
+| Emulator / platform-tools | 37.3.10 / 37.0.3 |
+| AVD | `Medium_Phone_API_37.0` (1080x2400, 420 dpi, arm64, Google Play) |
+
+- `ANDROID_HOME` tidak diset, dan `adb`, `emulator`, `gradle`, `kotlinc` tidak ada di `PATH`. Pakai path lengkap atau set variabel per perintah.
+- `cmdline-tools` tidak terpasang, jadi `sdkmanager` dan `avdmanager` tidak tersedia. Tambah komponen SDK lewat SDK Manager di Android Studio.
+- Untuk build, pakai `./gradlew` milik proyek contoh.
+- Proyek contoh Android disimpan di `android/` (disetujui 2026-12-26). Proyek pertama: `android/halo-android` (bab `persiapan`), dibuat dari wizard Android Studio (Empty Activity), package `id.belajarandroid.halo`.
+- Versi library mengikuti template Android Studio. Jangan asal menaikkan Compose: BOM `2026.12.00` membutuhkan compileSdk 37.1+, sedangkan platform yang terpasang 37.0.
+- Kendali layar di Android Studio hanya bisa mengeklik, tidak bisa mengetik. Tulis kode lewat file, buka proyek dengan `open -a "Android Studio" <folder>`, dan minta pengguna mengisi kolom teks kalau perlu. Jendelanya harus berada di desktop yang aktif, bukan di balik aplikasi layar penuh.
+
+### Menjalankan kode dan mengambil screenshot
+
+Build, pemasangan, dan screenshot sudah diuji dengan `halo-android` pada 2026-12-26 (`assembleDebug`, lalu `adb install`).
+
+```bash
+export ANDROID_HOME="$HOME/Library/Android/sdk"
+export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
+export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+
+emulator -avd Medium_Phone_API_37.0      # jalankan di background; tambah -no-window kalau tidak perlu tampil
+adb wait-for-device
+adb shell getprop sys.boot_completed     # siap kalau hasilnya 1
+
+./gradlew installDebug                   # dari folder proyek contoh
+adb shell am start -n <package>/<activity>
+adb exec-out screencap -p > <tujuan>.png
+```
+
+- Screenshot aplikasi: `adb exec-out screencap`. Screenshot antarmuka Android Studio harus diambil dari layar macOS.
+- Kode di artikel harus benar-benar sudah di-build dan dijalankan, dan screenshot harus berasal dari kode itu. Kalau belum diuji, katakan terus terang.
+- Pastikan screenshot tidak memuat akun, email, notifikasi, atau data pribadi lain.
+
+## Referensi kurikulum
+
+Peta topik diambil dari kursus Udemy [Android App Development with Kotlin | Beginner to Advanced](https://www.udemy.com/course/android-app-development-with-kotlin-beginner-to-advanced/) (44 bab, 342 materi, 42 kuis, ±68 jam). Analisis berasal dari judul bab dan sub-bab saja; videonya tidak ditonton.
+
+Kursus ini hanya acuan topik. Tulis penjelasan, contoh kode, dan gambar sendiri; jangan menyalin teks, transkrip, kode, atau screenshot kursus. Jangan mengubah apa pun di Udemy, termasuk centang progres.
+
+| Bab | Topik | Isi ringkas |
+|---|---|---|
+| 1–2 | Pengenalan dan persiapan | Kotlin, JDK/JRE/JVM, instal IDE, proyek pertama |
+| 3–4 | Fundamental dan operator | Input/output, variabel, tipe data, konversi, semua jenis operator |
+| 5–6 | Array dan alur kontrol | Sorting, binary search, multidimensi; if, when, for, while, jump |
+| 7–8 | Fungsi dan OOP | vararg, overloading; class, constructor, enkapsulasi, inheritance, abstract, interface |
+| 9 | Pengenalan Android | Emulator, Gradle, Manifest, resources |
+| 10–12 | UI Views | Layout, widget, toolbar/menu, Toast/Snackbar/Dialog, ListView, RecyclerView, GridView, WebView |
+| 13 | Intent dan lifecycle | Activity, Fragment, Service, Receiver, View Binding |
+| 14–15 | Data lokal dan kompatibilitas | SharedPreferences, multi-bahasa, ukuran dan kepadatan layar |
+| 16–17 | Proyek 1 dan rilis | To-Do List, APK, Google Play |
+| 18–19 | Proyek | Game matematika, kalkulator (tema gelap, simpan data) |
+| 20–21 | Fragment dan kirim data | Backstack, ListFragment, DialogFragment, Activity↔Fragment |
+| 22 | Proyek kuis bendera | Splash, navigasi, database dan DAO, grafik hasil |
+| 23–24 | Fitur perangkat dan notifikasi | SMS, email, telepon, suara ke teks, notifikasi lokal/berulang/push |
+| 25–26 | Room | Aplikasi catatan dan album foto: Entity, DAO, Repository, ViewModel, CRUD, izin |
+| 27–32 | Firebase | Realtime Database, CRUD pengguna, Authentication, push notification, Cloud Storage |
+| 33 | REST API | Retrofit, tampilkan data di RecyclerView |
+| 34 | Proyek game kuis | Login, Google Sign-In, soal, timer, skor |
+| 35–39 | Jetpack Compose | Layout, komponen, dialog, app bar, navigasi, LazyColumn/Row/Grid |
+| 40–42 | Git dan GitHub | Commit, undo/revert, branch, merge, konflik |
+| 43–44 | Penutup | Tips dan materi tambahan |
+
+Temuan:
+
+- Kursus berfokus pada Views/XML; Compose baru muncul di bab 35 dan tanpa proyek khusus.
+- Emulator, Gradle, Manifest, dan resources dibahas dua kali (bab 9 dan 35).
+- Tidak terlihat dari judul: null safety, collections, lambda, data class, coroutines/Flow, dependency injection, testing, serta state dan ViewModel di Compose.
+
+## Kerangka blog (disetujui 2026-12-26)
+
+Urutan bab, masing-masing satu folder di `docs/` dengan `index.md`:
+
+1. Persiapan dan Git: `docs/persiapan/`
+2. Kotlin: `docs/kotlin/`
+3. Dasar Android: `docs/dasar-android/`
+4. Jetpack Compose: `docs/compose/`
+5. Data Lokal: `docs/data-lokal/`
+6. REST API dan Firebase: `docs/api-firebase/`
+7. Proyek: `docs/proyek/`
+8. Rilis: `docs/rilis/`
+9. Pelengkap: Views/XML: `docs/views/`
+
+- Compose adalah jalur UI utama; Views/XML hanya pelengkap.
+- Setiap bab selain Proyek ditutup dengan satu proyek mini (disetujui 2026-12-26): `persiapan` Halo Android; `kotlin` Kalkulator teks; `dasar-android` Pengingat sederhana; `compose` Kalkulator; `data-lokal` Aplikasi catatan; `api-firebase` Buku tamu; `rilis` Rilis kalkulator; `views` Daftar kontak. Bab Proyek khusus untuk aplikasi yang menggabungkan beberapa bab.
+- Proyek mini hanya memakai materi yang sudah dibahas sampai bab itu.
+- Topik yang tidak terlihat di judul kursus tetap dibahas: null safety, collections, lambda, data class, coroutines/Flow, dependency injection, testing, serta state dan ViewModel di Compose.
+- Diambil dari kursus atas persetujuan pengguna: multi-bahasa serta email/telepon lewat Intent (`dasar-android`), dan WebView (`views`).
+- Daftar topik di tiap `index.md` masih rencana dan boleh disesuaikan. Saat artikel ditulis, tautkan topiknya, daftarkan di `nav`, dan hapus kotak "Sedang disusun" kalau sudah tidak berlaku.

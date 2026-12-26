@@ -1,0 +1,16 @@
+# Hasil build dan file lokal
+.gradle/
+.kotlin/
+build/
+.cxx/
+.externalNativeBuild/
+captures/
+local.properties
+.idea/
+*.iml
+
+# Rahasia: jangan pernah di-commit
+*.jks
+*.keystore
+keystore.properties
+google-services.json
