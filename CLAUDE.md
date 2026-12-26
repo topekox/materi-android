@@ -55,6 +55,7 @@ Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pen
 - Proyek contoh Activity dan lifecycle (3.4): `android/siklus-hidup`, package `id.belajarandroid.siklus`.
 - Proyek contoh Intent (3.5): `android/info-toko`, package `id.belajarandroid.toko`.
 - Proyek contoh Izin aplikasi (3.6): `android/hitung-kontak`, package `id.belajarandroid.kontak`.
+- Proyek contoh Service, receiver, dan notifikasi (3.7): `android/timer-teh`, package `id.belajarandroid.timer`.
 - Contoh kode bab Kotlin ada di modul `android/halo-android/latihan-kotlin` (Kotlin/JVM, package `id.belajarandroid.latihan`), satu file per contoh dengan `main()` sendiri. Build: `./gradlew :latihan-kotlin:build`.
 - Versi library mengikuti template Android Studio. Jangan asal menaikkan Compose: BOM `2026.12.00` membutuhkan compileSdk 37.1+, sedangkan platform yang terpasang 37.0.
 - Kendali layar di Android Studio hanya bisa mengeklik, tidak bisa mengetik. Tulis kode lewat file, buka proyek dengan `open -a "Android Studio" <folder>`, dan minta pengguna mengisi kolom teks kalau perlu. Jendelanya harus berada di desktop yang aktif, bukan di balik aplikasi layar penuh.
@@ -80,6 +81,7 @@ adb exec-out screencap -p > <tujuan>.png
 - Screenshot aplikasi: `adb exec-out screencap`. Screenshot antarmuka Android Studio harus diambil dari layar macOS.
 - Kode di artikel harus benar-benar sudah di-build dan dijalankan, dan screenshot harus berasal dari kode itu. Kalau belum diuji, katakan terus terang.
 - Semua screenshot emulator harus utuh (tidak dipotong) dan lengkap dengan gambar HP-nya (permintaan pengguna, 2026-12-26): `swift tools/bingkai.swift <screenshot.png> <hasil.png>`. Bingkainya skin `pixel_8` dari Android SDK, untuk screenshot 1080x2400 atau 2400x1080 (HP diputar ke kiri, `user_rotation 1`). Di artikel pakai `width="270"`, atau `width="572"` untuk posisi mendatar.
+- Uji alur aplikasi dengan mengetuk tombolnya di layar emulator, termasuk tombol **Allow** di dialog izin dan sakelar di Pengaturan (permintaan pengguna, 2026-12-26). Jangan hanya memakai perintah seperti `pm grant`.
 - Pastikan screenshot tidak memuat akun, email, notifikasi, atau data pribadi lain.
 
 ## Referensi kurikulum

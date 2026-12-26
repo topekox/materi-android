@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Timer Teh</string>
+    <string name="siap">Celupkan teh, lalu mulai timer.</string>
+    <string name="sisa_waktu">Sisa %1$d detik</string>
+    <string name="mulai">Mulai 30 detik</string>
+    <string name="batal">Batal</string>
+    <string name="tanpa_notifikasi">Notifikasi belum diizinkan, jadi kamu tidak akan diberi tahu saat teh siap.</string>
+    <string name="channel_berjalan">Timer berjalan</string>
+    <string name="channel_selesai">Teh siap</string>
+    <string name="judul_berjalan">Menyeduh teh</string>
+    <string name="judul_selesai">Teh siap!</string>
+    <string name="isi_selesai">Angkat kantong tehnya sekarang.</string>
+</resources>

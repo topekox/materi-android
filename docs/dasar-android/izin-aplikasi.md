@@ -161,7 +161,7 @@ fun Context.bukaPengaturanAplikasi() {
 }
 ```
 
-Di sana, pengguna memilih **Permissions → Contacts → Allow**.
+Di sana, pengguna memilih **Permissions → Contacts and accounts → Allow**. Di versi Android lain, namanya bisa hanya **Contacts**.
 
 ### Memeriksa lagi saat pengguna kembali
 

@@ -84,6 +84,7 @@ nav:
       - Activity dan Lifecycle: dasar-android/activity-dan-lifecycle.md
       - Intent: dasar-android/intent.md
       - Izin Aplikasi: dasar-android/izin-aplikasi.md
+      - Service, Receiver, dan Notifikasi: dasar-android/service-receiver-notifikasi.md
   - Jetpack Compose:
       - compose/index.md
   - Data Lokal:

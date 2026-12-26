@@ -11,7 +11,7 @@ Cara kerja aplikasi Android dan bagian-bagian penyusunnya.
 - [Activity dan lifecycle](activity-dan-lifecycle.md)
 - [Intent, termasuk membuka aplikasi email dan telepon](intent.md)
 - [Izin aplikasi](izin-aplikasi.md)
-- Service, receiver, dan notifikasi
+- [Service, receiver, dan notifikasi](service-receiver-notifikasi.md)
 
 ## Proyek mini
 
