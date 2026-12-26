@@ -2,9 +2,6 @@
 
 Cara kerja aplikasi Android dan bagian-bagian penyusunnya.
 
-!!! info "Sedang disusun"
-    Topik yang bertautan sudah bisa dibaca. Sisanya masih direncanakan.
-
 - [Struktur proyek dan Gradle](struktur-proyek-dan-gradle.md)
 - [Manifest dan resources](manifest-dan-resources.md)
 - [Dukungan multi-bahasa](dukungan-multi-bahasa.md)
@@ -15,4 +12,4 @@ Cara kerja aplikasi Android dan bagian-bagian penyusunnya.
 
 ## Proyek mini
 
-**Pengingat sederhana**: meminta izin, menampilkan notifikasi, dan membuka aplikasi dari notifikasi itu.
+[**Pengingat sederhana**](proyek-pengingat-sederhana.md): meminta izin, menampilkan notifikasi pada waktunya, dan membuka aplikasi dari notifikasi itu.

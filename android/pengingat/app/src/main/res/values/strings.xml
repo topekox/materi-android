@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Pengingat</string>
+    <string name="judul">Ingatkan saya untuk\u2026</string>
+    <string name="contoh_pesan">Misalnya: minum air</string>
+    <string name="pilih_waktu">Berapa lama lagi?</string>
+    <string name="sepuluh_detik">10 detik</string>
+    <string name="satu_menit">1 menit</string>
+    <string name="satu_jam">1 jam</string>
+    <string name="menunggu">Pengingat sedang menunggu.</string>
+    <string name="batalkan">Batalkan</string>
+    <string name="baru_diingatkan">Kamu baru diingatkan: %1$s</string>
+    <string name="izin_ditolak">Pengingat membutuhkan izin notifikasi. Nyalakan lewat Pengaturan.</string>
+    <string name="buka_pengaturan">Buka Pengaturan</string>
+    <string name="channel_pengingat">Pengingat</string>
+    <string name="judul_notifikasi">Waktunya!</string>
+</resources>
