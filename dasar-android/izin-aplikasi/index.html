@@ -13,7 +13,7 @@
         <link rel="prev" href="../intent/">
       
       
-        <link rel="next" href="../../compose/">
+        <link rel="next" href="../service-receiver-notifikasi/">
       
       
         
@@ -916,6 +916,8 @@
       
         
       
+        
+      
     
     
     
@@ -1379,6 +1381,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../service-receiver-notifikasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service, Receiver, dan Notifikasi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -2242,7 +2272,7 @@
 </span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">    </span><span class="n">startActivity</span><span class="p">(</span><span class="n">Intent</span><span class="p">(</span><span class="n">Settings</span><span class="p">.</span><span class="na">ACTION_APPLICATION_DETAILS_SETTINGS</span><span class="p">,</span><span class="w"> </span><span class="n">alamat</span><span class="p">))</span>
 </span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="p">}</span>
 </span></code></pre></div>
-<p>Di sana, pengguna memilih <strong>Permissions → Contacts → Allow</strong>.</p>
+<p>Di sana, pengguna memilih <strong>Permissions → Contacts and accounts → Allow</strong>. Di versi Android lain, namanya bisa hanya <strong>Contacts</strong>.</p>
 <h3 id="memeriksa-lagi-saat-pengguna-kembali">Memeriksa lagi saat pengguna kembali<a class="headerlink" href="#memeriksa-lagi-saat-pengguna-kembali" title="Permanent link">¶</a></h3>
 <p>Saat pengguna kembali dari Pengaturan, aplikasi harus tahu bahwa izinnya berubah. Kita memakai <code>onResume</code> versi Compose:</p>
 <div class="language-kotlin highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="n">LifecycleResumeEffect</span><span class="p">(</span><span class="kt">Unit</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
@@ -2723,13 +2753,13 @@
         
         
           
-          <a href="../../compose/" class="md-footer__link md-footer__link--next" aria-label="Next: Jetpack Compose">
+          <a href="../service-receiver-notifikasi/" class="md-footer__link md-footer__link--next" aria-label="Next: Service, Receiver, dan Notifikasi">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Jetpack Compose
+                Service, Receiver, dan Notifikasi
               </div>
             </div>
             <div class="md-footer__button md-icon">
