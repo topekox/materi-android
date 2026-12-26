@@ -72,6 +72,7 @@ nav:
       - "Alur Kontrol: if, when, dan Perulangan": kotlin/alur-kontrol.md
       - Fungsi dan Lambda: kotlin/fungsi-dan-lambda.md
       - Null Safety: kotlin/null-safety.md
+      - Array dan Collections: kotlin/array-dan-collections.md
   - Dasar Android:
       - dasar-android/index.md
   - Jetpack Compose:

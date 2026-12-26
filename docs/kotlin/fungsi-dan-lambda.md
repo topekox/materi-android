@@ -215,7 +215,7 @@ Kalau lambda menjadi argumen terakhir, ia boleh ditulis di luar tanda kurung. In
 !!! note "Kamu sudah pernah memakainya"
     Di proyek Halo Android, `setContent { ... }` dan `HaloAndroidTheme { ... }` adalah pemanggilan fungsi dengan trailing lambda. Hampir semua tampilan Compose ditulis seperti ini.
 
-Kalau lambda masih terasa asing, itu wajar. Kita akan memakainya lagi saat membahas collections.
+Kalau lambda masih terasa asing, itu wajar. Kita akan memakainya lagi saat membahas [collections](array-dan-collections.md#mengolah-data-dengan-lambda).
 
 ## Masalah yang sering muncul
 

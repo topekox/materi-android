@@ -29,7 +29,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 2.4 [Alur kontrol: if, when, dan perulangan](kotlin/alur-kontrol.md)
     - 2.5 [Fungsi dan lambda](kotlin/fungsi-dan-lambda.md)
     - 2.6 [Null safety](kotlin/null-safety.md)
-    - 2.7 Array dan collections
+    - 2.7 [Array dan collections](kotlin/array-dan-collections.md)
     - 2.8 Pemrograman berorientasi objek dan data class
     - 2.9 Coroutines dan Flow
     - Proyek mini: **Kalkulator teks**
