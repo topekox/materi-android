@@ -10,7 +10,7 @@ Cara kerja aplikasi Android dan bagian-bagian penyusunnya.
 - [Dukungan multi-bahasa](dukungan-multi-bahasa.md)
 - [Activity dan lifecycle](activity-dan-lifecycle.md)
 - [Intent, termasuk membuka aplikasi email dan telepon](intent.md)
-- Izin aplikasi
+- [Izin aplikasi](izin-aplikasi.md)
 - Service, receiver, dan notifikasi
 
 ## Proyek mini

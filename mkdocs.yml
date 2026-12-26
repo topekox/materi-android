@@ -83,6 +83,7 @@ nav:
       - Dukungan Multi-bahasa: dasar-android/dukungan-multi-bahasa.md
       - Activity dan Lifecycle: dasar-android/activity-dan-lifecycle.md
       - Intent: dasar-android/intent.md
+      - Izin Aplikasi: dasar-android/izin-aplikasi.md
   - Jetpack Compose:
       - compose/index.md
   - Data Lokal:

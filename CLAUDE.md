@@ -54,6 +54,7 @@ Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pen
 - Proyek contoh Manifest dan resources (3.2): `android/kartu-profil`, package `id.belajarandroid.profil`. Versi multi-bahasa (3.3) ada di `android/kartu-profil-bahasa`. Kalau proyek dilanjutkan di artikel baru, buat salinan baru, karena artikel lama menampilkan file aslinya. Saat menyalin proyek, jangan ikutkan `.gradle/` dan `build/`: cache-nya menunjuk ke folder lama.
 - Proyek contoh Activity dan lifecycle (3.4): `android/siklus-hidup`, package `id.belajarandroid.siklus`.
 - Proyek contoh Intent (3.5): `android/info-toko`, package `id.belajarandroid.toko`.
+- Proyek contoh Izin aplikasi (3.6): `android/hitung-kontak`, package `id.belajarandroid.kontak`.
 - Contoh kode bab Kotlin ada di modul `android/halo-android/latihan-kotlin` (Kotlin/JVM, package `id.belajarandroid.latihan`), satu file per contoh dengan `main()` sendiri. Build: `./gradlew :latihan-kotlin:build`.
 - Versi library mengikuti template Android Studio. Jangan asal menaikkan Compose: BOM `2026.12.00` membutuhkan compileSdk 37.1+, sedangkan platform yang terpasang 37.0.
 - Kendali layar di Android Studio hanya bisa mengeklik, tidak bisa mengetik. Tulis kode lewat file, buka proyek dengan `open -a "Android Studio" <folder>`, dan minta pengguna mengisi kolom teks kalau perlu. Jendelanya harus berada di desktop yang aktif, bukan di balik aplikasi layar penuh.

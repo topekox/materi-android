@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Hitung Kontak</string>
+    <string name="judul">Berapa kontak di HP ini?</string>
+    <string name="belum_diminta">Tekan tombol untuk menghitung kontakmu.</string>
+    <string name="penjelasan">Aplikasi ini perlu membaca kontak untuk menghitung jumlahnya. Datanya tidak disimpan atau dikirim ke mana pun.</string>
+    <string name="ditolak">Izin kontak ditolak. Kalau berubah pikiran, nyalakan lewat Pengaturan.</string>
+    <string name="menghitung">Menghitung\u2026</string>
+    <plurals name="jumlah_kontak">
+        <item quantity="other">Ada %1$d kontak</item>
+    </plurals>
+    <string name="hitung">Hitung kontak</string>
+    <string name="izinkan">Lanjutkan</string>
+    <string name="buka_pengaturan">Buka Pengaturan</string>
+</resources>
