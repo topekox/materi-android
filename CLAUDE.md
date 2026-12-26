@@ -28,8 +28,8 @@ Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pen
 
 - Setiap halaman baru harus didaftarkan di `nav`; kalau tidak, build `--strict` gagal.
 - Link GitHub di navigasi sengaja disembunyikan: `repo_url`, `repo_name`, dan `edit_uri` dijadikan komentar. Jangan diaktifkan tanpa diminta.
-- `site_url` dan link demo di `README.md` masih memakai alamat template lama (`mkdocs-template`). Ganti sebelum deploy, setelah alamat repo baru diketahui.
-- `mkdocs-glightbox` sudah terpasang, tetapi belum diaktifkan di `plugins`.
+- Repo: `https://github.com/topekox/materi-android`. Alamat situs (`site_url`): `https://topekox.github.io/materi-android/`; belum di-deploy.
+- Plugin `glightbox` aktif: semua gambar di artikel bisa diklik untuk diperbesar. Tambahkan `{ .off-glb }` pada gambar yang tidak perlu.
 - `pymdownx.snippets` membaca dari folder `examples/` di root. Folder itu sudah dihapus; buat lagi kalau snippet dipakai.
 
 ## Lingkungan Android (dicek 2026-12-26)
@@ -128,4 +128,5 @@ Urutan bab, masing-masing satu folder di `docs/` dengan `index.md`:
 - Proyek mini hanya memakai materi yang sudah dibahas sampai bab itu.
 - Topik yang tidak terlihat di judul kursus tetap dibahas: null safety, collections, lambda, data class, coroutines/Flow, dependency injection, testing, serta state dan ViewModel di Compose.
 - Diambil dari kursus atas persetujuan pengguna: multi-bahasa serta email/telepon lewat Intent (`dasar-android`), dan WebView (`views`).
+- Bab harus bisa dibuka-tutup: jangan aktifkan `navigation.sections`, dan samakan daftar `???` di `docs/index.md` dengan topik di `index.md` tiap bab.
 - Daftar topik di tiap `index.md` masih rencana dan boleh disesuaikan. Saat artikel ditulis, tautkan topiknya, daftarkan di `nav`, dan hapus kotak "Sedang disusun" kalau sudah tidak berlaku.

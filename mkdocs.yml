@@ -7,10 +7,10 @@
 site_name: Belajar Android
 site_description: Materi belajar pengembangan aplikasi Android.
 # Canonical URL. For GitHub Pages: https://<user>.github.io/<repo>/
-site_url: https://topekox.github.io/mkdocs-template/
+site_url: https://topekox.github.io/materi-android/
 # Repository + "edit this page" links. Hidden; uncomment these three lines to show them.
-# repo_url: https://github.com/topekox/mkdocs-template
-# repo_name: TopekoX/mkdocs-template
+# repo_url: https://github.com/topekox/materi-android
+# repo_name: TopekoX/materi-android
 # edit_uri: edit/main/docs/
 
 # --- Theme (shared) --------------------------------------------------------
@@ -19,8 +19,8 @@ theme:
   language: en
   font: false # system fonts; no Google Fonts request
   features:
-    - navigation.sections
-    - navigation.indexes
+    # Tanpa navigation.sections, supaya bab di menu samping bisa dibuka-tutup.
+    - navigation.indexes # klik nama bab membuka halaman pengantarnya
     - navigation.path # breadcrumbs
     - navigation.footer # previous / next links
     - navigation.top
@@ -58,6 +58,7 @@ nav:
   - Beranda: index.md
   - Persiapan dan Git:
       - persiapan/index.md
+      - Mengenal Android dan Kotlin: persiapan/mengenal-android-dan-kotlin.md
   - Kotlin:
       - kotlin/index.md
   - Dasar Android:
@@ -78,6 +79,7 @@ nav:
 # --- Plugins ----------------------------------------------------------------
 plugins:
   - search
+  - glightbox # gambar bisa diklik untuk diperbesar
 
 # --- Markdown extensions (shared) ------------------------------------------
 markdown_extensions:

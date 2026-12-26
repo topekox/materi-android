@@ -94,7 +94,7 @@ Nothing in this repository has been deployed.
 
 ## Demo
 
-* https://topekox.github.io/mkdocs-template/
+* https://topekox.github.io/materi-android/
 
 ## Runtime network dependencies
 

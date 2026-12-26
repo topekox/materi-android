@@ -3,9 +3,9 @@
 Menyiapkan komputer dan kebiasaan kerja sebelum menulis kode.
 
 !!! info "Sedang disusun"
-    Materi bab ini belum tersedia. Berikut topik yang direncanakan.
+    Topik yang bertautan sudah bisa dibaca. Sisanya masih direncanakan.
 
-- Mengenal Android dan Kotlin
+- [Mengenal Android dan Kotlin](mengenal-android-dan-kotlin.md)
 - Instalasi Android Studio dan SDK
 - Emulator dan perangkat fisik
 - Dasar Git: commit, branch, merge, dan konflik

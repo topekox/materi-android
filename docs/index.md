@@ -6,12 +6,119 @@ Selamat datang di **Belajar Android**, kumpulan materi untuk belajar pengembanga
 
 Setiap bab materi ditutup dengan proyek mini. Bab Proyek berisi aplikasi yang lebih besar.
 
-1. [Persiapan dan Git](persiapan/index.md): menyiapkan komputer dan kebiasaan kerja sebelum menulis kode.
-2. [Kotlin](kotlin/index.md): bahasa yang dipakai di seluruh materi, dari dasar sampai coroutines.
-3. [Dasar Android](dasar-android/index.md): cara kerja aplikasi Android dan bagian-bagian penyusunnya.
-4. [Jetpack Compose](compose/index.md): membangun antarmuka aplikasi dengan Kotlin.
-5. [Data Lokal](data-lokal/index.md): menyimpan data di perangkat.
-6. [REST API dan Firebase](api-firebase/index.md): menghubungkan aplikasi dengan internet dan layanan backend.
-7. [Proyek](proyek/index.md): menggabungkan materi dari beberapa bab ke dalam aplikasi yang lebih besar.
-8. [Rilis](rilis/index.md): menguji dan menerbitkan aplikasi.
-9. [Pelengkap: Views/XML](views/index.md): dasar sistem UI lama, berguna saat membaca atau merawat proyek yang belum memakai Compose.
+Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertautan sudah bisa dibaca.
+
+??? abstract "1. Persiapan dan Git"
+    Menyiapkan komputer dan kebiasaan kerja sebelum menulis kode.
+
+    - 1.1 [Mengenal Android dan Kotlin](persiapan/mengenal-android-dan-kotlin.md)
+    - 1.2 Instalasi Android Studio dan SDK
+    - 1.3 Emulator dan perangkat fisik
+    - 1.4 Dasar Git: commit, branch, merge, dan konflik
+    - 1.5 Repository di GitHub
+    - Proyek mini: **Halo Android**
+
+    [Buka halaman bab](persiapan/index.md)
+
+??? abstract "2. Kotlin"
+    Bahasa yang dipakai di seluruh materi, dari dasar sampai coroutines.
+
+    - 2.1 Program pertama, input, dan output
+    - 2.2 Variabel, tipe data, dan konversi
+    - 2.3 Operator
+    - 2.4 Alur kontrol: if, when, dan perulangan
+    - 2.5 Fungsi dan lambda
+    - 2.6 Null safety
+    - 2.7 Array dan collections
+    - 2.8 Pemrograman berorientasi objek dan data class
+    - 2.9 Coroutines dan Flow
+    - Proyek mini: **Kalkulator teks**
+
+    [Buka halaman bab](kotlin/index.md)
+
+??? abstract "3. Dasar Android"
+    Cara kerja aplikasi Android dan bagian-bagian penyusunnya.
+
+    - 3.1 Struktur proyek dan Gradle
+    - 3.2 Manifest dan resources
+    - 3.3 Dukungan multi-bahasa
+    - 3.4 Activity dan lifecycle
+    - 3.5 Intent, termasuk membuka aplikasi email dan telepon
+    - 3.6 Izin aplikasi
+    - 3.7 Service, receiver, dan notifikasi
+    - Proyek mini: **Pengingat sederhana**
+
+    [Buka halaman bab](dasar-android/index.md)
+
+??? abstract "4. Jetpack Compose"
+    Membangun antarmuka aplikasi dengan Kotlin.
+
+    - 4.1 Composable dan preview
+    - 4.2 Layout: Column, Row, dan Box
+    - 4.3 Komponen dasar dan input
+    - 4.4 State dan ViewModel
+    - 4.5 Dialog, Snackbar, dan app bar
+    - 4.6 Daftar: LazyColumn, LazyRow, dan grid
+    - 4.7 Navigasi
+    - 4.8 Tema dan ukuran layar
+    - Proyek mini: **Kalkulator**
+
+    [Buka halaman bab](compose/index.md)
+
+??? abstract "5. Data Lokal"
+    Menyimpan data di perangkat.
+
+    - 5.1 DataStore dan SharedPreferences
+    - 5.2 Dasar SQLite dan Room
+    - 5.3 Entity, DAO, dan database
+    - 5.4 Repository dan ViewModel
+    - 5.5 Dependency injection
+    - Proyek mini: **Aplikasi catatan**
+
+    [Buka halaman bab](data-lokal/index.md)
+
+??? abstract "6. REST API dan Firebase"
+    Menghubungkan aplikasi dengan internet dan layanan backend.
+
+    - 6.1 Mengambil data dengan Retrofit
+    - 6.2 Menangani loading dan error
+    - 6.3 Mengenal Firebase
+    - 6.4 Authentication
+    - 6.5 Realtime Database
+    - 6.6 Cloud Storage
+    - 6.7 Push notification
+    - Proyek mini: **Buku tamu**
+
+    [Buka halaman bab](api-firebase/index.md)
+
+??? abstract "7. Proyek"
+    Menggabungkan materi dari beberapa bab ke dalam aplikasi yang lebih besar.
+
+    - 7.1 Daftar tugas: Room, navigasi, dan pengingat lewat notifikasi
+    - 7.2 Album foto: izin, pemilihan gambar, Room, dan Cloud Storage
+    - 7.3 Game kuis: login, soal dari database, timer, dan skor
+
+    [Buka halaman bab](proyek/index.md)
+
+??? abstract "8. Rilis"
+    Menguji dan menerbitkan aplikasi.
+
+    - 8.1 Pengujian aplikasi
+    - 8.2 Versi dan build rilis
+    - 8.3 Penandatanganan aplikasi
+    - 8.4 Publikasi ke Google Play
+    - Proyek mini: **Rilis kalkulator**
+
+    [Buka halaman bab](rilis/index.md)
+
+??? abstract "9. Pelengkap: Views/XML"
+    Dasar sistem UI lama, berguna saat membaca atau merawat proyek yang belum memakai Compose.
+
+    - 9.1 Layout XML dan ConstraintLayout
+    - 9.2 Widget dasar dan View Binding
+    - 9.3 RecyclerView
+    - 9.4 WebView
+    - 9.5 Fragment dan pengiriman data
+    - Proyek mini: **Daftar kontak**
+
+    [Buka halaman bab](views/index.md)
