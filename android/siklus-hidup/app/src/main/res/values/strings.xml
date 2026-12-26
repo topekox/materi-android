@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Siklus Hidup</string>
+    <string name="tampil">Layar ini tampil %1$d kali</string>
+    <string name="hitungan_biasa">Biasa: %1$d</string>
+    <string name="hitungan_tersimpan">Tersimpan: %1$d</string>
+    <string name="tambah">Tambah</string>
+    <string name="tutup">Tutup</string>
+</resources>
