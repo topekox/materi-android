@@ -73,6 +73,7 @@ nav:
       - Fungsi dan Lambda: kotlin/fungsi-dan-lambda.md
       - Null Safety: kotlin/null-safety.md
       - Array dan Collections: kotlin/array-dan-collections.md
+      - OOP dan Data Class: kotlin/oop-dan-data-class.md
   - Dasar Android:
       - dasar-android/index.md
   - Jetpack Compose:

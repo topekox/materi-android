@@ -12,7 +12,7 @@ Bahasa yang dipakai di seluruh materi, dari dasar sampai coroutines.
 - [Fungsi dan lambda](fungsi-dan-lambda.md)
 - [Null safety](null-safety.md)
 - [Array dan collections](array-dan-collections.md)
-- Pemrograman berorientasi objek dan data class
+- [Pemrograman berorientasi objek dan data class](oop-dan-data-class.md)
 - Coroutines dan Flow
 
 ## Proyek mini
