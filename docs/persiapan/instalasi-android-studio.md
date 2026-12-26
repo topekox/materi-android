@@ -36,7 +36,7 @@ Kamu **tidak perlu memasang Java atau Kotlin secara terpisah**. Keduanya sudah d
 Untuk Windows dan Linux, prosesornya harus mendukung virtualisasi (Intel VT-x atau AMD-V), dan fitur itu harus aktif di BIOS. Komputer Windows dan Linux dengan prosesor ARM belum didukung.
 
 !!! tip "RAM hanya 8 GB?"
-    Kamu tetap bisa belajar. Pakai HP Android sebagai pengganti emulator, karena emulator memakan banyak memori. Caranya dibahas di artikel berikutnya.
+    Kamu tetap bisa belajar. Pakai HP Android sebagai pengganti emulator, karena emulator memakan banyak memori. Caranya ada di [Emulator dan perangkat fisik](emulator-dan-perangkat-fisik.md).
 
 ## Mengunduh Android Studio
 

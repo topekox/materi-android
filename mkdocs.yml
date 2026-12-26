@@ -60,6 +60,7 @@ nav:
       - persiapan/index.md
       - Mengenal Android dan Kotlin: persiapan/mengenal-android-dan-kotlin.md
       - Instalasi Android Studio dan SDK: persiapan/instalasi-android-studio.md
+      - Emulator dan Perangkat Fisik: persiapan/emulator-dan-perangkat-fisik.md
   - Kotlin:
       - kotlin/index.md
   - Dasar Android:
