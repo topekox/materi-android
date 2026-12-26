@@ -360,7 +360,7 @@ Mari mencoba satu perubahan yang aman.
 4. Jalankan aplikasi. Pastikan konfigurasi di samping tombol Run adalah **app**, bukan salah satu file latihan Kotlin.
 5. Di emulator, tekan lama ikon Halo Android, lalu buka **App info**. Geser sampai ke bagian paling bawah untuk melihat versinya:
 
-    ![Bagian bawah layar App info menampilkan version 1.1](../assets/images/dasar-android/versi-aplikasi.png){ width="360" }
+    ![Bagian bawah layar App info menampilkan version 1.1](../assets/images/dasar-android/versi-aplikasi.png){ width="270" }
 
 Setelah selesai, kamu boleh mengembalikannya ke `1` dan `"1.0"`. Sebelum itu, hapus aplikasinya dari emulator. Android menolak pemasangan `versionCode` yang lebih rendah dengan pesan `INSTALL_FAILED_VERSION_DOWNGRADE`.
 

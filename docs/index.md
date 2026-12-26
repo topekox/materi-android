@@ -43,7 +43,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 3.2 [Manifest dan resources](dasar-android/manifest-dan-resources.md)
     - 3.3 [Dukungan multi-bahasa](dasar-android/dukungan-multi-bahasa.md)
     - 3.4 [Activity dan lifecycle](dasar-android/activity-dan-lifecycle.md)
-    - 3.5 Intent, termasuk membuka aplikasi email dan telepon
+    - 3.5 [Intent, termasuk membuka aplikasi email dan telepon](dasar-android/intent.md)
     - 3.6 Izin aplikasi
     - 3.7 Service, receiver, dan notifikasi
     - Proyek mini: **Pengingat sederhana**

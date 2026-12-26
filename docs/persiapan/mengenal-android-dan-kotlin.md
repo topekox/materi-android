@@ -120,7 +120,7 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 
 Fungsi itu dipanggil dengan `name = "Android"`, dan hasilnya di emulator seperti ini:
 
-![Aplikasi Halo Android menampilkan teks Halo, Android! di bagian atas layar](../assets/images/persiapan/halo-android.png){ width="360" }
+![Aplikasi Halo Android menampilkan teks Halo, Android! di bagian atas layar](../assets/images/persiapan/halo-android.png){ width="270" }
 
 Kamu belum perlu memahami semuanya. Untuk sekarang, perhatikan tiga hal:
 

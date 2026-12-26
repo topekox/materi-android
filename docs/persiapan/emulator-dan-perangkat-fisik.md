@@ -61,7 +61,7 @@ Android Studio biasanya sudah membuatkan satu perangkat saat instalasi. Kalau pe
 1. Di Device Manager, klik tombol **Start** (ikon segitiga) di baris perangkat.
 2. Tunggu sampai layar utama Android muncul. Proses pertama biasanya paling lama.
 
-![Layar utama Android di emulator](../assets/images/persiapan/emulator-beranda.png){ width="240" }
+![Layar utama Android di emulator](../assets/images/persiapan/emulator-beranda.png){ width="270" }
 
 Emulator bisa dipakai seperti HP biasa. Klik mouse berfungsi sebagai sentuhan, dan menyeret mouse berfungsi sebagai usapan. Titik hijau di Device Manager menandakan perangkat sedang menyala, dan tombol kotak merah mematikannya.
 

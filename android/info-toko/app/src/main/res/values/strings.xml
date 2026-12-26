@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Info Toko</string>
+    <string name="nama_toko">Kopi Senja</string>
+    <string name="telepon">Telepon</string>
+    <string name="email">Kirim email</string>
+    <string name="situs">Buka situs</string>
+    <string name="bagikan">Bagikan</string>
+    <string name="pesan">Pesan kopi susu</string>
+    <string name="menu_kopi_susu">Kopi susu</string>
+    <string name="subjek_email">Pertanyaan tentang menu</string>
+    <string name="isi_email">Halo Kopi Senja, saya ingin bertanya tentang \u2026</string>
+    <string name="teks_bagikan">Coba Kopi Senja: %1$s</string>
+    <string name="aplikasi_tidak_ada">Tidak ada aplikasi yang bisa membukanya</string>
+    <string name="judul_pesanan">Pesanan</string>
+    <string name="rincian_pesanan">%1$s, jumlah %2$d</string>
+    <string name="kembali">Kembali</string>
+</resources>

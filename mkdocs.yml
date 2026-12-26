@@ -82,6 +82,7 @@ nav:
       - Manifest dan Resources: dasar-android/manifest-dan-resources.md
       - Dukungan Multi-bahasa: dasar-android/dukungan-multi-bahasa.md
       - Activity dan Lifecycle: dasar-android/activity-dan-lifecycle.md
+      - Intent: dasar-android/intent.md
   - Jetpack Compose:
       - compose/index.md
   - Data Lokal:

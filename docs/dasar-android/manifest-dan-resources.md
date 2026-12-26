@@ -19,11 +19,11 @@ Setelah membacanya, kamu bisa:
 
 === "Mode terang"
 
-    ![Kartu profil dengan ikon dan sapaan hijau tua di latar terang](../assets/images/dasar-android/kartu-profil-terang.png){ width="360" }
+    ![Kartu profil dengan ikon dan sapaan hijau tua di latar terang](../assets/images/dasar-android/kartu-profil-terang.png){ width="270" }
 
 === "Mode gelap"
 
-    ![Kartu profil dengan ikon dan sapaan hijau muda di latar gelap](../assets/images/dasar-android/kartu-profil-gelap.png){ width="360" }
+    ![Kartu profil dengan ikon dan sapaan hijau muda di latar gelap](../assets/images/dasar-android/kartu-profil-gelap.png){ width="270" }
 
 Nama, sapaan, warna, ukuran, dan gambarnya semua berasal dari resources.
 

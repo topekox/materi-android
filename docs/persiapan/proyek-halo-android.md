@@ -2,7 +2,7 @@
 
 Saatnya menggabungkan semua materi di bab ini. Kita akan membuat aplikasi pertama, menjalankannya, mengubah teksnya, lalu menyimpannya ke GitHub.
 
-![Aplikasi menampilkan teks Halo, Android!](../assets/images/persiapan/halo-sesudah.png){ width="360" }
+![Aplikasi menampilkan teks Halo, Android!](../assets/images/persiapan/halo-sesudah.png){ width="270" }
 
 Setelah menyelesaikan proyek ini, kamu bisa:
 
@@ -56,7 +56,7 @@ Sisanya kita bahas di bab [Dasar Android](../dasar-android/index.md).
 
 Android Studio akan membuat aplikasi, memasangnya, lalu membukanya. Hasilnya:
 
-![Aplikasi menampilkan teks Hello Android!](../assets/images/persiapan/halo-sebelum.png){ width="360" }
+![Aplikasi menampilkan teks Hello Android!](../assets/images/persiapan/halo-sebelum.png){ width="270" }
 
 Selamat, aplikasi pertamamu sudah berjalan!
 
@@ -95,7 +95,7 @@ Greeting(
 
 Nilai `"Android"` dikirim ke `name`, lalu `$name` di dalam teks diganti dengan nilai itu. Kalau diubah menjadi `name = "Budi"`, hasilnya:
 
-![Aplikasi menampilkan teks Halo, Budi!](../assets/images/persiapan/halo-budi.png){ width="360" }
+![Aplikasi menampilkan teks Halo, Budi!](../assets/images/persiapan/halo-budi.png){ width="270" }
 
 Kamu belum perlu memahami semua kodenya. Kotlin dibahas di [Bab 2](../kotlin/index.md), dan Compose di [Bab 4](../compose/index.md).
 
