@@ -3,9 +3,9 @@
 Bahasa yang dipakai di seluruh materi, dari dasar sampai coroutines.
 
 !!! info "Sedang disusun"
-    Materi bab ini belum tersedia. Berikut topik yang direncanakan.
+    Topik yang bertautan sudah bisa dibaca. Sisanya masih direncanakan.
 
-- Program pertama, input, dan output
+- [Program pertama, input, dan output](program-pertama.md)
 - Variabel, tipe data, dan konversi
 - Operator
 - Alur kontrol: if, when, dan perulangan

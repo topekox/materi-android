@@ -23,7 +23,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 ??? abstract "2. Kotlin"
     Bahasa yang dipakai di seluruh materi, dari dasar sampai coroutines.
 
-    - 2.1 Program pertama, input, dan output
+    - 2.1 [Program pertama, input, dan output](kotlin/program-pertama.md)
     - 2.2 Variabel, tipe data, dan konversi
     - 2.3 Operator
     - 2.4 Alur kontrol: if, when, dan perulangan

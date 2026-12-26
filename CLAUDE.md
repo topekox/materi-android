@@ -49,6 +49,7 @@ Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pen
 - `cmdline-tools` tidak terpasang, jadi `sdkmanager` dan `avdmanager` tidak tersedia. Tambah komponen SDK lewat SDK Manager di Android Studio.
 - Untuk build, pakai `./gradlew` milik proyek contoh.
 - Proyek contoh Android disimpan di `android/` (disetujui 2026-12-26). Proyek pertama: `android/halo-android` (bab `persiapan`), dibuat dari wizard Android Studio (Empty Activity), package `id.belajarandroid.halo`.
+- Contoh kode bab Kotlin ada di modul `android/halo-android/latihan-kotlin` (Kotlin/JVM, package `id.belajarandroid.latihan`), satu file per contoh dengan `main()` sendiri. Build: `./gradlew :latihan-kotlin:build`.
 - Versi library mengikuti template Android Studio. Jangan asal menaikkan Compose: BOM `2026.12.00` membutuhkan compileSdk 37.1+, sedangkan platform yang terpasang 37.0.
 - Kendali layar di Android Studio hanya bisa mengeklik, tidak bisa mengetik. Tulis kode lewat file, buka proyek dengan `open -a "Android Studio" <folder>`, dan minta pengguna mengisi kolom teks kalau perlu. Jendelanya harus berada di desktop yang aktif, bukan di balik aplikasi layar penuh.
 

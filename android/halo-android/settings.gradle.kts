@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "Halo Android"
 include(":app")
+include(":latihan-kotlin")

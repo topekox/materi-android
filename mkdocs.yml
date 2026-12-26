@@ -66,6 +66,7 @@ nav:
       - "Proyek Mini: Halo Android": persiapan/proyek-halo-android.md
   - Kotlin:
       - kotlin/index.md
+      - Program Pertama, Input, dan Output: kotlin/program-pertama.md
   - Dasar Android:
       - dasar-android/index.md
   - Jetpack Compose:
