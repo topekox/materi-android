@@ -59,6 +59,7 @@ nav:
   - Persiapan dan Git:
       - persiapan/index.md
       - Mengenal Android dan Kotlin: persiapan/mengenal-android-dan-kotlin.md
+      - Instalasi Android Studio dan SDK: persiapan/instalasi-android-studio.md
   - Kotlin:
       - kotlin/index.md
   - Dasar Android:

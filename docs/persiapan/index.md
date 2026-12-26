@@ -6,7 +6,7 @@ Menyiapkan komputer dan kebiasaan kerja sebelum menulis kode.
     Topik yang bertautan sudah bisa dibaca. Sisanya masih direncanakan.
 
 - [Mengenal Android dan Kotlin](mengenal-android-dan-kotlin.md)
-- Instalasi Android Studio dan SDK
+- [Instalasi Android Studio dan SDK](instalasi-android-studio.md)
 - Emulator dan perangkat fisik
 - Dasar Git: commit, branch, merge, dan konflik
 - Repository di GitHub
