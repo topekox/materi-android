@@ -40,7 +40,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     Cara kerja aplikasi Android dan bagian-bagian penyusunnya.
 
     - 3.1 [Struktur proyek dan Gradle](dasar-android/struktur-proyek-dan-gradle.md)
-    - 3.2 Manifest dan resources
+    - 3.2 [Manifest dan resources](dasar-android/manifest-dan-resources.md)
     - 3.3 Dukungan multi-bahasa
     - 3.4 Activity dan lifecycle
     - 3.5 Intent, termasuk membuka aplikasi email dan telepon

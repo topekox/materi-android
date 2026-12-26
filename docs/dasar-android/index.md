@@ -6,7 +6,7 @@ Cara kerja aplikasi Android dan bagian-bagian penyusunnya.
     Topik yang bertautan sudah bisa dibaca. Sisanya masih direncanakan.
 
 - [Struktur proyek dan Gradle](struktur-proyek-dan-gradle.md)
-- Manifest dan resources
+- [Manifest dan resources](manifest-dan-resources.md)
 - Dukungan multi-bahasa
 - Activity dan lifecycle
 - Intent, termasuk membuka aplikasi email dan telepon

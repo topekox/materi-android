@@ -30,7 +30,7 @@ Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pen
 - Link GitHub di navigasi sengaja disembunyikan: `repo_url`, `repo_name`, dan `edit_uri` dijadikan komentar. Jangan diaktifkan tanpa diminta.
 - Repo: `https://github.com/topekox/materi-android`. Alamat situs (`site_url`): `https://topekox.github.io/materi-android/`; belum di-deploy.
 - Plugin `glightbox` aktif: semua gambar di artikel bisa diklik untuk diperbesar. Tambahkan `{ .off-glb }` pada gambar yang tidak perlu.
-- `pymdownx.snippets` membaca dari `android/halo-android`, sehingga kode di artikel diambil langsung dari file contoh.
+- `pymdownx.snippets` membaca dari `android/halo-android` lalu `android/` (untuk proyek lain, awali dengan nama foldernya, misalnya `kartu-profil/app/...`), sehingga kode di artikel diambil langsung dari file contoh.
 - Mulai Bab 3, bahas setiap topik secara rinci dan lengkap untuk pemula (permintaan pengguna, 2026-12-26): jelaskan istilah baru, alasan di balik langkah, dan contoh yang bisa langsung dicoba.
 - Setiap artikel yang memuat kode ditutup dengan bagian `## Kode lengkap` sebelum `## Referensi` (permintaan pengguna, 2026-12-26): satu blok `??? example` per file, isinya lewat snippet `--8<--`, lengkap dengan `package` dan `import`.
 
@@ -51,6 +51,7 @@ Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pen
 - `cmdline-tools` tidak terpasang, jadi `sdkmanager` dan `avdmanager` tidak tersedia. Tambah komponen SDK lewat SDK Manager di Android Studio.
 - Untuk build, pakai `./gradlew` milik proyek contoh.
 - Proyek contoh Android disimpan di `android/` (disetujui 2026-12-26). Proyek pertama: `android/halo-android` (bab `persiapan`), dibuat dari wizard Android Studio (Empty Activity), package `id.belajarandroid.halo`.
+- Proyek contoh Manifest dan resources (3.2): `android/kartu-profil`, package `id.belajarandroid.profil`; rencananya diteruskan untuk multi-bahasa (3.3).
 - Contoh kode bab Kotlin ada di modul `android/halo-android/latihan-kotlin` (Kotlin/JVM, package `id.belajarandroid.latihan`), satu file per contoh dengan `main()` sendiri. Build: `./gradlew :latihan-kotlin:build`.
 - Versi library mengikuti template Android Studio. Jangan asal menaikkan Compose: BOM `2026.12.00` membutuhkan compileSdk 37.1+, sedangkan platform yang terpasang 37.0.
 - Kendali layar di Android Studio hanya bisa mengeklik, tidak bisa mengetik. Tulis kode lewat file, buka proyek dengan `open -a "Android Studio" <folder>`, dan minta pengguna mengisi kolom teks kalau perlu. Jendelanya harus berada di desktop yang aktif, bukan di balik aplikasi layar penuh.

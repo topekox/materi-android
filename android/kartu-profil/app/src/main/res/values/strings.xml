@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Kartu Profil</string>
+    <string name="nama">Budi Santoso</string>
+    <string name="sapaan">Halo, saya %1$s!</string>
+    <string name="pekerjaan">Calon pengembang Android</string>
+    <string name="foto_profil">Gambar profil</string>
+</resources>
