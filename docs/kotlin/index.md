@@ -9,7 +9,7 @@ Bahasa yang dipakai di seluruh materi, dari dasar sampai coroutines.
 - [Variabel, tipe data, dan konversi](variabel-dan-tipe-data.md)
 - [Operator](operator.md)
 - [Alur kontrol: if, when, dan perulangan](alur-kontrol.md)
-- Fungsi dan lambda
+- [Fungsi dan lambda](fungsi-dan-lambda.md)
 - Null safety
 - Array dan collections
 - Pemrograman berorientasi objek dan data class

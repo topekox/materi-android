@@ -70,6 +70,7 @@ nav:
       - Variabel, Tipe Data, dan Konversi: kotlin/variabel-dan-tipe-data.md
       - Operator: kotlin/operator.md
       - "Alur Kontrol: if, when, dan Perulangan": kotlin/alur-kontrol.md
+      - Fungsi dan Lambda: kotlin/fungsi-dan-lambda.md
   - Dasar Android:
       - dasar-android/index.md
   - Jetpack Compose:

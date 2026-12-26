@@ -27,7 +27,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 2.2 [Variabel, tipe data, dan konversi](kotlin/variabel-dan-tipe-data.md)
     - 2.3 [Operator](kotlin/operator.md)
     - 2.4 [Alur kontrol: if, when, dan perulangan](kotlin/alur-kontrol.md)
-    - 2.5 Fungsi dan lambda
+    - 2.5 [Fungsi dan lambda](kotlin/fungsi-dan-lambda.md)
     - 2.6 Null safety
     - 2.7 Array dan collections
     - 2.8 Pemrograman berorientasi objek dan data class
