@@ -226,7 +226,7 @@ Jumlah: 3
 Total untuk Buku: Rp85000
 ```
 
-Tanda `*` berarti perkalian. Operator lainnya dibahas di artikel berikutnya.
+Tanda `*` berarti perkalian. Operator lainnya dibahas di [Operator](operator.md).
 
 ## Masalah yang sering muncul
 
