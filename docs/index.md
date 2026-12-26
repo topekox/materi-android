@@ -32,7 +32,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 2.7 [Array dan collections](kotlin/array-dan-collections.md)
     - 2.8 [Pemrograman berorientasi objek dan data class](kotlin/oop-dan-data-class.md)
     - 2.9 [Coroutines dan Flow](kotlin/coroutines-dan-flow.md)
-    - Proyek mini: **Kalkulator teks**
+    - Proyek mini: [**Kalkulator teks**](kotlin/proyek-kalkulator-teks.md)
 
     [Buka halaman bab](kotlin/index.md)
 

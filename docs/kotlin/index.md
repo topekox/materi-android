@@ -2,9 +2,6 @@
 
 Bahasa yang dipakai di seluruh materi, dari dasar sampai coroutines.
 
-!!! info "Sedang disusun"
-    Semua topik sudah bisa dibaca. Proyek mininya masih direncanakan.
-
 - [Program pertama, input, dan output](program-pertama.md)
 - [Variabel, tipe data, dan konversi](variabel-dan-tipe-data.md)
 - [Operator](operator.md)
@@ -17,4 +14,4 @@ Bahasa yang dipakai di seluruh materi, dari dasar sampai coroutines.
 
 ## Proyek mini
 
-**Kalkulator teks**: menghitung dari input pengguna dan menangani input yang salah.
+[**Kalkulator teks**](proyek-kalkulator-teks.md): menghitung dari input pengguna dan menangani input yang salah.

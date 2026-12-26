@@ -75,6 +75,7 @@ nav:
       - Array dan Collections: kotlin/array-dan-collections.md
       - OOP dan Data Class: kotlin/oop-dan-data-class.md
       - Coroutines dan Flow: kotlin/coroutines-dan-flow.md
+      - "Proyek Mini: Kalkulator Teks": kotlin/proyek-kalkulator-teks.md
   - Dasar Android:
       - dasar-android/index.md
   - Jetpack Compose:

@@ -220,7 +220,7 @@ Lebar: 4
 Luas: 20
 ```
 
-`return` langsung mengakhiri fungsi, termasuk perulangan di dalamnya. Pola ini akan berguna di proyek mini Kalkulator teks.
+`return` langsung mengakhiri fungsi, termasuk perulangan di dalamnya. Pola ini akan berguna di proyek mini [Kalkulator teks](proyek-kalkulator-teks.md).
 
 ## Masalah yang sering muncul
 
