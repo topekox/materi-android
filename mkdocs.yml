@@ -62,6 +62,7 @@ nav:
       - Instalasi Android Studio dan SDK: persiapan/instalasi-android-studio.md
       - Emulator dan Perangkat Fisik: persiapan/emulator-dan-perangkat-fisik.md
       - Dasar Git: persiapan/dasar-git.md
+      - Repository di GitHub: persiapan/repository-di-github.md
   - Kotlin:
       - kotlin/index.md
   - Dasar Android:

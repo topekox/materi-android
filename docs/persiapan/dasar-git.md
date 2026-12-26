@@ -16,7 +16,7 @@ Kita akan berlatih dengan file teks biasa. Cara kerjanya sama persis untuk proye
 - **Git** adalah alat yang mencatat riwayat di komputermu. Git bisa dipakai tanpa internet.
 - **GitHub** adalah layanan online untuk menyimpan dan membagikan repository Git.
 
-Artikel ini hanya membahas Git. GitHub dibahas di artikel berikutnya.
+Artikel ini hanya membahas Git. GitHub dibahas di [Repository di GitHub](repository-di-github.md).
 
 ## Memasang Git
 
