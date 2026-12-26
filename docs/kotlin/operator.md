@@ -282,7 +282,7 @@ Tidak perlu menghafal semuanya. Pakai kurung supaya maksudnya jelas.
 - `&&` membutuhkan semua syarat benar, sedangkan `||` cukup satu.
 - Pakai kurung untuk memperjelas urutan.
 
-Di artikel berikutnya, syarat-syarat ini dipakai untuk menentukan jalannya program.
+Di [Alur kontrol](alur-kontrol.md), syarat-syarat ini dipakai untuk menentukan jalannya program.
 
 ## Referensi
 

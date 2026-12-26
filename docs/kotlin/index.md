@@ -8,7 +8,7 @@ Bahasa yang dipakai di seluruh materi, dari dasar sampai coroutines.
 - [Program pertama, input, dan output](program-pertama.md)
 - [Variabel, tipe data, dan konversi](variabel-dan-tipe-data.md)
 - [Operator](operator.md)
-- Alur kontrol: if, when, dan perulangan
+- [Alur kontrol: if, when, dan perulangan](alur-kontrol.md)
 - Fungsi dan lambda
 - Null safety
 - Array dan collections

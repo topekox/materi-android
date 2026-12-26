@@ -69,6 +69,7 @@ nav:
       - Program Pertama, Input, dan Output: kotlin/program-pertama.md
       - Variabel, Tipe Data, dan Konversi: kotlin/variabel-dan-tipe-data.md
       - Operator: kotlin/operator.md
+      - "Alur Kontrol: if, when, dan Perulangan": kotlin/alur-kontrol.md
   - Dasar Android:
       - dasar-android/index.md
   - Jetpack Compose:
