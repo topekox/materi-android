@@ -89,6 +89,7 @@ nav:
   - Jetpack Compose:
       - compose/index.md
       - Composable dan Preview: compose/composable-dan-preview.md
+      - "Layout: Column, Row, dan Box": compose/layout.md
   - Data Lokal:
       - data-lokal/index.md
   - REST API dan Firebase:

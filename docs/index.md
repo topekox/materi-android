@@ -54,7 +54,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     Membangun antarmuka aplikasi dengan Kotlin.
 
     - 4.1 [Composable dan preview](compose/composable-dan-preview.md)
-    - 4.2 Layout: Column, Row, dan Box
+    - 4.2 [Layout: Column, Row, dan Box](compose/layout.md)
     - 4.3 Komponen dasar dan input
     - 4.4 State dan ViewModel
     - 4.5 Dialog, Snackbar, dan app bar
