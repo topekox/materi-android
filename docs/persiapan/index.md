@@ -8,7 +8,7 @@ Menyiapkan komputer dan kebiasaan kerja sebelum menulis kode.
 - [Mengenal Android dan Kotlin](mengenal-android-dan-kotlin.md)
 - [Instalasi Android Studio dan SDK](instalasi-android-studio.md)
 - [Emulator dan perangkat fisik](emulator-dan-perangkat-fisik.md)
-- Dasar Git: commit, branch, merge, dan konflik
+- [Dasar Git: commit, branch, merge, dan konflik](dasar-git.md)
 - Repository di GitHub
 
 ## Proyek mini

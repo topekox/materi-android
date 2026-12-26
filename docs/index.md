@@ -14,7 +14,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 1.1 [Mengenal Android dan Kotlin](persiapan/mengenal-android-dan-kotlin.md)
     - 1.2 [Instalasi Android Studio dan SDK](persiapan/instalasi-android-studio.md)
     - 1.3 [Emulator dan perangkat fisik](persiapan/emulator-dan-perangkat-fisik.md)
-    - 1.4 Dasar Git: commit, branch, merge, dan konflik
+    - 1.4 [Dasar Git: commit, branch, merge, dan konflik](persiapan/dasar-git.md)
     - 1.5 Repository di GitHub
     - Proyek mini: **Halo Android**
 
