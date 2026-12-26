@@ -77,6 +77,10 @@ Tambahkan baris ini di `AndroidManifest.xml`, di atas `<application>`:
 <uses-permission android:name="android.permission.READ_CONTACTS" />
 ```
 
+Posisinya di luar `<application>`, seperti baris 5 di gambar ini:
+
+![AndroidManifest.xml dengan baris uses-permission READ_CONTACTS di atas tag application](../assets/images/dasar-android/studio-kontak-file.png)
+
 Baris ini hanya **pernyataan** bahwa aplikasi mungkin meminta izin tersebut. Izinnya belum diberikan.
 
 !!! warning "Kalau baris ini lupa ditulis"
@@ -215,6 +219,12 @@ LaunchedEffect(status) {
     }
 }
 ```
+
+Preview di file ini menampilkan keadaan `PERLU_PENJELASAN`, yaitu setelah izin pernah ditolak. Lihat lewat [mode **Split**](../persiapan/proyek-halo-android.md#melihat-desain-tanpa-menjalankan-aplikasi):
+
+![Mode Split: kode layar izin di kiri, penjelasan izin dan tombol Lanjutkan di kanan](../assets/images/dasar-android/studio-kontak.png)
+
+Dialog izin tidak muncul di preview, karena dialog itu milik sistem Android. Jalankan aplikasinya, ketuk tombolnya, lalu pilih **Allow**. Hasilnya:
 
 ![HP menampilkan tulisan Ada 3 kontak](../assets/images/dasar-android/izin-diberikan.png){ width="270" }
 

@@ -57,6 +57,7 @@ Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pen
 - Proyek contoh Izin aplikasi (3.6): `android/hitung-kontak`, package `id.belajarandroid.kontak`.
 - Proyek contoh Service, receiver, dan notifikasi (3.7): `android/timer-teh`, package `id.belajarandroid.timer`.
 - Proyek mini Bab 3, Pengingat sederhana: `android/pengingat`, package `id.belajarandroid.pengingat`.
+- Proyek contoh Composable dan preview (4.1): `android/menu-kedai`, package `id.belajarandroid.kedai`.
 - Contoh kode bab Kotlin ada di modul `android/halo-android/latihan-kotlin` (Kotlin/JVM, package `id.belajarandroid.latihan`), satu file per contoh dengan `main()` sendiri. Build: `./gradlew :latihan-kotlin:build`.
 - Versi library mengikuti template Android Studio. Jangan asal menaikkan Compose: BOM `2026.12.00` membutuhkan compileSdk 37.1+, sedangkan platform yang terpasang 37.0.
 - Kendali layar di Android Studio hanya bisa mengeklik, tidak bisa mengetik. Tulis kode lewat file, buka proyek dengan `open -a "Android Studio" <folder>`, dan minta pengguna mengisi kolom teks kalau perlu. Jendelanya harus berada di desktop yang aktif, bukan di balik aplikasi layar penuh.
@@ -82,6 +83,8 @@ adb exec-out screencap -p > <tujuan>.png
 - Screenshot aplikasi: `adb exec-out screencap`. Screenshot antarmuka Android Studio harus diambil dari layar macOS.
 - Kode di artikel harus benar-benar sudah di-build dan dijalankan, dan screenshot harus berasal dari kode itu. Kalau belum diuji, katakan terus terang.
 - Semua screenshot emulator harus utuh (tidak dipotong) dan lengkap dengan gambar HP-nya (permintaan pengguna, 2026-12-26): `swift tools/bingkai.swift <screenshot.png> <hasil.png>`. Bingkainya skin `pixel_8` dari Android SDK, untuk screenshot 1080x2400 atau 2400x1080 (HP diputar ke kiri, `user_rotation 1`). Di artikel pakai `width="270"`, atau `width="572"` untuk posisi mendatar.
+- Setiap artikel yang membuat aplikasi harus memperlihatkan prosesnya di Android Studio (permintaan pengguna, 2026-12-27): desain di mode **Split** (Compose Preview) dan letak file di panel **Android**, ditambah Run atau Logcat kalau relevan. Simpan sebagai `docs/assets/images/<bab>/studio-<proyek>.png` dan `studio-<proyek>-file.png`, tanpa `width`.
+- Cara memotret Android Studio tanpa kendali layar penuh: buka file dengan `"/Applications/Android Studio.app/Contents/MacOS/studio" <proyek> --line N <file>` (jangan `open -a`, filenya bisa masuk ke jendela proyek lain), klik ikon lewat kendali aplikasi di latar belakang, lalu `screencapture -x -o -l<window_id>` dengan jendela 1400x1000. Proyek baru memunculkan kotak **Open Project**: pilih **New Window**. Kotak "Agent Mode" hilang setelah panel Notifications dibuka lalu ditutup. Wizard **New Project** bisa dibuka dari halaman Welcome setelah semua jendela proyek ditutup, tetapi kolomnya tidak bisa diisi. Tutup nama akun Mac di kolom Save location.
 - Uji alur aplikasi dengan mengetuk tombolnya di layar emulator, termasuk tombol **Allow** di dialog izin dan sakelar di Pengaturan (permintaan pengguna, 2026-12-26). Jangan hanya memakai perintah seperti `pm grant`.
 - Pastikan screenshot tidak memuat akun, email, notifikasi, atau data pribadi lain.
 

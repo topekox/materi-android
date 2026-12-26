@@ -81,6 +81,10 @@ Setiap activity harus didaftarkan. Tambahkan bagian ini setelah `</activity>` mi
     android:theme="@style/Theme.InfoToko" />
 ```
 
+Manifest ada di folder `manifests`. Setelah ditambahkan, isinya punya dua `<activity>`:
+
+![AndroidManifest.xml terbuka di editor, dengan MainActivity dan PesananActivity di dalam tag application](../assets/images/dasar-android/studio-toko-file.png)
+
 `exported="false"` berarti layar ini hanya bisa dibuka dari aplikasi kita sendiri. Tidak ada `intent-filter`, karena layar ini bukan pintu masuk.
 
 ### Membuka layar dan mengirim data
@@ -266,7 +270,11 @@ TombolAksi(stringResource(R.string.telepon)) { context.bukaTelepon(NOMOR) }
 TombolAksi(stringResource(R.string.situs)) { context.bukaSitus(SITUS) }
 ```
 
-`TombolAksi` adalah fungsi buatan kita supaya bentuk tombolnya tidak ditulis berulang. Salin kode lengkapnya di bagian [Kode lengkap](#kode-lengkap), lalu jalankan dan coba setiap tombol.
+`TombolAksi` adalah fungsi buatan kita supaya bentuk tombolnya tidak ditulis berulang. Salin kode lengkapnya di bagian [Kode lengkap](#kode-lengkap), lalu periksa susunan tombolnya lewat [mode **Split**](../persiapan/proyek-halo-android.md#melihat-desain-tanpa-menjalankan-aplikasi):
+
+![Mode Split: kode layar Info Toko di kiri, lima tombol Kopi Senja di kanan](../assets/images/dasar-android/studio-toko.png)
+
+Tombol di preview tidak membuka aplikasi lain. Klik **Run**, lalu coba setiap tombol di emulator atau HP.
 
 ## Intent dan keamanan
 

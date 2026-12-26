@@ -84,6 +84,10 @@ Lalu tambahkan receiver di dalam `<application>`, setelah `</activity>`:
 
 Receiver ini harus ada di manifest supaya Android bisa menjalankannya meskipun aplikasi sedang tertutup.
 
+Di langkah berikutnya, buat setiap file baru dengan klik kanan nama package-nya, lalu **New → Kotlin Class/File → File**. Setelah semuanya selesai, susunannya seperti ini:
+
+![Panel Android berisi Alarm.kt, MainActivity.kt, Notifikasi.kt, dan PengingatReceiver](../assets/images/dasar-android/studio-pengingat-file.png)
+
 ## 2. Membuat notifikasi
 
 File `Notifikasi.kt` mirip dengan yang ada di Timer Teh. Bedanya, notifikasi ini membawa pesan ke `MainActivity`:
@@ -211,6 +215,12 @@ Beberapa bagian lain:
 - `rememberSaveable` menjaga isi kolom saat layar diputar.
 - `enabled = pesan.isNotBlank()` mematikan tombol selama pesan masih kosong.
 - `LifecycleResumeEffect` memeriksa ulang izin dan pengingat setiap kali layar kembali aktif, misalnya setelah dari Pengaturan.
+
+Karena `IsiPengingat` hanya menampilkan, desainnya bisa dilihat di [mode **Split**](../persiapan/proyek-halo-android.md#melihat-desain-tanpa-menjalankan-aplikasi) tanpa memasang alarm sungguhan:
+
+![Mode Split: kode IsiPengingat di kiri, kolom pesan dan tiga tombol waktu di kanan](../assets/images/dasar-android/studio-pengingat.png)
+
+Cocokkan posisi kolom dan tombolnya dengan kode di sebelah kiri. Dengan begitu kamu bisa melihat baris mana yang membuat bagian mana.
 
 Komponen Compose seperti `OutlinedTextField` dan `Row` dibahas rinci di Bab 4. Untuk sekarang, cukup salin dari [Kode lengkap](#kode-lengkap).
 

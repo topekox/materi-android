@@ -88,6 +88,7 @@ nav:
       - "Proyek Mini: Pengingat Sederhana": dasar-android/proyek-pengingat-sederhana.md
   - Jetpack Compose:
       - compose/index.md
+      - Composable dan Preview: compose/composable-dan-preview.md
   - Data Lokal:
       - data-lokal/index.md
   - REST API dan Firebase:

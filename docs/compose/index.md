@@ -3,9 +3,9 @@
 Membangun antarmuka aplikasi dengan Kotlin.
 
 !!! info "Sedang disusun"
-    Materi bab ini belum tersedia. Berikut topik yang direncanakan.
+    Topik yang bertautan sudah bisa dibaca. Sisanya masih direncanakan.
 
-- Composable dan preview
+- [Composable dan preview](composable-dan-preview.md)
 - Layout: Column, Row, dan Box
 - Komponen dasar dan input
 - State dan ViewModel

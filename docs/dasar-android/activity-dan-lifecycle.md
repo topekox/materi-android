@@ -85,6 +85,12 @@ Buat proyek baru dengan template **Empty Activity**:
 
 Setelah sync selesai, ganti isi `strings.xml` dan `MainActivity.kt` dengan kode di bagian [Kode lengkap](#kode-lengkap), lalu jalankan.
 
+Sebelum menjalankannya, kamu bisa memeriksa desainnya lewat [mode **Split**](../persiapan/proyek-halo-android.md#melihat-desain-tanpa-menjalankan-aplikasi):
+
+![Mode Split: kode LayarHitungan di kiri, layar dengan tombol Tambah dan Tutup di kanan](../assets/images/dasar-android/studio-siklus.png)
+
+Preview hanya menggambar `LayarHitungan`. `MainActivity` tidak dijalankan, jadi callback lifecycle baru bisa diamati di emulator. Klik **Run**, lalu ketuk **Tambah** beberapa kali:
+
 ![HP menampilkan hitungan Biasa 5 dan Tersimpan 5, dengan tombol Tambah dan Tutup](../assets/images/dasar-android/siklus-tegak.png){ width="270" }
 
 Tombol **Tambah** menaikkan dua hitungan sekaligus. Keduanya terlihat sama, tetapi disimpan dengan cara berbeda. Perbedaannya akan muncul sebentar lagi.
@@ -119,6 +125,10 @@ Catatan tadi muncul di **Logcat**.
     ```text
     package:mine tag:SiklusHidup
     ```
+
+Panelnya muncul di bagian bawah jendela. Gambar ini baru memakai `package:mine`, sehingga catatan bawaan Android dari aplikasi kita masih ikut tampil. Catatan kita adalah yang berlabel `SiklusHidup`:
+
+![Panel Logcat di bawah editor, menampilkan onCreate, onStart, dan onResume dengan label SiklusHidup](../assets/images/dasar-android/studio-siklus-logcat.png)
 
 `package:mine` menampilkan catatan dari aplikasimu saja, dan `tag:` menyaring labelnya. Tanpa penyaring, kamu akan melihat ribuan catatan dari seluruh sistem.
 

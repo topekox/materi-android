@@ -201,6 +201,10 @@ Buka `res` → `values` → `strings.xml`, lalu isi seperti ini:
 --8<-- "kartu-profil/app/src/main/res/values/strings.xml"
 ```
 
+Letaknya di panel **Android** sebelah kiri. Klik dua kali nama filenya untuk membukanya:
+
+![Panel Android dengan folder res, values, dan file strings.xml yang terbuka di editor](../assets/images/dasar-android/studio-profil-file.png)
+
 `app_name` adalah nama aplikasi. Ubah isinya kalau ingin mengganti nama yang tampil di bawah ikon.
 
 ### Teks dengan bagian yang berubah
@@ -340,7 +344,18 @@ fun KartuProfil(modifier: Modifier = Modifier) {
 !!! warning "Hanya di dalam fungsi @Composable"
     Keempat fungsi itu hanya bisa dipanggil dari fungsi bertanda `@Composable`.
 
-Jalankan aplikasinya. Hasilnya sama dengan gambar mode terang di awal artikel.
+### Melihat desainnya
+
+Pilih [mode **Split**](../persiapan/proyek-halo-android.md#melihat-desain-tanpa-menjalankan-aplikasi) di kanan atas editor. Kode tampil di kiri, dan kartunya di kanan:
+
+![Mode Split: kode KartuProfil di kiri, kartu Budi Santoso berwarna hijau di kanan](../assets/images/dasar-android/studio-profil.png)
+
+Perhatikan dua hal di sisi kode:
+
+- Android Studio menampilkan **isi** resource, misalnya `stringResource("Budi Santoso")`, padahal yang tertulis di file adalah `stringResource(R.string.nama)`. Klik teksnya untuk melihat kode aslinya.
+- Ikon kecil di sebelah nomor baris menunjukkan gambar dan warna yang dipakai baris itu.
+
+Coba ubah warna `aksen` di `colors.xml`, lalu lihat preview-nya. Setelah tampilannya sesuai, jalankan aplikasinya. Hasilnya sama dengan gambar mode terang di awal artikel.
 
 ## Resource untuk mode gelap
 

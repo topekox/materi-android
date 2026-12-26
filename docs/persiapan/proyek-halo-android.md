@@ -17,7 +17,10 @@ Setelah menyelesaikan proyek ini, kamu bisa:
 ## 1. Membuat proyek
 
 1. Di halaman Welcome, klik **New Project**. Kalau sedang membuka proyek lain, pilih **File → New → New Project**.
-2. Pilih **Phone and Tablet**, lalu **Empty Activity**, dan klik **Next**.
+2. Pilih **Phone and large screens** di kiri, lalu **Empty Activity**, dan klik **Next**. Di versi Android Studio lain, kategorinya bisa bernama **Phone and Tablet**.
+
+    ![Jendela New Project dengan kategori Phone and large screens dan template Empty Activity terpilih](../assets/images/persiapan/studio-wizard-template.png)
+
 3. Isi seperti ini:
 
     | Kolom | Isi | Artinya |
@@ -26,6 +29,10 @@ Setelah menyelesaikan proyek ini, kamu bisa:
     | **Package name** | `id.belajarandroid.halo` | Identitas unik aplikasi |
     | **Save location** | Folder pilihanmu | Tempat menyimpan proyek |
     | **Minimum SDK** | API 24 | Versi Android terendah yang didukung |
+
+    Halaman isiannya tampak seperti ini. Nilai bawaannya, seperti `My Application`, tinggal diganti:
+
+    ![Halaman isian New Project dengan kolom Name, Package name, Save location, dan Minimum SDK](../assets/images/persiapan/studio-wizard-isian.png)
 
 4. Klik **Finish**, lalu tunggu sampai **Gradle sync** selesai.
 
@@ -54,7 +61,11 @@ Sisanya kita bahas di bab [Dasar Android](../dasar-android/index.md).
 
 ![Bagian atas Android Studio dengan pilihan perangkat, konfigurasi app, dan tombol Run](../assets/images/persiapan/pilih-perangkat-run.png){ width="480" }
 
-Android Studio akan membuat aplikasi, memasangnya, lalu membukanya. Hasilnya:
+Android Studio akan membuat aplikasi, memasangnya, lalu membukanya. Kalau berhasil, muncul pesan **Install successfully finished** di kanan bawah, dan tombol **Stop** berwarna merah di sebelah **Run** menandakan aplikasinya sedang berjalan:
+
+![Android Studio setelah Run ditekan, dengan tombol Stop merah dan pesan Install successfully finished](../assets/images/persiapan/studio-halo-run.png)
+
+Gambar itu diambil setelah teksnya diubah di langkah 4. Pada proyek baru, aplikasinya masih menampilkan teks bawaan:
 
 ![Aplikasi menampilkan teks Hello Android!](../assets/images/persiapan/halo-sebelum.png){ width="270" }
 
@@ -81,6 +92,29 @@ Ganti baris yang disorot menjadi:
 ```
 
 Klik **Run** lagi. Sekarang aplikasi menampilkan **Halo, Android!** seperti gambar di awal artikel.
+
+### Melihat desain tanpa menjalankan aplikasi
+
+Hasil perubahan juga bisa dilihat langsung di Android Studio, tanpa emulator:
+
+1. Buka `MainActivity.kt`.
+2. Di kanan atas editor ada tiga ikon: **Code**, **Split**, dan **Design**. Klik yang tengah, **Split**.
+3. Kalau muncul tulisan **Needs build**, klik ikon **Build & Refresh** di sebelahnya, lalu tunggu.
+
+![Android Studio dalam mode Split: kode MainActivity.kt di kiri, gambar Halo, Android! di kanan](../assets/images/persiapan/studio-halo.png)
+
+| Mode | Yang terlihat |
+|---|---|
+| **Code** | Kode saja |
+| **Split** | Kode di kiri, desain di kanan |
+| **Design** | Desain saja |
+
+Gambar di kanan disebut **preview**. Asalnya dari fungsi `GreetingPreview` yang bertanda `@Preview` di bagian bawah file. Ubah teks di `Greeting`, dan gambarnya ikut berubah.
+
+!!! note "Desain dibuat lewat kode"
+    Di Compose, tombol dan teks tidak ditarik dengan mouse ke layar. Kita menulis kodenya di kiri, lalu melihat hasilnya di kanan. Cara menarik komponen dengan mouse ada di jalur Views/XML.
+
+Preview hanya menggambar tampilan. Untuk mencoba aplikasi yang sebenarnya, tetap klik **Run**.
 
 ### Dari mana kata "Android" berasal?
 

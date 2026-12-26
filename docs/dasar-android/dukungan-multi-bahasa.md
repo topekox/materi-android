@@ -85,6 +85,10 @@ Ada tiga hal baru, yaitu `translatable`, `%1$,d`, dan `plurals`. Yang pertama ki
     --8<-- "kartu-profil-bahasa/app/src/main/res/values-en/strings.xml"
     ```
 
+Di panel **Android**, kedua file dikelompokkan menjadi `strings (2)`. Yang bertanda **(en)** adalah versi Inggris:
+
+![Panel Android dengan strings (2) berisi strings.xml dan strings.xml (en), dan versi Inggris terbuka di editor](../assets/images/dasar-android/studio-bahasa-file.png)
+
 Aturannya:
 
 - `name` harus **sama persis** dengan yang ada di `values`. Yang diterjemahkan hanya isinya.
@@ -195,6 +199,13 @@ fun KartuProfilPreview() {
     }
 }
 ```
+
+Buka [mode **Split**](../persiapan/proyek-halo-android.md#melihat-desain-tanpa-menjalankan-aplikasi). Kedua kartu tampil bersusun, dengan nama dari parameter `name` di atasnya:
+
+![Mode Split dengan dua preview: kartu berbahasa Indonesia di atas dan berbahasa Inggris di bawah](../assets/images/dasar-android/studio-bahasa.png)
+
+!!! note "Angkanya tetap 1.500 di preview Inggris"
+    Di preview ini, `locale` mengganti teksnya tetapi tidak mengganti format angkanya. Di emulator berbahasa Inggris, hasilnya benar: `1,500`. Karena itu, periksa format angka di emulator atau HP.
 
 Ini membantu menemukan teks yang terlalu panjang. Terjemahan sering lebih panjang daripada aslinya, jadi jangan membuat tampilan yang hanya pas untuk satu bahasa.
 

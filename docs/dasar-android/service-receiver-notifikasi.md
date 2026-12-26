@@ -63,6 +63,18 @@ Buat proyek dengan template **Empty Activity**:
 
 Salin `strings.xml` dan `ic_teh.xml` dari bagian [Kode lengkap](#kode-lengkap). Ikon notifikasi harus berupa gambar satu warna dengan latar transparan, karena Android hanya memakai bentuknya.
 
+Selama artikel ini kita akan membuat tiga file Kotlin baru di samping `MainActivity.kt`. Klik kanan nama package-nya, pilih **New → Kotlin Class/File**, lalu pilih **File**. Susunan akhirnya:
+
+![Panel Android berisi BatalReceiver, MainActivity.kt, Notifikasi.kt, dan TimerService.kt](../assets/images/dasar-android/studio-timer-file.png)
+
+| File | Isinya |
+|---|---|
+| `Notifikasi.kt` | Channel dan notifikasi |
+| `BatalReceiver.kt` | Menerima tombol **Batal** di notifikasi |
+| `TimerService.kt` | Hitungan mundur |
+
+File yang hanya berisi satu class ditampilkan tanpa akhiran `.kt`, seperti `BatalReceiver`.
+
 ## Bagian 1: notifikasi
 
 ### Channel
@@ -317,6 +329,12 @@ val sisa by TimerService.sisa.collectAsStateWithLifecycle()
 ```
 
 Setiap kali nilainya berubah, layar ikut diperbarui. `null` berarti timer sedang tidak berjalan. Pemantauannya berhenti otomatis saat layar tidak terlihat.
+
+Di [mode **Split**](../persiapan/proyek-halo-android.md#melihat-desain-tanpa-menjalankan-aplikasi), tampilan saat timer berjalan bisa dilihat tanpa menunggu, karena preview mengisi sisa waktunya sendiri:
+
+![Mode Split: kode layar timer di kiri, tulisan Sisa 12 detik di kanan](../assets/images/dasar-android/studio-timer.png)
+
+Service dan notifikasinya tidak ikut berjalan di preview. Keduanya hanya bisa dicoba di emulator atau HP.
 
 ## Memilih alat yang tepat
 
