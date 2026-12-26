@@ -164,7 +164,7 @@ Siapa namamu? Budi
 Halo, Budi! Selamat belajar Kotlin.
 ```
 
-`val nama` menyimpan teks yang diketik, dan `$nama` menampilkannya. Kata `val` dibahas di artikel berikutnya.
+`val nama` menyimpan teks yang diketik, dan `$nama` menampilkannya. Kata `val` dibahas di [Variabel, tipe data, dan konversi](variabel-dan-tipe-data.md).
 
 ### Membaca angka
 

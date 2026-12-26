@@ -6,7 +6,7 @@ Bahasa yang dipakai di seluruh materi, dari dasar sampai coroutines.
     Topik yang bertautan sudah bisa dibaca. Sisanya masih direncanakan.
 
 - [Program pertama, input, dan output](program-pertama.md)
-- Variabel, tipe data, dan konversi
+- [Variabel, tipe data, dan konversi](variabel-dan-tipe-data.md)
 - Operator
 - Alur kontrol: if, when, dan perulangan
 - Fungsi dan lambda
