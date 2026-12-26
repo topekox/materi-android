@@ -197,7 +197,7 @@ Budi, tahun depan umurmu 21 tahun.
     Exception in thread "main" java.lang.NumberFormatException: For input string: "dua puluh"
     ```
 
-    Cara menanganinya dibahas di topik Null safety.
+    Cara menanganinya dibahas di [Null safety](null-safety.md#menangani-input-yang-salah).
 
 ## Masalah yang sering muncul
 

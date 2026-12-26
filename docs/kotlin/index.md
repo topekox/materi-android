@@ -10,7 +10,7 @@ Bahasa yang dipakai di seluruh materi, dari dasar sampai coroutines.
 - [Operator](operator.md)
 - [Alur kontrol: if, when, dan perulangan](alur-kontrol.md)
 - [Fungsi dan lambda](fungsi-dan-lambda.md)
-- Null safety
+- [Null safety](null-safety.md)
 - Array dan collections
 - Pemrograman berorientasi objek dan data class
 - Coroutines dan Flow
