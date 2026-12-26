@@ -1520,6 +1520,8 @@
           
         
       
+        
+      
     
     
     
@@ -1549,6 +1551,11 @@
 
             </a>
             
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
           </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
@@ -1562,6 +1569,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../compose/composable-dan-preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Composable dan Preview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
           </ul>
@@ -2380,6 +2415,9 @@
 </tbody>
 </table>
 <p>Setelah sync selesai, ganti isi <code>strings.xml</code> dan <code>MainActivity.kt</code> dengan kode di bagian <a href="#kode-lengkap">Kode lengkap</a>, lalu jalankan.</p>
+<p>Sebelum menjalankannya, kamu bisa memeriksa desainnya lewat <a href="../../persiapan/proyek-halo-android/#melihat-desain-tanpa-menjalankan-aplikasi">mode <strong>Split</strong></a>:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/dasar-android/studio-siklus.png" data-desc-position="bottom"><img alt="Mode Split: kode LayarHitungan di kiri, layar dengan tombol Tambah dan Tutup di kanan" src="../../assets/images/dasar-android/studio-siklus.png"></a></p>
+<p>Preview hanya menggambar <code>LayarHitungan</code>. <code>MainActivity</code> tidak dijalankan, jadi callback lifecycle baru bisa diamati di emulator. Klik <strong>Run</strong>, lalu ketuk <strong>Tambah</strong> beberapa kali:</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/dasar-android/siklus-tegak.png" data-desc-position="bottom"><img alt="HP menampilkan hitungan Biasa 5 dan Tersimpan 5, dengan tombol Tambah dan Tutup" src="../../assets/images/dasar-android/siklus-tegak.png" width="270"></a></p>
 <p>Tombol <strong>Tambah</strong> menaikkan dua hitungan sekaligus. Keduanya terlihat sama, tetapi disimpan dengan cara berbeda. Perbedaannya akan muncul sebentar lagi.</p>
 <h3 id="mencatat-setiap-callback">Mencatat setiap callback<a class="headerlink" href="#mencatat-setiap-callback" title="Permanent link">¶</a></h3>
@@ -2410,6 +2448,8 @@
 </span></code></pre></div>
 </li>
 </ol>
+<p>Panelnya muncul di bagian bawah jendela. Gambar ini baru memakai <code>package:mine</code>, sehingga catatan bawaan Android dari aplikasi kita masih ikut tampil. Catatan kita adalah yang berlabel <code>SiklusHidup</code>:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/dasar-android/studio-siklus-logcat.png" data-desc-position="bottom"><img alt="Panel Logcat di bawah editor, menampilkan onCreate, onStart, dan onResume dengan label SiklusHidup" src="../../assets/images/dasar-android/studio-siklus-logcat.png"></a></p>
 <p><code>package:mine</code> menampilkan catatan dari aplikasimu saja, dan <code>tag:</code> menyaring labelnya. Tanpa penyaring, kamu akan melihat ribuan catatan dari seluruh sistem.</p>
 <h2 id="percobaan">Percobaan<a class="headerlink" href="#percobaan" title="Permanent link">¶</a></h2>
 <p>Lakukan satu per satu sambil melihat Logcat. Semua catatan di bawah berasal dari emulator Android 17.</p>

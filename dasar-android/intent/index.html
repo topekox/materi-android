@@ -1525,6 +1525,8 @@
           
         
       
+        
+      
     
     
     
@@ -1554,6 +1556,11 @@
 
             </a>
             
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
           </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
@@ -1567,6 +1574,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../compose/composable-dan-preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Composable dan Preview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
           </ul>
@@ -2373,6 +2408,8 @@
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="na">android:label=</span><span class="s">"@string/judul_pesanan"</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="na">android:theme=</span><span class="s">"@style/Theme.InfoToko"</span><span class="w"> </span><span class="nt">/&gt;</span>
 </span></code></pre></div>
+<p>Manifest ada di folder <code>manifests</code>. Setelah ditambahkan, isinya punya dua <code>&lt;activity&gt;</code>:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/dasar-android/studio-toko-file.png" data-desc-position="bottom"><img alt="AndroidManifest.xml terbuka di editor, dengan MainActivity dan PesananActivity di dalam tag application" src="../../assets/images/dasar-android/studio-toko-file.png"></a></p>
 <p><code>exported="false"</code> berarti layar ini hanya bisa dibuka dari aplikasi kita sendiri. Tidak ada <code>intent-filter</code>, karena layar ini bukan pintu masuk.</p>
 <h3 id="membuka-layar-dan-mengirim-data">Membuka layar dan mengirim data<a class="headerlink" href="#membuka-layar-dan-mengirim-data" title="Permanent link">¶</a></h3>
 <p>Bentuk dasarnya:</p>
@@ -2555,7 +2592,9 @@
 </span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="n">TombolAksi</span><span class="p">(</span><span class="n">stringResource</span><span class="p">(</span><span class="n">R</span><span class="p">.</span><span class="na">string</span><span class="p">.</span><span class="na">telepon</span><span class="p">))</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">context</span><span class="p">.</span><span class="na">bukaTelepon</span><span class="p">(</span><span class="n">NOMOR</span><span class="p">)</span><span class="w"> </span><span class="p">}</span>
 </span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="n">TombolAksi</span><span class="p">(</span><span class="n">stringResource</span><span class="p">(</span><span class="n">R</span><span class="p">.</span><span class="na">string</span><span class="p">.</span><span class="na">situs</span><span class="p">))</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">context</span><span class="p">.</span><span class="na">bukaSitus</span><span class="p">(</span><span class="n">SITUS</span><span class="p">)</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
-<p><code>TombolAksi</code> adalah fungsi buatan kita supaya bentuk tombolnya tidak ditulis berulang. Salin kode lengkapnya di bagian <a href="#kode-lengkap">Kode lengkap</a>, lalu jalankan dan coba setiap tombol.</p>
+<p><code>TombolAksi</code> adalah fungsi buatan kita supaya bentuk tombolnya tidak ditulis berulang. Salin kode lengkapnya di bagian <a href="#kode-lengkap">Kode lengkap</a>, lalu periksa susunan tombolnya lewat <a href="../../persiapan/proyek-halo-android/#melihat-desain-tanpa-menjalankan-aplikasi">mode <strong>Split</strong></a>:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/dasar-android/studio-toko.png" data-desc-position="bottom"><img alt="Mode Split: kode layar Info Toko di kiri, lima tombol Kopi Senja di kanan" src="../../assets/images/dasar-android/studio-toko.png"></a></p>
+<p>Tombol di preview tidak membuka aplikasi lain. Klik <strong>Run</strong>, lalu coba setiap tombol di emulator atau HP.</p>
 <h2 id="intent-dan-keamanan">Intent dan keamanan<a class="headerlink" href="#intent-dan-keamanan" title="Permanent link">¶</a></h2>
 <ul>
 <li><strong>Jangan menitipkan data rahasia</strong> seperti kata sandi di intent implisit. Kamu tidak tahu aplikasi mana yang akan menerimanya.</li>

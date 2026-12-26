@@ -1464,6 +1464,8 @@
           
         
       
+        
+      
     
     
     
@@ -1493,6 +1495,11 @@
 
             </a>
             
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
           </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
@@ -1506,6 +1513,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../compose/composable-dan-preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Composable dan Preview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
           </ul>
@@ -2261,6 +2296,8 @@
 </span></code></pre></div>
 </li>
 </ol>
+<p>Di panel <strong>Android</strong>, kedua file dikelompokkan menjadi <code>strings (2)</code>. Yang bertanda <strong>(en)</strong> adalah versi Inggris:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/dasar-android/studio-bahasa-file.png" data-desc-position="bottom"><img alt="Panel Android dengan strings (2) berisi strings.xml dan strings.xml (en), dan versi Inggris terbuka di editor" src="../../assets/images/dasar-android/studio-bahasa-file.png"></a></p>
 <p>Aturannya:</p>
 <ul>
 <li><code>name</code> harus <strong>sama persis</strong> dengan yang ada di <code>values</code>. Yang diterjemahkan hanya isinya.</li>
@@ -2376,6 +2413,12 @@
 </span><span id="__span-9-7"><a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a><span class="w">    </span><span class="p">}</span>
 </span><span id="__span-9-8"><a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a><span class="p">}</span>
 </span></code></pre></div>
+<p>Buka <a href="../../persiapan/proyek-halo-android/#melihat-desain-tanpa-menjalankan-aplikasi">mode <strong>Split</strong></a>. Kedua kartu tampil bersusun, dengan nama dari parameter <code>name</code> di atasnya:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/dasar-android/studio-bahasa.png" data-desc-position="bottom"><img alt="Mode Split dengan dua preview: kartu berbahasa Indonesia di atas dan berbahasa Inggris di bawah" src="../../assets/images/dasar-android/studio-bahasa.png"></a></p>
+<div class="admonition note">
+<p class="admonition-title">Angkanya tetap 1.500 di preview Inggris</p>
+<p>Di preview ini, <code>locale</code> mengganti teksnya tetapi tidak mengganti format angkanya. Di emulator berbahasa Inggris, hasilnya benar: <code>1,500</code>. Karena itu, periksa format angka di emulator atau HP.</p>
+</div>
 <p>Ini membantu menemukan teks yang terlalu panjang. Terjemahan sering lebih panjang daripada aslinya, jadi jangan membuat tampilan yang hanya pas untuk satu bahasa.</p>
 <h2 id="langkah-6-pilihan-bahasa-per-aplikasi">Langkah 6: pilihan bahasa per aplikasi<a class="headerlink" href="#langkah-6-pilihan-bahasa-per-aplikasi" title="Permanent link">¶</a></h2>
 <p>Sejak Android 13, pengguna bisa memilih bahasa untuk satu aplikasi saja, tanpa mengganti bahasa HP. Supaya aplikasimu mendukungnya, lakukan dua hal.</p>

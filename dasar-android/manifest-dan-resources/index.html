@@ -1305,6 +1305,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Memakai resource di Compose">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#melihat-desainnya" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Melihat desainnya
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1598,6 +1615,8 @@
           
         
       
+        
+      
     
     
     
@@ -1627,6 +1646,11 @@
 
             </a>
             
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
           </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
@@ -1640,6 +1664,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../compose/composable-dan-preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Composable dan Preview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
           </ul>
@@ -2237,6 +2289,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Memakai resource di Compose">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#melihat-desainnya" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Melihat desainnya
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -2677,6 +2746,8 @@
 </span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="w">    </span><span class="nt">&lt;string</span><span class="w"> </span><span class="na">name=</span><span class="s">"foto_profil"</span><span class="nt">&gt;</span>Gambar<span class="w"> </span>profil<span class="nt">&lt;/string&gt;</span>
 </span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="nt">&lt;/resources&gt;</span>
 </span></code></pre></div>
+<p>Letaknya di panel <strong>Android</strong> sebelah kiri. Klik dua kali nama filenya untuk membukanya:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/dasar-android/studio-profil-file.png" data-desc-position="bottom"><img alt="Panel Android dengan folder res, values, dan file strings.xml yang terbuka di editor" src="../../assets/images/dasar-android/studio-profil-file.png"></a></p>
 <p><code>app_name</code> adalah nama aplikasi. Ubah isinya kalau ingin mengganti nama yang tampil di bawah ikon.</p>
 <h3 id="teks-dengan-bagian-yang-berubah">Teks dengan bagian yang berubah<a class="headerlink" href="#teks-dengan-bagian-yang-berubah" title="Permanent link">¶</a></h3>
 <p>Perhatikan <code>sapaan</code>. Bagian <code>%1$s</code> adalah tempat kosong yang diisi dari kode:</p>
@@ -2910,7 +2981,15 @@
 <p class="admonition-title">Hanya di dalam fungsi @Composable</p>
 <p>Keempat fungsi itu hanya bisa dipanggil dari fungsi bertanda <code>@Composable</code>.</p>
 </div>
-<p>Jalankan aplikasinya. Hasilnya sama dengan gambar mode terang di awal artikel.</p>
+<h3 id="melihat-desainnya">Melihat desainnya<a class="headerlink" href="#melihat-desainnya" title="Permanent link">¶</a></h3>
+<p>Pilih <a href="../../persiapan/proyek-halo-android/#melihat-desain-tanpa-menjalankan-aplikasi">mode <strong>Split</strong></a> di kanan atas editor. Kode tampil di kiri, dan kartunya di kanan:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/dasar-android/studio-profil.png" data-desc-position="bottom"><img alt="Mode Split: kode KartuProfil di kiri, kartu Budi Santoso berwarna hijau di kanan" src="../../assets/images/dasar-android/studio-profil.png"></a></p>
+<p>Perhatikan dua hal di sisi kode:</p>
+<ul>
+<li>Android Studio menampilkan <strong>isi</strong> resource, misalnya <code>stringResource("Budi Santoso")</code>, padahal yang tertulis di file adalah <code>stringResource(R.string.nama)</code>. Klik teksnya untuk melihat kode aslinya.</li>
+<li>Ikon kecil di sebelah nomor baris menunjukkan gambar dan warna yang dipakai baris itu.</li>
+</ul>
+<p>Coba ubah warna <code>aksen</code> di <code>colors.xml</code>, lalu lihat preview-nya. Setelah tampilannya sesuai, jalankan aplikasinya. Hasilnya sama dengan gambar mode terang di awal artikel.</p>
 <h2 id="resource-untuk-mode-gelap">Resource untuk mode gelap<a class="headerlink" href="#resource-untuk-mode-gelap" title="Permanent link">¶</a></h2>
 <p>Hijau tua sulit dibaca di latar gelap. Kita sediakan warna lain <strong>tanpa mengubah kode Kotlin</strong>.</p>
 <ol>

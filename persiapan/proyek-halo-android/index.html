@@ -599,6 +599,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#melihat-desain-tanpa-menjalankan-aplikasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Melihat desain tanpa menjalankan aplikasi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#dari-mana-kata-android-berasal" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1398,6 +1409,8 @@
           
         
       
+        
+      
     
     
     
@@ -1427,6 +1440,11 @@
 
             </a>
             
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
           </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
@@ -1440,6 +1458,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../compose/composable-dan-preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Composable dan Preview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
           </ul>
@@ -1841,6 +1887,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#melihat-desain-tanpa-menjalankan-aplikasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Melihat desain tanpa menjalankan aplikasi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#dari-mana-kata-android-berasal" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2015,7 +2072,10 @@
 <h2 id="1-membuat-proyek">1. Membuat proyek<a class="headerlink" href="#1-membuat-proyek" title="Permanent link">¶</a></h2>
 <ol>
 <li>Di halaman Welcome, klik <strong>New Project</strong>. Kalau sedang membuka proyek lain, pilih <strong>File → New → New Project</strong>.</li>
-<li>Pilih <strong>Phone and Tablet</strong>, lalu <strong>Empty Activity</strong>, dan klik <strong>Next</strong>.</li>
+<li>
+<p>Pilih <strong>Phone and large screens</strong> di kiri, lalu <strong>Empty Activity</strong>, dan klik <strong>Next</strong>. Di versi Android Studio lain, kategorinya bisa bernama <strong>Phone and Tablet</strong>.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/persiapan/studio-wizard-template.png" data-desc-position="bottom"><img alt="Jendela New Project dengan kategori Phone and large screens dan template Empty Activity terpilih" src="../../assets/images/persiapan/studio-wizard-template.png"></a></p>
+</li>
 <li>
 <p>Isi seperti ini:</p>
 <table>
@@ -2049,6 +2109,8 @@
 </tr>
 </tbody>
 </table>
+<p>Halaman isiannya tampak seperti ini. Nilai bawaannya, seperti <code>My Application</code>, tinggal diganti:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/persiapan/studio-wizard-isian.png" data-desc-position="bottom"><img alt="Halaman isian New Project dengan kolom Name, Package name, Save location, dan Minimum SDK" src="../../assets/images/persiapan/studio-wizard-isian.png"></a></p>
 </li>
 <li>
 <p>Klik <strong>Finish</strong>, lalu tunggu sampai <strong>Gradle sync</strong> selesai.</p>
@@ -2094,7 +2156,9 @@
 <li>Klik tombol <strong>Run</strong> (ikon segitiga hijau).</li>
 </ol>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/persiapan/pilih-perangkat-run.png" data-desc-position="bottom"><img alt="Bagian atas Android Studio dengan pilihan perangkat, konfigurasi app, dan tombol Run" src="../../assets/images/persiapan/pilih-perangkat-run.png" width="480"></a></p>
-<p>Android Studio akan membuat aplikasi, memasangnya, lalu membukanya. Hasilnya:</p>
+<p>Android Studio akan membuat aplikasi, memasangnya, lalu membukanya. Kalau berhasil, muncul pesan <strong>Install successfully finished</strong> di kanan bawah, dan tombol <strong>Stop</strong> berwarna merah di sebelah <strong>Run</strong> menandakan aplikasinya sedang berjalan:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/persiapan/studio-halo-run.png" data-desc-position="bottom"><img alt="Android Studio setelah Run ditekan, dengan tombol Stop merah dan pesan Install successfully finished" src="../../assets/images/persiapan/studio-halo-run.png"></a></p>
+<p>Gambar itu diambil setelah teksnya diubah di langkah 4. Pada proyek baru, aplikasinya masih menampilkan teks bawaan:</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/persiapan/halo-sebelum.png" data-desc-position="bottom"><img alt="Aplikasi menampilkan teks Hello Android!" src="../../assets/images/persiapan/halo-sebelum.png" width="270"></a></p>
 <p>Selamat, aplikasi pertamamu sudah berjalan!</p>
 <h2 id="4-mengubah-teks">4. Mengubah teks<a class="headerlink" href="#4-mengubah-teks" title="Permanent link">¶</a></h2>
@@ -2111,6 +2175,42 @@
 <div class="language-kotlin highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="w">        </span><span class="n">text</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"Halo, </span><span class="si">$</span><span class="n">name</span><span class="s">!"</span><span class="p">,</span>
 </span></code></pre></div>
 <p>Klik <strong>Run</strong> lagi. Sekarang aplikasi menampilkan <strong>Halo, Android!</strong> seperti gambar di awal artikel.</p>
+<h3 id="melihat-desain-tanpa-menjalankan-aplikasi">Melihat desain tanpa menjalankan aplikasi<a class="headerlink" href="#melihat-desain-tanpa-menjalankan-aplikasi" title="Permanent link">¶</a></h3>
+<p>Hasil perubahan juga bisa dilihat langsung di Android Studio, tanpa emulator:</p>
+<ol>
+<li>Buka <code>MainActivity.kt</code>.</li>
+<li>Di kanan atas editor ada tiga ikon: <strong>Code</strong>, <strong>Split</strong>, dan <strong>Design</strong>. Klik yang tengah, <strong>Split</strong>.</li>
+<li>Kalau muncul tulisan <strong>Needs build</strong>, klik ikon <strong>Build &amp; Refresh</strong> di sebelahnya, lalu tunggu.</li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/persiapan/studio-halo.png" data-desc-position="bottom"><img alt="Android Studio dalam mode Split: kode MainActivity.kt di kiri, gambar Halo, Android! di kanan" src="../../assets/images/persiapan/studio-halo.png"></a></p>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Yang terlihat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Code</strong></td>
+<td>Kode saja</td>
+</tr>
+<tr>
+<td><strong>Split</strong></td>
+<td>Kode di kiri, desain di kanan</td>
+</tr>
+<tr>
+<td><strong>Design</strong></td>
+<td>Desain saja</td>
+</tr>
+</tbody>
+</table>
+<p>Gambar di kanan disebut <strong>preview</strong>. Asalnya dari fungsi <code>GreetingPreview</code> yang bertanda <code>@Preview</code> di bagian bawah file. Ubah teks di <code>Greeting</code>, dan gambarnya ikut berubah.</p>
+<div class="admonition note">
+<p class="admonition-title">Desain dibuat lewat kode</p>
+<p>Di Compose, tombol dan teks tidak ditarik dengan mouse ke layar. Kita menulis kodenya di kiri, lalu melihat hasilnya di kanan. Cara menarik komponen dengan mouse ada di jalur Views/XML.</p>
+</div>
+<p>Preview hanya menggambar tampilan. Untuk mencoba aplikasi yang sebenarnya, tetap klik <strong>Run</strong>.</p>
 <h3 id="dari-mana-kata-android-berasal">Dari mana kata "Android" berasal?<a class="headerlink" href="#dari-mana-kata-android-berasal" title="Permanent link">¶</a></h3>
 <p>Di dalam <code>MainActivity</code>, fungsi <code>Greeting</code> dipanggil seperti ini:</p>
 <div class="language-kotlin highlight"><span class="filename">MainActivity.kt</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">Greeting</span><span class="p">(</span>

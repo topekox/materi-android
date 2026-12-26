@@ -1553,6 +1553,8 @@
           
         
       
+        
+      
     
     
     
@@ -1582,6 +1584,11 @@
 
             </a>
             
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
           </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
@@ -1595,6 +1602,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../compose/composable-dan-preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Composable dan Preview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
           </ul>
@@ -2398,6 +2433,31 @@
 </tbody>
 </table>
 <p>Salin <code>strings.xml</code> dan <code>ic_teh.xml</code> dari bagian <a href="#kode-lengkap">Kode lengkap</a>. Ikon notifikasi harus berupa gambar satu warna dengan latar transparan, karena Android hanya memakai bentuknya.</p>
+<p>Selama artikel ini kita akan membuat tiga file Kotlin baru di samping <code>MainActivity.kt</code>. Klik kanan nama package-nya, pilih <strong>New → Kotlin Class/File</strong>, lalu pilih <strong>File</strong>. Susunan akhirnya:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/dasar-android/studio-timer-file.png" data-desc-position="bottom"><img alt="Panel Android berisi BatalReceiver, MainActivity.kt, Notifikasi.kt, dan TimerService.kt" src="../../assets/images/dasar-android/studio-timer-file.png"></a></p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Isinya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Notifikasi.kt</code></td>
+<td>Channel dan notifikasi</td>
+</tr>
+<tr>
+<td><code>BatalReceiver.kt</code></td>
+<td>Menerima tombol <strong>Batal</strong> di notifikasi</td>
+</tr>
+<tr>
+<td><code>TimerService.kt</code></td>
+<td>Hitungan mundur</td>
+</tr>
+</tbody>
+</table>
+<p>File yang hanya berisi satu class ditampilkan tanpa akhiran <code>.kt</code>, seperti <code>BatalReceiver</code>.</p>
 <h2 id="bagian-1-notifikasi">Bagian 1: notifikasi<a class="headerlink" href="#bagian-1-notifikasi" title="Permanent link">¶</a></h2>
 <h3 id="channel">Channel<a class="headerlink" href="#channel" title="Permanent link">¶</a></h3>
 <p>Sejak Android 8, setiap notifikasi harus masuk ke sebuah <strong>channel</strong>, yaitu kelompok notifikasi. Pengguna bisa mematikan satu kelompok tanpa mematikan yang lain.</p>
@@ -2682,6 +2742,9 @@
 <div class="language-kotlin highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="kd">val</span><span class="w"> </span><span class="nv">sisa</span><span class="w"> </span><span class="k">by</span><span class="w"> </span><span class="n">TimerService</span><span class="p">.</span><span class="na">sisa</span><span class="p">.</span><span class="na">collectAsStateWithLifecycle</span><span class="p">()</span>
 </span></code></pre></div>
 <p>Setiap kali nilainya berubah, layar ikut diperbarui. <code>null</code> berarti timer sedang tidak berjalan. Pemantauannya berhenti otomatis saat layar tidak terlihat.</p>
+<p>Di <a href="../../persiapan/proyek-halo-android/#melihat-desain-tanpa-menjalankan-aplikasi">mode <strong>Split</strong></a>, tampilan saat timer berjalan bisa dilihat tanpa menunggu, karena preview mengisi sisa waktunya sendiri:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/dasar-android/studio-timer.png" data-desc-position="bottom"><img alt="Mode Split: kode layar timer di kiri, tulisan Sisa 12 detik di kanan" src="../../assets/images/dasar-android/studio-timer.png"></a></p>
+<p>Service dan notifikasinya tidak ikut berjalan di preview. Keduanya hanya bisa dicoba di emulator atau HP.</p>
 <h2 id="memilih-alat-yang-tepat">Memilih alat yang tepat<a class="headerlink" href="#memilih-alat-yang-tepat" title="Permanent link">¶</a></h2>
 <p>Foreground service bukan jawaban untuk semua pekerjaan di latar belakang:</p>
 <table>
