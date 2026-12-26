@@ -80,6 +80,7 @@ nav:
       - dasar-android/index.md
       - Struktur Proyek dan Gradle: dasar-android/struktur-proyek-dan-gradle.md
       - Manifest dan Resources: dasar-android/manifest-dan-resources.md
+      - Dukungan Multi-bahasa: dasar-android/dukungan-multi-bahasa.md
   - Jetpack Compose:
       - compose/index.md
   - Data Lokal:
