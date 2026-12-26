@@ -353,6 +353,60 @@ Untuk menampilkan isi array, pakai `joinToString()`. `println(angka)` hanya mena
 - `filter`, `map`, dan `sorted` menghasilkan data baru tanpa mengubah aslinya.
 - Indeks dimulai dari 0.
 
+## Kode lengkap
+
+Klik nama file untuk melihat isinya, termasuk `package` dan `import`.
+
+??? example "DaftarBuah.kt"
+    ```kotlin title="DaftarBuah.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/DaftarBuah.kt"
+    ```
+
+??? example "DaftarBelanja.kt"
+    ```kotlin title="DaftarBelanja.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/DaftarBelanja.kt"
+    ```
+
+??? example "ContohSet.kt"
+    ```kotlin title="ContohSet.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/ContohSet.kt"
+    ```
+
+??? example "ContohMap.kt"
+    ```kotlin title="ContohMap.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/ContohMap.kt"
+    ```
+
+??? example "OlahData.kt"
+    ```kotlin title="OlahData.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/OlahData.kt"
+    ```
+
+??? example "DaftarTugas.kt"
+    ```kotlin title="DaftarTugas.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/DaftarTugas.kt"
+    ```
+
+??? example "ContohArray.kt"
+    ```kotlin title="ContohArray.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/ContohArray.kt"
+    ```
+
+??? example "ListDuaDimensi.kt"
+    ```kotlin title="ListDuaDimensi.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/ListDuaDimensi.kt"
+    ```
+
+??? example "NamaPanjang.kt (jawaban latihan)"
+    ```kotlin title="NamaPanjang.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/NamaPanjang.kt"
+    ```
+
+??? example "HitungKata.kt (jawaban latihan)"
+    ```kotlin title="HitungKata.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/HitungKata.kt"
+    ```
+
 ## Referensi
 
 - [Ringkasan collections](https://kotlinlang.org/docs/collections-overview.html)

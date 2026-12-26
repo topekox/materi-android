@@ -398,6 +398,60 @@ Keduanya dipanggil lewat nama class, tanpa membuat objek dulu.
 - Class perlu `open` supaya bisa diwariskan.
 - Interface menjelaskan kemampuan, dan satu class boleh memakai beberapa.
 
+## Kode lengkap
+
+Klik nama file untuk melihat isinya, termasuk `package` dan `import`.
+
+??? example "KelasDasar.kt"
+    ```kotlin title="KelasDasar.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/KelasDasar.kt"
+    ```
+
+??? example "ContohRekening.kt"
+    ```kotlin title="ContohRekening.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/ContohRekening.kt"
+    ```
+
+??? example "ContohDataClass.kt"
+    ```kotlin title="ContohDataClass.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/ContohDataClass.kt"
+    ```
+
+??? example "StatusPesanan.kt"
+    ```kotlin title="StatusPesanan.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/StatusPesanan.kt"
+    ```
+
+??? example "Pewarisan.kt"
+    ```kotlin title="Pewarisan.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/Pewarisan.kt"
+    ```
+
+??? example "BentukAbstrak.kt"
+    ```kotlin title="BentukAbstrak.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/BentukAbstrak.kt"
+    ```
+
+??? example "ContohInterface.kt"
+    ```kotlin title="ContohInterface.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/ContohInterface.kt"
+    ```
+
+??? example "ContohObject.kt"
+    ```kotlin title="ContohObject.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/ContohObject.kt"
+    ```
+
+??? example "ContohPenghitung.kt (jawaban latihan)"
+    ```kotlin title="ContohPenghitung.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/ContohPenghitung.kt"
+    ```
+
+??? example "DaftarBuku.kt (jawaban latihan)"
+    ```kotlin title="DaftarBuku.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/DaftarBuku.kt"
+    ```
+
 ## Referensi
 
 - [Class](https://kotlinlang.org/docs/classes.html)

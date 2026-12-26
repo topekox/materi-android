@@ -301,6 +301,65 @@ fun main() {
 - `while` memeriksa syarat di awal, sedangkan `do-while` di akhir.
 - `break` menghentikan perulangan, dan `continue` melewati satu putaran.
 
+## Kode lengkap
+
+Klik nama file untuk melihat isinya, termasuk `package` dan `import`.
+
+??? example "NilaiUjian.kt"
+    ```kotlin title="NilaiUjian.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/NilaiUjian.kt"
+    ```
+
+??? example "IfSebagaiNilai.kt"
+    ```kotlin title="IfSebagaiNilai.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/IfSebagaiNilai.kt"
+    ```
+
+??? example "JenisHari.kt"
+    ```kotlin title="JenisHari.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/JenisHari.kt"
+    ```
+
+??? example "KategoriUmur.kt"
+    ```kotlin title="KategoriUmur.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/KategoriUmur.kt"
+    ```
+
+??? example "PerulanganWhile.kt"
+    ```kotlin title="PerulanganWhile.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/PerulanganWhile.kt"
+    ```
+
+??? example "MintaPin.kt"
+    ```kotlin title="MintaPin.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/MintaPin.kt"
+    ```
+
+??? example "BreakContinue.kt"
+    ```kotlin title="BreakContinue.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/BreakContinue.kt"
+    ```
+
+??? example "TebakAngka.kt"
+    ```kotlin title="TebakAngka.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/TebakAngka.kt"
+    ```
+
+??? example "PerulanganFor.kt"
+    ```kotlin title="PerulanganFor.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/PerulanganFor.kt"
+    ```
+
+??? example "TabelPerkalian.kt (jawaban latihan)"
+    ```kotlin title="TabelPerkalian.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/TabelPerkalian.kt"
+    ```
+
+??? example "FizzBuzz.kt (jawaban latihan)"
+    ```kotlin title="FizzBuzz.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/FizzBuzz.kt"
+    ```
+
 ## Referensi
 
 - [Kondisi dan perulangan](https://kotlinlang.org/docs/control-flow.html)

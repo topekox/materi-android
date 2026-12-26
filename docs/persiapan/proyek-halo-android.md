@@ -181,6 +181,15 @@ Muat ulang halaman repository. Kalau file proyek sudah terlihat, proyek mini ini
 
 Bab 1 selesai. Berikutnya, kita belajar bahasa pemrogramannya di [Bab 2: Kotlin](../kotlin/index.md).
 
+## Kode lengkap
+
+Hasil akhir proyek ini:
+
+??? example "MainActivity.kt"
+    ```kotlin title="MainActivity.kt"
+    --8<-- "app/src/main/java/id/belajarandroid/halo/MainActivity.kt"
+    ```
+
 ## Referensi
 
 - [Membuat proyek Android](https://developer.android.com/studio/projects/create-project)

@@ -276,6 +276,40 @@ Tanda `*` berarti perkalian. Operator lainnya dibahas di [Operator](operator.md)
 - Kotlin bisa menebak tipe dari nilai awal, tetapi tipe itu tidak bisa berubah.
 - Konversi harus ditulis dengan jelas, misalnya `toInt()`.
 
+## Kode lengkap
+
+Klik nama file untuk melihat isinya, termasuk `package` dan `import`.
+
+??? example "Variabel.kt"
+    ```kotlin title="Variabel.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/Variabel.kt"
+    ```
+
+??? example "TipeData.kt"
+    ```kotlin title="TipeData.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/TipeData.kt"
+    ```
+
+??? example "BatasInt.kt"
+    ```kotlin title="BatasInt.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/BatasInt.kt"
+    ```
+
+??? example "Konversi.kt"
+    ```kotlin title="Konversi.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/Konversi.kt"
+    ```
+
+??? example "TotalBelanja.kt"
+    ```kotlin title="TotalBelanja.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/TotalBelanja.kt"
+    ```
+
+??? example "LuasPersegiPanjang.kt (jawaban latihan)"
+    ```kotlin title="LuasPersegiPanjang.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/LuasPersegiPanjang.kt"
+    ```
+
 ## Referensi
 
 - [Variabel di Kotlin](https://kotlinlang.org/docs/basic-syntax.html#variables)

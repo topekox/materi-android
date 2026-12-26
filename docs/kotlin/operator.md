@@ -284,6 +284,45 @@ Tidak perlu menghafal semuanya. Pakai kurung supaya maksudnya jelas.
 
 Di [Alur kontrol](alur-kontrol.md), syarat-syarat ini dipakai untuk menentukan jalannya program.
 
+## Kode lengkap
+
+Klik nama file untuk melihat isinya, termasuk `package` dan `import`.
+
+??? example "OperatorAritmetika.kt"
+    ```kotlin title="OperatorAritmetika.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/OperatorAritmetika.kt"
+    ```
+
+??? example "BagiTagihan.kt"
+    ```kotlin title="BagiTagihan.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/BagiTagihan.kt"
+    ```
+
+??? example "OperatorPenugasan.kt"
+    ```kotlin title="OperatorPenugasan.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/OperatorPenugasan.kt"
+    ```
+
+??? example "UrutanIncrement.kt"
+    ```kotlin title="UrutanIncrement.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/UrutanIncrement.kt"
+    ```
+
+??? example "OperatorLogika.kt"
+    ```kotlin title="OperatorLogika.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/OperatorLogika.kt"
+    ```
+
+??? example "OperatorPerbandingan.kt"
+    ```kotlin title="OperatorPerbandingan.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/OperatorPerbandingan.kt"
+    ```
+
+??? example "KonversiDetik.kt (jawaban latihan)"
+    ```kotlin title="KonversiDetik.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/KonversiDetik.kt"
+    ```
+
 ## Referensi
 
 - [Kata kunci dan operator Kotlin](https://kotlinlang.org/docs/keyword-reference.html#operators-and-special-symbols)

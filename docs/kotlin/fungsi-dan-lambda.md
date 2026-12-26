@@ -279,6 +279,50 @@ Kalau lambda masih terasa asing, itu wajar. Kita akan memakainya lagi saat memba
 - Lambda adalah fungsi tanpa nama yang bisa dikirim ke fungsi lain.
 - Trailing lambda adalah pola utama di Jetpack Compose.
 
+## Kode lengkap
+
+Klik nama file untuk melihat isinya, termasuk `package` dan `import`.
+
+??? example "FungsiDasar.kt"
+    ```kotlin title="FungsiDasar.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/FungsiDasar.kt"
+    ```
+
+??? example "ParameterBawaan.kt"
+    ```kotlin title="ParameterBawaan.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/ParameterBawaan.kt"
+    ```
+
+??? example "Overloading.kt"
+    ```kotlin title="Overloading.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/Overloading.kt"
+    ```
+
+??? example "Vararg.kt"
+    ```kotlin title="Vararg.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/Vararg.kt"
+    ```
+
+??? example "LambdaDasar.kt"
+    ```kotlin title="LambdaDasar.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/LambdaDasar.kt"
+    ```
+
+??? example "FungsiTingkatTinggi.kt"
+    ```kotlin title="FungsiTingkatTinggi.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/FungsiTingkatTinggi.kt"
+    ```
+
+??? example "KonversiSuhu.kt (jawaban latihan)"
+    ```kotlin title="KonversiSuhu.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/KonversiSuhu.kt"
+    ```
+
+??? example "HitungDiskon.kt (jawaban latihan)"
+    ```kotlin title="HitungDiskon.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/HitungDiskon.kt"
+    ```
+
 ## Referensi
 
 - [Fungsi](https://kotlinlang.org/docs/functions.html)

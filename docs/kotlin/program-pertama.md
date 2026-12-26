@@ -256,6 +256,35 @@ Budi, tahun depan umurmu 21 tahun.
 - `$nama` dan `${...}` menyisipkan nilai ke dalam teks.
 - `readln()` membaca input sebagai teks, dan `toInt()` mengubahnya menjadi bilangan bulat.
 
+## Kode lengkap
+
+Klik nama file untuk melihat isinya, termasuk `package` dan `import`.
+
+??? example "ProgramPertama.kt"
+    ```kotlin title="ProgramPertama.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/ProgramPertama.kt"
+    ```
+
+??? example "Perkenalan.kt"
+    ```kotlin title="Perkenalan.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/Perkenalan.kt"
+    ```
+
+??? example "UmurTahunDepan.kt"
+    ```kotlin title="UmurTahunDepan.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/UmurTahunDepan.kt"
+    ```
+
+??? example "Output.kt"
+    ```kotlin title="Output.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/Output.kt"
+    ```
+
+??? example "KartuNama.kt (jawaban latihan)"
+    ```kotlin title="KartuNama.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/KartuNama.kt"
+    ```
+
 ## Referensi
 
 - [Sintaks dasar Kotlin](https://kotlinlang.org/docs/basic-syntax.html)

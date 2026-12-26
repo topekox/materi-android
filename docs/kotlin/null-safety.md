@@ -283,6 +283,55 @@ Luas: 20
 - Hindari `!!`, karena bisa menghentikan program.
 - `toIntOrNull()` menangani input yang bukan angka dengan aman.
 
+## Kode lengkap
+
+Klik nama file untuk melihat isinya, termasuk `package` dan `import`.
+
+??? example "NullDasar.kt"
+    ```kotlin title="NullDasar.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/NullDasar.kt"
+    ```
+
+??? example "PeriksaNull.kt"
+    ```kotlin title="PeriksaNull.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/PeriksaNull.kt"
+    ```
+
+??? example "SafeCall.kt"
+    ```kotlin title="SafeCall.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/SafeCall.kt"
+    ```
+
+??? example "NullDenganLet.kt"
+    ```kotlin title="NullDenganLet.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/NullDenganLet.kt"
+    ```
+
+??? example "TandaSeru.kt"
+    ```kotlin title="TandaSeru.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/TandaSeru.kt"
+    ```
+
+??? example "InputAman.kt"
+    ```kotlin title="InputAman.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/InputAman.kt"
+    ```
+
+??? example "MintaAngka.kt"
+    ```kotlin title="MintaAngka.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/MintaAngka.kt"
+    ```
+
+??? example "NamaTampilan.kt (jawaban latihan)"
+    ```kotlin title="NamaTampilan.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/NamaTampilan.kt"
+    ```
+
+??? example "BagiTagihanAman.kt (jawaban latihan)"
+    ```kotlin title="BagiTagihanAman.kt"
+    --8<-- "latihan-kotlin/src/main/java/id/belajarandroid/latihan/BagiTagihanAman.kt"
+    ```
+
 ## Referensi
 
 - [Null safety](https://kotlinlang.org/docs/null-safety.html)

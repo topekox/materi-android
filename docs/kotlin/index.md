@@ -3,7 +3,7 @@
 Bahasa yang dipakai di seluruh materi, dari dasar sampai coroutines.
 
 !!! info "Sedang disusun"
-    Topik yang bertautan sudah bisa dibaca. Sisanya masih direncanakan.
+    Semua topik sudah bisa dibaca. Proyek mininya masih direncanakan.
 
 - [Program pertama, input, dan output](program-pertama.md)
 - [Variabel, tipe data, dan konversi](variabel-dan-tipe-data.md)
@@ -13,7 +13,7 @@ Bahasa yang dipakai di seluruh materi, dari dasar sampai coroutines.
 - [Null safety](null-safety.md)
 - [Array dan collections](array-dan-collections.md)
 - [Pemrograman berorientasi objek dan data class](oop-dan-data-class.md)
-- Coroutines dan Flow
+- [Coroutines dan Flow](coroutines-dan-flow.md)
 
 ## Proyek mini
 
