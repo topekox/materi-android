@@ -408,7 +408,7 @@ Jalankan dengan `./gradlew test`.
 - Beri batas waktu, dan ulangi hanya gangguan sementara dengan jeda yang makin panjang.
 - Tampilkan kapan datanya terakhir diperbarui.
 
-Sejauh ini kita hanya **membaca** data milik orang lain. Artikel berikutnya mengenalkan Firebase, supaya aplikasimu bisa menyimpan datanya sendiri di internet.
+Sejauh ini kita hanya **membaca** data milik orang lain. Di [Mengenal Firebase](mengenal-firebase.md), kita mulai menyiapkan server supaya aplikasimu bisa menyimpan datanya sendiri di internet.
 
 ## Kode lengkap
 
