@@ -9,7 +9,7 @@ Dasar sistem UI lama, berguna saat membaca atau merawat proyek yang belum memaka
 - [Widget dasar dan View Binding](widget-dan-view-binding.md)
 - [RecyclerView](recyclerview.md)
 - [WebView](webview.md)
-- Fragment dan pengiriman data
+- [Fragment dan pengiriman data](fragment.md)
 
 ## Proyek mini
 

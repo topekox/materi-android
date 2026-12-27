@@ -137,6 +137,7 @@ nav:
       - Widget Dasar dan View Binding: views/widget-dan-view-binding.md
       - RecyclerView: views/recyclerview.md
       - WebView: views/webview.md
+      - Fragment dan Pengiriman Data: views/fragment.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

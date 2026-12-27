@@ -121,7 +121,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 9.2 [Widget dasar dan View Binding](views/widget-dan-view-binding.md)
     - 9.3 [RecyclerView](views/recyclerview.md)
     - 9.4 [WebView](views/webview.md)
-    - 9.5 Fragment dan pengiriman data
+    - 9.5 [Fragment dan pengiriman data](views/fragment.md)
     - Proyek mini: **Daftar kontak**
 
     [Buka halaman bab](views/index.md)

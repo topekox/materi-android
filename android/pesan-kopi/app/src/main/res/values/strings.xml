@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pesan Kopi</string>
+    <string name="kopi_susu">Kopi susu</string>
+    <string name="kopi_hitam">Kopi hitam</string>
+    <string name="teh_melati">Teh melati</string>
+    <string name="cokelat">Cokelat</string>
+    <string name="kecil">Kecil</string>
+    <string name="sedang">Sedang</string>
+    <string name="besar">Besar</string>
+    <string name="mulai_dari">Mulai %1$s</string>
+    <string name="ukuran_harga">%1$s, %2$s</string>
+    <string name="pilih_ukuran">Pilih ukuran</string>
+    <string name="tambahkan">Tambahkan</string>
+    <string name="ditambahkan">%1$s (%2$s) ditambahkan</string>
+    <string name="lihat_pesanan">Lihat pesanan (%1$d)</string>
+    <string name="pesanan">Pesanan</string>
+    <string name="baris_pesanan">%1$s, %2$s: %3$s</string>
+    <string name="belum_ada">Belum ada pesanan.</string>
+    <string name="total">Total %1$s</string>
+    <string name="kosongkan">Kosongkan pesanan</string>
+    <string name="tanya_kosongkan">Semua minuman akan dihapus dari pesanan.</string>
+    <string name="hapus_semua">Hapus semua</string>
+    <string name="batal">Batal</string>
+    <string name="kembali">Kembali</string>
+</resources>
