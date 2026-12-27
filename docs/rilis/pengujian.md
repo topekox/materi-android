@@ -226,11 +226,25 @@ Kalkulator dengan ukuran huruf dua kali lipat masih muat, karena angkanya mengec
 
 Unit test di bagian 2 bisa dibuktikan di emulator. Ketik sebuah hitungan, tekan **Home**, lalu:
 
-```bash
-adb shell am kill id.belajarandroid.kalkulator
-```
+=== "macOS"
 
-Buka lagi aplikasinya dari daftar aplikasi. Hitungannya harus masih ada. Kalau `adb` tidak dikenal, pakai path lengkapnya, misalnya `~/Library/Android/sdk/platform-tools/adb` di macOS.
+    ```bash
+    ~/Library/Android/sdk/platform-tools/adb shell am kill id.belajarandroid.kalkulator
+    ```
+
+=== "Windows"
+
+    ```powershell
+    & "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" shell am kill id.belajarandroid.kalkulator
+    ```
+
+=== "Linux"
+
+    ```bash
+    ~/Android/Sdk/platform-tools/adb shell am kill id.belajarandroid.kalkulator
+    ```
+
+Buka lagi aplikasinya dari daftar aplikasi. Hitungannya harus masih ada.
 
 !!! note "Yang kami periksa"
     Kami mencoba `am kill`, huruf dua kali lipat, dan posisi mendatar di emulator Android 17. Kami belum mencoba TalkBack, HP fisik, dan Android versi lama. Aplikasi ini mendukung Android 7 ke atas, jadi sebelum rilis sebaiknya dicoba juga di emulator versi lama.

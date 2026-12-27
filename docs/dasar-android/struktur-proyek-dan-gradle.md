@@ -227,11 +227,13 @@ buildTypes {
     release {
         optimization {
             enable = true
-            packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
         }
     }
 }
 ```
+
+!!! warning "Hapus baris packageScope"
+    Proyek dari Android Studio 2026.2 juga memuat baris `packageScope = setOf(...)` di bawah `enable = true`. Hapus baris itu, karena bisa membuat versi rilis langsung tertutup saat dibuka. Penjelasannya ada di [Versi dan Build Rilis](../rilis/versi-dan-build-rilis.md#versi-rilis-yang-langsung-tertutup).
 
 Ada dua jenis build bawaan:
 
@@ -389,11 +391,27 @@ BUILD SUCCESSFUL
 APK-nya tersimpan di `app/build/outputs/apk/debug/app-debug.apk`. Pada proyek ini ukurannya sekitar 12 MB.
 
 ??? question "Muncul pesan tentang JAVA_HOME atau Java tidak ditemukan"
-    Terminal belum mengenal Java. Kamu bisa memakai Java bawaan Android Studio. Di macOS:
+    Terminal belum mengenal Java. Kamu bisa memakai Java bawaan Android Studio:
 
-    ```bash
-    export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
-    ```
+    === "macOS"
+
+        ```bash
+        export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
+        ```
+
+    === "Windows (PowerShell)"
+
+        ```powershell
+        $env:JAVA_HOME = "C:\Program Files\Android\Android Studio\jbr"
+        ```
+
+    === "Linux"
+
+        ```bash
+        export JAVA_HOME="/opt/android-studio/jbr"
+        ```
+
+    Sesuaikan foldernya dengan lokasi Android Studio-mu.
 
     Pengaturan ini hanya berlaku di jendela terminal yang sedang dibuka.
 

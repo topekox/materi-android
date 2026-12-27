@@ -300,6 +300,12 @@ Untuk melihat alarm yang terpasang tanpa menunggu:
     & "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" shell dumpsys alarm | Select-String "tugas.INGATKAN" -Context 0,2
     ```
 
+=== "Linux"
+
+    ```bash
+    ~/Android/Sdk/platform-tools/adb shell dumpsys alarm | grep -A 2 "tugas.INGATKAN"
+    ```
+
 ```text
 tag=*walarm*:id.belajarandroid.tugas.INGATKAN
 type=RTC_WAKEUP origWhen=2026-12-27 17:45:00.000 window=+10m0s0ms ...

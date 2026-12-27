@@ -253,7 +253,7 @@ Cobalah dulu di emulator Firebase, supaya kesalahan tidak mengenai data sungguha
 
 2. Di terminal lain, isi soalnya:
 
-    === "macOS"
+    === "macOS / Linux"
 
         ```bash
         curl -X PUT -H "Authorization: Bearer owner" -d @soal.json "http://127.0.0.1:9000/kuis/soal.json?ns=demo-game-kuis-default-rtdb"
@@ -281,6 +281,13 @@ Cobalah dulu di emulator Firebase, supaya kesalahan tidak mengenai data sungguha
         ```powershell
         & "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" reverse tcp:9099 tcp:9099
         & "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" reverse tcp:9000 tcp:9000
+        ```
+
+    === "Linux"
+
+        ```bash
+        ~/Android/Sdk/platform-tools/adb reverse tcp:9099 tcp:9099
+        ~/Android/Sdk/platform-tools/adb reverse tcp:9000 tcp:9000
         ```
 
 4. Tambahkan `emulatorFirebase=true` di `gradle.properties`, klik **Sync Now**, lalu **Run**.

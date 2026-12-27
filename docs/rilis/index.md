@@ -6,7 +6,7 @@ Menguji dan menerbitkan aplikasi.
     Topik tanpa tautan belum tersedia dan masih direncanakan.
 
 - [Pengujian aplikasi](pengujian.md)
-- Versi dan build rilis
+- [Versi dan build rilis](versi-dan-build-rilis.md)
 - Penandatanganan aplikasi
 - Publikasi ke Google Play
 

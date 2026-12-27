@@ -201,7 +201,7 @@ Kita baca satu per satu:
 
 Dari folder proyek, jalankan:
 
-=== "macOS / Linux"
+=== "macOS"
 
     ```bash
     export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
@@ -209,7 +209,15 @@ Dari folder proyek, jalankan:
     firebase emulators:start --project demo-buku-tamu
     ```
 
-    Di Linux, sesuaikan `JAVA_HOME` dengan folder `jbr` milik Android Studio-mu.
+=== "Linux"
+
+    ```bash
+    export JAVA_HOME="/opt/android-studio/jbr"
+    export PATH="$JAVA_HOME/bin:$PATH"
+    firebase emulators:start --project demo-buku-tamu
+    ```
+
+    Ganti `/opt/android-studio` dengan folder tempat kamu mengekstrak Android Studio.
 
 === "Windows (PowerShell)"
 

@@ -241,6 +241,13 @@ Penyebabnya, Realtime Database tidak menganggap putus sambungan sebagai kesalaha
         & "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" reverse tcp:9000 tcp:9000
         ```
 
+    === "Linux"
+
+        ```bash
+        ~/Android/Sdk/platform-tools/adb reverse tcp:9099 tcp:9099
+        ~/Android/Sdk/platform-tools/adb reverse tcp:9000 tcp:9000
+        ```
+
 3. Tambahkan `emulatorFirebase=true` di `gradle.properties`, klik **Sync Now**, lalu **Run**.
 4. Daftar sebagai Ani dan tulis dua pesan.
 5. Keluar, daftar sebagai Budi, lalu tulis satu pesan.

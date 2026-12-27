@@ -416,7 +416,7 @@ Jalankan semuanya dengan `./gradlew test`.
     Buka Chrome di emulator dan coba satu situs. Kalau ikut gagal, periksa internet komputermu, lalu nyalakan ulang emulator dengan **Cold Boot** dari Device Manager.
 
 ??? question "Aplikasi versi rilis langsung tertutup"
-    Saat menguji versi rilis, kami mendapat `IllegalAccessError` begitu aplikasi dibuka. Penyebabnya bukan Retrofit, tetapi baris `packageScope` bawaan template di `app/build.gradle.kts`. Setelah baris itu dihapus, versi rilisnya berjalan. Rilis dibahas di [Bab 8](../rilis/index.md).
+    Saat menguji versi rilis, kami mendapat `IllegalAccessError` begitu aplikasi dibuka. Penyebabnya bukan Retrofit, tetapi baris `packageScope` bawaan template di `app/build.gradle.kts`. Setelah baris itu dihapus, versi rilisnya berjalan. Penjelasannya ada di [Versi dan Build Rilis](../rilis/versi-dan-build-rilis.md#versi-rilis-yang-langsung-tertutup).
 
 ## Latihan
 
