@@ -11,7 +11,7 @@ Menghubungkan aplikasi dengan internet dan layanan backend.
 - [Mengenal Firebase](mengenal-firebase.md)
 - [Authentication: daftar dan masuk](authentication.md)
 - [Realtime Database: pesan bersama](realtime-database.md)
-- Cloud Storage
+- [Cloud Storage: foto profil](cloud-storage.md)
 - Push notification
 
 ## Proyek mini

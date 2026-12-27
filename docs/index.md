@@ -88,7 +88,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 6.4 [Mengenal Firebase](api-firebase/mengenal-firebase.md)
     - 6.5 [Authentication: daftar dan masuk](api-firebase/authentication.md)
     - 6.6 [Realtime Database: pesan bersama](api-firebase/realtime-database.md)
-    - 6.7 Cloud Storage
+    - 6.7 [Cloud Storage: foto profil](api-firebase/cloud-storage.md)
     - 6.8 Push notification
     - Proyek mini: **Buku tamu**
 

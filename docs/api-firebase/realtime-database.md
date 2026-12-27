@@ -420,7 +420,7 @@ Jalankan dengan `./gradlew test`. Sekarang ada 15 test: tujuh untuk akun, dan de
 - `push()` membuat key unik, dan `ServerValue.TIMESTAMP` memakai jam server.
 - Unduh ulang `google-services.json` setelah membuat database.
 
-Buku Tamu sekarang benar-benar bisa dipakai bersama. Berikutnya, kita bahas cara menyimpan foto dan file dengan Cloud Storage.
+Buku Tamu sekarang benar-benar bisa dipakai bersama. Berikutnya, kita bahas cara menyimpan foto dan file dengan [Cloud Storage](cloud-storage.md).
 
 ## Kode lengkap
 
