@@ -97,6 +97,7 @@ nav:
       - "Daftar: LazyColumn, LazyRow, dan Grid": compose/daftar-lazy.md
       - Navigasi: compose/navigasi.md
       - Tema dan Ukuran Layar: compose/tema-dan-ukuran-layar.md
+      - "Proyek Mini: Kalkulator": compose/proyek-kalkulator.md
   - Data Lokal:
       - data-lokal/index.md
   - REST API dan Firebase:

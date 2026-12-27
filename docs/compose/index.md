@@ -2,9 +2,6 @@
 
 Membangun antarmuka aplikasi dengan Kotlin. Kalau baru pertama kali mendengar Compose, mulai dari [Mengenal Jetpack Compose](mengenal-compose.md): apa itu Compose, mengapa dipakai, dan bedanya dengan XML.
 
-!!! info "Sedang disusun"
-    Topik yang bertautan sudah bisa dibaca. Sisanya masih direncanakan.
-
 - [Mengenal Jetpack Compose](mengenal-compose.md)
 - [Composable dan preview](composable-dan-preview.md)
 - [Layout: Column, Row, dan Box](layout.md)
@@ -17,4 +14,4 @@ Membangun antarmuka aplikasi dengan Kotlin. Kalau baru pertama kali mendengar Co
 
 ## Proyek mini
 
-**Kalkulator**: kalkulator dengan antarmuka Compose, state, dan tema gelap.
+[**Kalkulator**](proyek-kalkulator.md): kalkulator dengan antarmuka Compose, state, dan tema gelap.
