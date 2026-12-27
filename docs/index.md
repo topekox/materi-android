@@ -61,7 +61,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 4.6 [Dialog, Snackbar, dan app bar](compose/dialog-snackbar-app-bar.md)
     - 4.7 [Daftar: LazyColumn, LazyRow, dan grid](compose/daftar-lazy.md)
     - 4.8 [Navigasi](compose/navigasi.md)
-    - 4.9 Tema dan ukuran layar
+    - 4.9 [Tema dan ukuran layar](compose/tema-dan-ukuran-layar.md)
     - Proyek mini: **Kalkulator**
 
     [Buka halaman bab](compose/index.md)

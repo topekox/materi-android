@@ -13,7 +13,7 @@ Membangun antarmuka aplikasi dengan Kotlin. Kalau baru pertama kali mendengar Co
 - [Dialog, Snackbar, dan app bar](dialog-snackbar-app-bar.md)
 - [Daftar: LazyColumn, LazyRow, dan grid](daftar-lazy.md)
 - [Navigasi](navigasi.md)
-- Tema dan ukuran layar
+- [Tema dan ukuran layar](tema-dan-ukuran-layar.md)
 
 ## Proyek mini
 

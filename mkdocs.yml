@@ -96,6 +96,7 @@ nav:
       - "Dialog, Snackbar, dan App Bar": compose/dialog-snackbar-app-bar.md
       - "Daftar: LazyColumn, LazyRow, dan Grid": compose/daftar-lazy.md
       - Navigasi: compose/navigasi.md
+      - Tema dan Ukuran Layar: compose/tema-dan-ukuran-layar.md
   - Data Lokal:
       - data-lokal/index.md
   - REST API dan Firebase:
