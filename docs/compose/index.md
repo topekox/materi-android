@@ -7,7 +7,7 @@ Membangun antarmuka aplikasi dengan Kotlin.
 
 - [Composable dan preview](composable-dan-preview.md)
 - [Layout: Column, Row, dan Box](layout.md)
-- Komponen dasar dan input
+- [Komponen dasar dan input](komponen-dan-input.md)
 - State dan ViewModel
 - Dialog, Snackbar, dan app bar
 - Daftar: LazyColumn, LazyRow, dan grid
