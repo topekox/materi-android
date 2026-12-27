@@ -465,7 +465,7 @@ Jalankan semuanya dengan `./gradlew test`.
 - Permintaan internet bisa gagal, jadi siapkan keadaan menunggu, berhasil, dan gagal.
 - `MockWebServer` membuat kode internet bisa diuji tanpa internet.
 
-Aplikasi ini masih punya kekurangan: datanya tidak bisa disegarkan, dan semuanya hilang saat internet mati, walaupun tadi sudah pernah diambil. Itulah topik artikel berikutnya.
+Aplikasi ini masih punya kekurangan: datanya tidak bisa disegarkan, dan semuanya hilang saat internet mati, walaupun tadi sudah pernah diambil. Kita perbaiki di [Menangani Loading dan Error](loading-dan-error.md).
 
 ## Kode lengkap
 

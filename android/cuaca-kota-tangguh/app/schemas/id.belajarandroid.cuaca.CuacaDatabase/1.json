@@ -1,0 +1,73 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "8a9a8c5af4f510fb7908ab7573feb2f4",
+    "entities": [
+      {
+        "tableName": "cuaca",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER NOT NULL, `kota` TEXT NOT NULL, `suhu` INTEGER NOT NULL, `keadaan` TEXT NOT NULL, `kelembapan` INTEGER NOT NULL, `angin` INTEGER NOT NULL, `perkiraan` TEXT NOT NULL, `diambil` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "kota",
+            "columnName": "kota",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "suhu",
+            "columnName": "suhu",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "keadaan",
+            "columnName": "keadaan",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "kelembapan",
+            "columnName": "kelembapan",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "angin",
+            "columnName": "angin",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "perkiraan",
+            "columnName": "perkiraan",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "diambil",
+            "columnName": "diambil",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '8a9a8c5af4f510fb7908ab7573feb2f4')"
+    ]
+  }
+}

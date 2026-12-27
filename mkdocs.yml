@@ -111,6 +111,7 @@ nav:
       - api-firebase/index.md
       - Mengenal REST API: api-firebase/mengenal-rest-api.md
       - Mengambil Data dengan Retrofit: api-firebase/retrofit.md
+      - Menangani Loading dan Error: api-firebase/loading-dan-error.md
   - Proyek:
       - proyek/index.md
   - Rilis:

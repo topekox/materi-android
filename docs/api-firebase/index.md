@@ -7,7 +7,7 @@ Menghubungkan aplikasi dengan internet dan layanan backend.
 
 - [Mengenal REST API](mengenal-rest-api.md)
 - [Mengambil data dengan Retrofit](retrofit.md)
-- Menangani loading dan error
+- [Menangani loading dan error](loading-dan-error.md)
 - Mengenal Firebase
 - Authentication
 - Realtime Database
