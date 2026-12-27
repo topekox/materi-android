@@ -5,7 +5,7 @@ Kita akan membuat sistem pemesanan restoran: pembeli memilih menu bergambar dari
 Proyek ini dibagi menjadi tiga artikel:
 
 1. **Server REST API** (artikel ini): tempat menu dan pesanan disimpan.
-2. Aplikasi pembeli: menu, keranjang, dan status pesanan.
+2. [Aplikasi pembeli](restoran-pembeli.md): menu, keranjang, dan status pesanan.
 3. Dapur dan kasir: antrean masak, menghidangkan, dan pembayaran.
 
 Di Bab 6 kamu *memakai* API buatan orang lain. Sekarang kamu membuat API sendiri, dengan bahasa yang sudah kamu kuasai: Kotlin.

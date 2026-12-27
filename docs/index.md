@@ -101,7 +101,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 7.2 [Album foto](proyek/album-foto.md): pemilih foto, kamera, Room, dan berbagi file
     - 7.3 [Game kuis](proyek/game-kuis.md): login, soal dari server, timer, dan papan peringkat
     - 7.4 [Restoran: server REST API](proyek/restoran-server.md): membuat API sendiri dengan Ktor
-    - 7.5 Restoran: aplikasi pembeli (sedang disusun)
+    - 7.5 [Restoran: aplikasi pembeli](proyek/restoran-pembeli.md): menu bergambar, keranjang, dan status pesanan
     - 7.6 Restoran: dapur dan kasir (sedang disusun)
 
     [Buka halaman bab](proyek/index.md)

@@ -124,6 +124,7 @@ nav:
       - "Album Foto": proyek/album-foto.md
       - "Game Kuis": proyek/game-kuis.md
       - "Restoran: Server REST API": proyek/restoran-server.md
+      - "Restoran: Aplikasi Pembeli": proyek/restoran-pembeli.md
   - Rilis:
       - rilis/index.md
       - Pengujian Aplikasi: rilis/pengujian.md

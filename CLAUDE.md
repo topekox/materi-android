@@ -202,7 +202,7 @@ Semua topik di kerangka awal blog sudah terbit. Pekerjaan bernomor di bawah memb
 Tambahan Bab 7: pembeli memilih menu bergambar, dapur memasak, pelayan menghidangkan, lalu kasir menerima pembayaran. Tiga artikel, masing-masing diterbitkan setelah disetujui:
 
 - 7.4 Restoran: server REST API (`android/restoran-server`), selesai ditulis 2026-12-27. Ktor 3.3.3 (3.4 ke atas memakai Kotlin 2.3), mesin CIO dan log tanpa warna (Netty dan Jansi memunculkan peringatan di JDK 25). Jalankan dengan `./gradlew run`; 11 test. Data hanya di memori. Alamat, port, dan PIN dibaca dari environment variable supaya mudah dipindah ke cloud.
-- 7.5 Restoran: aplikasi pembeli (menu, keranjang, kirim pesanan, pantau status).
+- 7.5 Restoran: aplikasi pembeli (`android/restoran-pembeli`, package `id.belajarandroid.restoran`), selesai ditulis 2026-12-27. Berdasarkan `album-foto` ditambah Retrofit dan `coil-network-okhttp`. Keranjang dikunci selama ada baris di tabel `pengiriman`; **Kirim ulang** harus selalu bisa ditekan, juga saat menunya habis. Uji dengan server menyala dan `adb reverse tcp:8080 tcp:8080`. Periksa grid di preview 360 dp, karena emulator (411 dp) lebih lebar.
 - 7.6 Restoran: dapur dan kasir (PIN, antrean, hidangkan, bayar, uji alur lengkap).
 
 Keputusan: satu aplikasi dengan tiga peran, status diperbarui dengan bertanya berkala, pembayaran hanya simulasi, gambar menu buatan sendiri dan dikirim server, harga dan total dihitung server. Status: BARU, DIMASAK, SIAP, DIHIDANGKAN, LUNAS, dan DIBATALKAN (hanya dari BARU).

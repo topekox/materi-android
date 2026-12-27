@@ -6,5 +6,5 @@ Menggabungkan materi dari beberapa bab ke dalam aplikasi yang lebih besar.
 - [Album foto](album-foto.md): pemilih foto, kamera, Room, dan berbagi file
 - [Game kuis](game-kuis.md): login, soal dari server, timer, dan papan peringkat
 - [Restoran: server REST API](restoran-server.md): membuat API sendiri dengan Ktor
-- Restoran: aplikasi pembeli (sedang disusun)
+- [Restoran: aplikasi pembeli](restoran-pembeli.md): menu bergambar, keranjang, dan status pesanan
 - Restoran: dapur dan kasir (sedang disusun)
