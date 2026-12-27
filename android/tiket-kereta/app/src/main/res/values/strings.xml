@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tiket Kereta</string>
+    <string name="tiket_saya">Tiket saya</string>
+    <string name="nama_kereta">Kereta Melati</string>
+    <string name="kelas">Ekonomi</string>
+    <string name="jam_berangkat">08.15</string>
+    <string name="jam_tiba">11.40</string>
+    <string name="kota_asal">Bandung</string>
+    <string name="kota_tujuan">Yogyakarta</string>
+    <string name="durasi">3 j 25 m</string>
+    <string name="label_durasi">Durasi</string>
+    <string name="label_penumpang">Penumpang</string>
+    <string name="label_gerbong">Gerbong</string>
+    <string name="label_kursi">Kursi</string>
+    <string name="penumpang">Ani</string>
+    <string name="gerbong">3</string>
+    <string name="kursi">7A</string>
+    <string name="kode_pesanan">KRT-2481</string>
+</resources>

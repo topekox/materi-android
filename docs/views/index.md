@@ -3,9 +3,9 @@
 Dasar sistem UI lama, berguna saat membaca atau merawat proyek yang belum memakai Compose.
 
 !!! info "Sedang disusun"
-    Materi bab ini belum tersedia. Berikut topik yang direncanakan.
+    Topik tanpa tautan belum tersedia dan masih direncanakan.
 
-- Layout XML dan ConstraintLayout
+- [Layout XML dan ConstraintLayout](layout-xml.md)
 - Widget dasar dan View Binding
 - RecyclerView
 - WebView

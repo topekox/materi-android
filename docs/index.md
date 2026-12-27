@@ -117,7 +117,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 ??? abstract "9. Pelengkap: Views/XML"
     Dasar sistem UI lama, berguna saat membaca atau merawat proyek yang belum memakai Compose.
 
-    - 9.1 Layout XML dan ConstraintLayout
+    - 9.1 [Layout XML dan ConstraintLayout](views/layout-xml.md)
     - 9.2 Widget dasar dan View Binding
     - 9.3 RecyclerView
     - 9.4 WebView

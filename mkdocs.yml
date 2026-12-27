@@ -133,6 +133,7 @@ nav:
       - "Contoh: Kebijakan Privasi": rilis/kebijakan-privasi-kalkulator.md
   - "Pelengkap: Views/XML":
       - views/index.md
+      - Layout XML dan ConstraintLayout: views/layout-xml.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
