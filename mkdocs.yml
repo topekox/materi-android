@@ -91,6 +91,7 @@ nav:
       - Composable dan Preview: compose/composable-dan-preview.md
       - "Layout: Column, Row, dan Box": compose/layout.md
       - Komponen Dasar dan Input: compose/komponen-dan-input.md
+      - State dan ViewModel: compose/state-dan-viewmodel.md
   - Data Lokal:
       - data-lokal/index.md
   - REST API dan Firebase:

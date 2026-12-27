@@ -577,7 +577,7 @@ Klik **Run**, lalu coba langsung di layar:
     }
     ```
 
-    Kalau `sudahDicoba` lupa dikembalikan, form kosongnya langsung merah. Kalau kamu sudah mengerjakan nomor 1 dan 2, kosongkan juga `cincau` dan `catatan`. Daftar panjang seperti ini akan dirapikan di artikel State dan ViewModel.
+    Kalau `sudahDicoba` lupa dikembalikan, form kosongnya langsung merah. Kalau kamu sudah mengerjakan nomor 1 dan 2, kosongkan juga `cincau` dan `catatan`. Daftar panjang seperti ini akan dirapikan di artikel [State dan ViewModel](state-dan-viewmodel.md).
 
 ## Ringkasan
 

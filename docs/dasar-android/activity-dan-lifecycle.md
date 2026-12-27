@@ -283,7 +283,7 @@ Di Compose, kamu hampir tidak perlu mengolahnya sendiri.
 | Data | Tempat |
 |---|---|
 | Keadaan kecil di layar, seperti isi kolom teks atau tab yang dipilih | `rememberSaveable` |
-| Data layar yang lebih besar | `ViewModel`, dibahas di bab Compose |
+| Data layar yang lebih besar | `ViewModel`, dibahas di [State dan ViewModel](../compose/state-dan-viewmodel.md) |
 | Data yang harus ada selamanya, seperti catatan | Penyimpanan lokal, dibahas di bab [Data Lokal](../data-lokal/index.md) |
 
 !!! warning "Hanya untuk data kecil"

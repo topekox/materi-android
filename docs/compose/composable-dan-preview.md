@@ -247,7 +247,7 @@ Composable bisa dijalankan sangat sering, dan urutannya tidak dijamin. Jadi:
 - Jangan mengubah variabel di luar composable dari badannya.
 - Lakukan perubahan di dalam aksi seperti `onClick`, yang hanya berjalan saat ditekan.
 
-State dibahas lengkap di artikel State dan ViewModel.
+State dibahas lengkap di artikel [State dan ViewModel](state-dan-viewmodel.md).
 
 ## Preview
 
