@@ -459,7 +459,7 @@ Nyalakan emulator, klik kanan `PengeluaranDaoTest`, lalu pilih **Run**. Lewat te
     `android:name=".AplikasiDompet"` belum ditulis di Manifest.
 
 ??? question "Room cannot verify the data integrity"
-    Bentuk Entity berubah, tetapi `version` masih sama. Selama belajar, copot aplikasinya lalu pasang lagi. Cara yang benar untuk aplikasi yang sudah dipakai adalah migrasi, dibahas di artikel berikutnya.
+    Bentuk Entity berubah, tetapi `version` masih sama. Selama belajar, copot aplikasinya lalu pasang lagi. Cara yang benar untuk aplikasi yang sudah dipakai adalah [migrasi](entity-dao-database.md#migrasi).
 
 ??? question "Daftarnya tidak berubah setelah data ditambah"
     Pastikan fungsi DAO menghasilkan `Flow`, dan database hanya dibuat sekali.
@@ -527,7 +527,7 @@ Nyalakan emulator, klik kanan `PengeluaranDaoTest`, lalu pilih **Run**. Lewat te
 - Room memeriksa SQL saat build dan mengirim data terbaru lewat `Flow`.
 - Buat database sekali saja untuk seluruh aplikasi.
 
-Berikutnya, kita memperdalam Entity dan DAO: mencari, mengubah data, menghubungkan dua tabel, dan mengubah bentuk tabel tanpa kehilangan data. Daftar topiknya ada di [halaman Bab 5](index.md).
+Berikutnya, kita memperdalam Entity dan DAO: mencari, mengubah data, menghubungkan dua tabel, dan mengubah bentuk tabel tanpa kehilangan data. Lanjut ke [Entity, DAO, dan Database](entity-dao-database.md).
 
 ## Kode lengkap
 

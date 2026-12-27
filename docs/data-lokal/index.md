@@ -7,7 +7,7 @@ Menyimpan data di perangkat.
 
 - [DataStore dan SharedPreferences](datastore.md)
 - [Dasar SQLite dan Room](sqlite-dan-room.md)
-- Entity, DAO, dan database
+- [Entity, DAO, dan database](entity-dao-database.md)
 - Repository dan ViewModel
 - Dependency injection
 
