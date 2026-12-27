@@ -69,7 +69,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 ??? abstract "5. Data Lokal"
     Menyimpan data di perangkat.
 
-    - 5.1 DataStore dan SharedPreferences
+    - 5.1 [DataStore dan SharedPreferences](data-lokal/datastore.md)
     - 5.2 Dasar SQLite dan Room
     - 5.3 Entity, DAO, dan database
     - 5.4 Repository dan ViewModel

@@ -3,9 +3,9 @@
 Menyimpan data di perangkat.
 
 !!! info "Sedang disusun"
-    Materi bab ini belum tersedia. Berikut topik yang direncanakan.
+    Topik yang sudah bertautan bisa dibaca. Sisanya masih direncanakan.
 
-- DataStore dan SharedPreferences
+- [DataStore dan SharedPreferences](datastore.md)
 - Dasar SQLite dan Room
 - Entity, DAO, dan database
 - Repository dan ViewModel

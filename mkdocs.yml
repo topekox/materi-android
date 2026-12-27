@@ -100,6 +100,7 @@ nav:
       - "Proyek Mini: Kalkulator": compose/proyek-kalkulator.md
   - Data Lokal:
       - data-lokal/index.md
+      - DataStore dan SharedPreferences: data-lokal/datastore.md
   - REST API dan Firebase:
       - api-firebase/index.md
   - Proyek:
