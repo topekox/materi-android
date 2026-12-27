@@ -127,6 +127,7 @@ nav:
       - rilis/index.md
       - Pengujian Aplikasi: rilis/pengujian.md
       - Versi dan Build Rilis: rilis/versi-dan-build-rilis.md
+      - Penandatanganan Aplikasi: rilis/penandatanganan.md
   - "Pelengkap: Views/XML":
       - views/index.md
 

@@ -7,7 +7,7 @@ Menguji dan menerbitkan aplikasi.
 
 - [Pengujian aplikasi](pengujian.md)
 - [Versi dan build rilis](versi-dan-build-rilis.md)
-- Penandatanganan aplikasi
+- [Penandatanganan aplikasi](penandatanganan.md)
 - Publikasi ke Google Play
 
 ## Proyek mini

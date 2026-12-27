@@ -108,7 +108,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 
     - 8.1 [Pengujian aplikasi](rilis/pengujian.md)
     - 8.2 [Versi dan build rilis](rilis/versi-dan-build-rilis.md)
-    - 8.3 Penandatanganan aplikasi
+    - 8.3 [Penandatanganan aplikasi](rilis/penandatanganan.md)
     - 8.4 Publikasi ke Google Play
     - Proyek mini: **Rilis kalkulator**
 
