@@ -469,7 +469,7 @@ Test DAO juga memeriksa pencarian, perubahan data, dan aturan tabel. Keenam test
 - Setiap perubahan bentuk tabel membutuhkan versi baru dan migrasi.
 - Uji migrasi dengan data lama, bukan hanya dengan pemasangan baru.
 
-Berikutnya, kita merapikan pembagian tugas antara database, ViewModel, dan layar dengan **Repository**. Daftar topiknya ada di [halaman Bab 5](index.md).
+Berikutnya, kita merapikan pembagian tugas antara database, ViewModel, dan layar dengan [**Repository**](repository-dan-viewmodel.md). Daftar topiknya ada di [halaman Bab 5](index.md).
 
 ## Kode lengkap
 
