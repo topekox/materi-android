@@ -116,6 +116,7 @@ nav:
       - "Authentication: Daftar dan Masuk": api-firebase/authentication.md
       - "Realtime Database: Pesan Bersama": api-firebase/realtime-database.md
       - "Cloud Storage: Foto Profil": api-firebase/cloud-storage.md
+      - "Push Notification: Pengumuman": api-firebase/push-notification.md
   - Proyek:
       - proyek/index.md
   - Rilis:

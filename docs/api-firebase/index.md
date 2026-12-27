@@ -12,7 +12,7 @@ Menghubungkan aplikasi dengan internet dan layanan backend.
 - [Authentication: daftar dan masuk](authentication.md)
 - [Realtime Database: pesan bersama](realtime-database.md)
 - [Cloud Storage: foto profil](cloud-storage.md)
-- Push notification
+- [Push notification: pengumuman](push-notification.md)
 
 ## Proyek mini
 

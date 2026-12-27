@@ -485,7 +485,7 @@ Kami sudah mencoba versi rilisnya di paket Spark. Login berhasil, tetapi unggaha
 - Kecilkan foto sebelum diunggah, dan batasi ukurannya di rules.
 - Photo picker memberi akses ke foto pilihan pengguna tanpa meminta izin.
 
-Berikutnya, kita bahas cara mengirim pemberitahuan ke HP pengguna dengan push notification.
+Berikutnya, kita bahas cara mengirim pemberitahuan ke HP pengguna dengan [push notification](push-notification.md).
 
 ## Kode lengkap
 
