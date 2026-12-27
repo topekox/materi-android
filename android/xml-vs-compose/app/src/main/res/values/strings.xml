@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">XML vs Compose</string>
+    <string name="versi_xml">Versi XML</string>
+    <string name="versi_compose">Versi Compose</string>
+    <string name="target_tercapai">Target tercapai!</string>
+    <string name="minum_segelas">Minum segelas</string>
+</resources>

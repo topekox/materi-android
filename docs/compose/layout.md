@@ -346,7 +346,7 @@ Hasil ketiganya:
 
 ![HP menampilkan label Habis di kanan atas gambar, baris Total, serta tombol Kosongkan dan Bayar yang sama lebar](../assets/images/compose/layout-kedai-latihan.png){ width="270" }
 
-Angka total dan tombolnya belum bekerja. Kita menghubungkannya setelah belajar state di artikel 4.4.
+Angka total dan tombolnya belum bekerja. Kita menghubungkannya di artikel [State dan ViewModel](state-dan-viewmodel.md).
 
 ??? success "Contoh jawaban nomor 1"
     Di `GambarMenu`, ganti posisinya:

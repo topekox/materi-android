@@ -53,14 +53,15 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 ??? abstract "4. Jetpack Compose"
     Membangun antarmuka aplikasi dengan Kotlin.
 
-    - 4.1 [Composable dan preview](compose/composable-dan-preview.md)
-    - 4.2 [Layout: Column, Row, dan Box](compose/layout.md)
-    - 4.3 [Komponen dasar dan input](compose/komponen-dan-input.md)
-    - 4.4 [State dan ViewModel](compose/state-dan-viewmodel.md)
-    - 4.5 [Dialog, Snackbar, dan app bar](compose/dialog-snackbar-app-bar.md)
-    - 4.6 [Daftar: LazyColumn, LazyRow, dan grid](compose/daftar-lazy.md)
-    - 4.7 Navigasi
-    - 4.8 Tema dan ukuran layar
+    - 4.1 [Mengenal Jetpack Compose](compose/mengenal-compose.md)
+    - 4.2 [Composable dan preview](compose/composable-dan-preview.md)
+    - 4.3 [Layout: Column, Row, dan Box](compose/layout.md)
+    - 4.4 [Komponen dasar dan input](compose/komponen-dan-input.md)
+    - 4.5 [State dan ViewModel](compose/state-dan-viewmodel.md)
+    - 4.6 [Dialog, Snackbar, dan app bar](compose/dialog-snackbar-app-bar.md)
+    - 4.7 [Daftar: LazyColumn, LazyRow, dan grid](compose/daftar-lazy.md)
+    - 4.8 [Navigasi](compose/navigasi.md)
+    - 4.9 Tema dan ukuran layar
     - Proyek mini: **Kalkulator**
 
     [Buka halaman bab](compose/index.md)

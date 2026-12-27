@@ -1,6 +1,6 @@
 # Composable dan Preview
 
-Di Bab 3, kita sudah memakai `Text`, `Button`, dan `Column`, tetapi lebih banyak menyalin daripada memahami. Mulai bab ini, kita membuat tampilan sendiri dari awal dengan **Jetpack Compose**.
+Di Bab 3, kita sudah memakai `Text`, `Button`, dan `Column`, tetapi lebih banyak menyalin daripada memahami. Mulai bab ini, kita membuat tampilan sendiri dari awal dengan **Jetpack Compose**. Kalau belum tahu apa itu Compose atau bedanya dengan XML, baca dulu [Mengenal Jetpack Compose](mengenal-compose.md).
 
 Setelah membaca artikel ini, kamu bisa:
 

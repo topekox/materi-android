@@ -57,11 +57,13 @@ Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pen
 - Proyek contoh Izin aplikasi (3.6): `android/hitung-kontak`, package `id.belajarandroid.kontak`.
 - Proyek contoh Service, receiver, dan notifikasi (3.7): `android/timer-teh`, package `id.belajarandroid.timer`.
 - Proyek mini Bab 3, Pengingat sederhana: `android/pengingat`, package `id.belajarandroid.pengingat`.
-- Proyek contoh Composable dan preview (4.1): `android/menu-kedai`, package `id.belajarandroid.kedai`. Versi Layout (4.2): `android/menu-kedai-layout`, dengan `ContohLayout.kt` untuk preview konsep.
-- Proyek contoh Komponen dasar dan input (4.3): `android/form-pesanan`, package `id.belajarandroid.pesanan`.
-- Proyek contoh State dan ViewModel (4.4): `android/menu-kedai-state`, lanjutan `menu-kedai-layout`. Isi kolom teks di ViewModel disimpan dengan `mutableStateOf`, bukan `StateFlow` (uji ketik cepat: `StateFlow` kehilangan huruf).
-- Proyek contoh Dialog, Snackbar, dan app bar (4.5): `android/daftar-belanja`, package `id.belajarandroid.belanja`. Preview dialog wajib diberi `widthDp` dan `heightDp`; kalau tidak, canvas kosong.
-- Proyek contoh Daftar (4.6): `android/katalog-buku`, package `id.belajarandroid.katalog`. Posisi guliran diulang dengan `key(pilihan) { rememberLazyListState() }`, bukan `scrollToItem(0)` (kadang berjalan sebelum data baru tampil).
+- Proyek contoh Composable dan preview (4.2): `android/menu-kedai`, package `id.belajarandroid.kedai`. Versi Layout (4.3): `android/menu-kedai-layout`, dengan `ContohLayout.kt` untuk preview konsep.
+- Proyek contoh Komponen dasar dan input (4.4): `android/form-pesanan`, package `id.belajarandroid.pesanan`.
+- Proyek contoh State dan ViewModel (4.5): `android/menu-kedai-state`, lanjutan `menu-kedai-layout`. Isi kolom teks di ViewModel disimpan dengan `mutableStateOf`, bukan `StateFlow` (uji ketik cepat: `StateFlow` kehilangan huruf).
+- Proyek contoh Dialog, Snackbar, dan app bar (4.6): `android/daftar-belanja`, package `id.belajarandroid.belanja`. Preview dialog wajib diberi `widthDp` dan `heightDp`; kalau tidak, canvas kosong.
+- Proyek contoh Daftar (4.7): `android/katalog-buku`, package `id.belajarandroid.katalog`. Posisi guliran diulang dengan `key(pilihan) { rememberLazyListState() }`, bukan `scrollToItem(0)` (kadang berjalan sebelum data baru tampil).
+- Proyek pembanding Mengenal Jetpack Compose (4.1, permintaan pengguna 2026-12-27): `android/xml-vs-compose`, package `id.belajarandroid.banding`, berisi layar yang sama dalam XML dan Compose (dua ikon di peluncur). Artikel lama bergeser satu nomor.
+- Proyek contoh Navigasi (4.8): `android/resep-dapur`, package `id.belajarandroid.resep`, Navigation Compose 2.9.8. Tombol kembali di app bar memeriksa `entri.lifecycle`, bukan `dropUnlessResumed` (di luar `NavHost`, yang diperiksa adalah Activity). Preview tidak bisa membuat `ViewModel` dengan `SavedStateHandle`.
 - Contoh kode bab Kotlin ada di modul `android/halo-android/latihan-kotlin` (Kotlin/JVM, package `id.belajarandroid.latihan`), satu file per contoh dengan `main()` sendiri. Build: `./gradlew :latihan-kotlin:build`.
 - Versi library mengikuti template Android Studio. Jangan asal menaikkan Compose: BOM `2026.12.00` membutuhkan compileSdk 37.1+, sedangkan platform yang terpasang 37.0.
 - Kendali layar di Android Studio hanya bisa mengeklik, tidak bisa mengetik. Tulis kode lewat file, buka proyek dengan `open -a "Android Studio" <folder>`, dan minta pengguna mengisi kolom teks kalau perlu. Jendelanya harus berada di desktop yang aktif, bukan di balik aplikasi layar penuh.
