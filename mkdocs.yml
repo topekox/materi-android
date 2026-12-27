@@ -120,6 +120,7 @@ nav:
       - "Proyek Mini: Buku Tamu": api-firebase/proyek-buku-tamu.md
   - Proyek:
       - proyek/index.md
+      - "Daftar Tugas": proyek/daftar-tugas.md
   - Rilis:
       - rilis/index.md
   - "Pelengkap: Views/XML":

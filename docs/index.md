@@ -97,7 +97,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 ??? abstract "7. Proyek"
     Menggabungkan materi dari beberapa bab ke dalam aplikasi yang lebih besar.
 
-    - 7.1 Daftar tugas: Room, navigasi, dan pengingat lewat notifikasi
+    - 7.1 [Daftar tugas](proyek/daftar-tugas.md): Room, navigasi, dan pengingat lewat notifikasi
     - 7.2 Album foto: izin, pemilihan gambar, Room, dan Cloud Storage
     - 7.3 Game kuis: login, soal dari database, timer, dan skor
 
