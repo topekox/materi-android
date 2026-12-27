@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jadwal Kereta</string>
+    <string name="jadwal_kereta">Jadwal kereta</string>
+    <string name="semua">Semua</string>
+    <string name="favorit">Favorit</string>
+    <string name="ekonomi">Ekonomi</string>
+    <string name="bisnis">Bisnis</string>
+    <string name="eksekutif">Eksekutif</string>
+    <string name="rincian">Ke %1$s, %2$s</string>
+    <string name="tambah_favorit">Tambahkan %1$s ke favorit</string>
+    <string name="hapus_favorit">Hapus %1$s dari favorit</string>
+    <string name="kosong">Belum ada favorit. Ketuk bintang di samping jadwal untuk menambahkannya.</string>
+    <string name="dipilih">%1$s berangkat pukul %2$s</string>
+</resources>

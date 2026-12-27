@@ -119,7 +119,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 
     - 9.1 [Layout XML dan ConstraintLayout](views/layout-xml.md)
     - 9.2 [Widget dasar dan View Binding](views/widget-dan-view-binding.md)
-    - 9.3 RecyclerView
+    - 9.3 [RecyclerView](views/recyclerview.md)
     - 9.4 WebView
     - 9.5 Fragment dan pengiriman data
     - Proyek mini: **Daftar kontak**
