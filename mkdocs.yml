@@ -134,6 +134,7 @@ nav:
   - "Pelengkap: Views/XML":
       - views/index.md
       - Layout XML dan ConstraintLayout: views/layout-xml.md
+      - Widget Dasar dan View Binding: views/widget-dan-view-binding.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

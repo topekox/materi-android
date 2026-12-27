@@ -6,7 +6,7 @@ Dasar sistem UI lama, berguna saat membaca atau merawat proyek yang belum memaka
     Topik tanpa tautan belum tersedia dan masih direncanakan.
 
 - [Layout XML dan ConstraintLayout](layout-xml.md)
-- Widget dasar dan View Binding
+- [Widget dasar dan View Binding](widget-dan-view-binding.md)
 - RecyclerView
 - WebView
 - Fragment dan pengiriman data

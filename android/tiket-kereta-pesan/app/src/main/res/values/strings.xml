@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tiket Kereta</string>
+    <string name="pesan_tiket">Pesan tiket</string>
+    <string name="nama_penumpang">Nama penumpang</string>
+    <string name="kota_tujuan">Kota tujuan</string>
+    <string name="kelas">Kelas</string>
+    <string name="kelas_ekonomi">Ekonomi, Rp120.000</string>
+    <string name="kelas_bisnis">Bisnis, Rp200.000</string>
+    <string name="kelas_eksekutif">Eksekutif, Rp310.000</string>
+    <string name="jumlah_tiket">Jumlah tiket</string>
+    <string name="kurangi">Kurangi tiket</string>
+    <string name="tambah">Tambah tiket</string>
+    <string name="bagasi">Bagasi tambahan, Rp25.000 per tiket</string>
+    <string name="total">Total %1$s</string>
+    <string name="pesan">Pesan</string>
+    <string name="nama_wajib">Nama wajib diisi</string>
+    <string name="tujuan_wajib">Pilih kota tujuan</string>
+    <string name="pesanan_dicatat">%1$d tiket ke %2$s untuk %3$s dicatat</string>
+
+    <string-array name="daftar_kota">
+        <item>Bandung</item>
+        <item>Semarang</item>
+        <item>Surabaya</item>
+        <item>Yogyakarta</item>
+    </string-array>
+</resources>
