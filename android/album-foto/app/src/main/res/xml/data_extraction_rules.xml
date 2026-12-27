@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12 ke atas. -->
+<data-extraction-rules>
+    <!-- Cadangan di cloud hanya muat 25 MB. Pindah HP tetap membawa semuanya. -->
+    <cloud-backup>
+        <exclude
+            domain="file"
+            path="foto/" />
+        <exclude
+            domain="database"
+            path="." />
+    </cloud-backup>
+</data-extraction-rules>

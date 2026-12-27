@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Foto album, untuk dibagikan. -->
+    <files-path
+        name="album"
+        path="foto/" />
+    <!-- Hasil kamera sebelum masuk ke album. -->
+    <cache-path
+        name="kamera"
+        path="kamera/" />
+</paths>

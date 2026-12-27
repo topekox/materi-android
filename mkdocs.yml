@@ -121,6 +121,7 @@ nav:
   - Proyek:
       - proyek/index.md
       - "Daftar Tugas": proyek/daftar-tugas.md
+      - "Album Foto": proyek/album-foto.md
   - Rilis:
       - rilis/index.md
   - "Pelengkap: Views/XML":

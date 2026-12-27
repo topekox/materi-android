@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 ke bawah. -->
+<full-backup-content>
+    <exclude
+        domain="file"
+        path="foto/" />
+    <exclude
+        domain="database"
+        path="." />
+</full-backup-content>
