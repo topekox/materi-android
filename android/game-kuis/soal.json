@@ -1,0 +1,222 @@
+{
+  "s01": {
+    "pertanyaan": "Kata kunci mana yang membuat variabel yang nilainya tidak bisa diganti?",
+    "pilihan": [
+      "let",
+      "var",
+      "val",
+      "fun"
+    ],
+    "kunci": 2,
+    "penjelasan": "val hanya bisa diisi sekali. Pakai var kalau nilainya memang perlu berubah."
+  },
+  "s02": {
+    "pertanyaan": "Apa hasil 7 / 2 di Kotlin?",
+    "pilihan": [
+      "3.5",
+      "4",
+      "Error",
+      "3"
+    ],
+    "kunci": 3,
+    "penjelasan": "Kedua angkanya Int, jadi hasilnya juga Int dan bagian desimalnya dibuang."
+  },
+  "s03": {
+    "pertanyaan": "Apa isi nama?.length kalau nama bernilai null?",
+    "pilihan": [
+      "0",
+      "null",
+      "-1",
+      "Aplikasi crash"
+    ],
+    "kunci": 1,
+    "penjelasan": "Operator ?. berhenti dan menghasilkan null, sehingga aplikasinya tidak crash."
+  },
+  "s04": {
+    "pertanyaan": "Operator mana yang memberi nilai pengganti saat hasilnya null?",
+    "pilihan": [
+      "==",
+      "::",
+      "?:",
+      "!!"
+    ],
+    "kunci": 2,
+    "penjelasan": "Namanya operator Elvis. Contoh: nama ?: \"Tamu\"."
+  },
+  "s05": {
+    "pertanyaan": "Apa hasil listOf(1, 2, 3).map { it * 2 }?",
+    "pilihan": [
+      "6",
+      "[2, 4, 6]",
+      "[1, 2, 3, 2]",
+      "[1, 4, 9]"
+    ],
+    "kunci": 1,
+    "penjelasan": "map menjalankan perintah yang sama pada setiap isi daftar, lalu membuat daftar baru."
+  },
+  "s06": {
+    "pertanyaan": "Fungsi apa yang dibuatkan otomatis oleh data class?",
+    "pilihan": [
+      "onCreate()",
+      "sort()",
+      "copy()",
+      "main()"
+    ],
+    "kunci": 2,
+    "penjelasan": "Selain copy(), data class juga mendapat equals(), hashCode(), dan toString()."
+  },
+  "s07": {
+    "pertanyaan": "Apa arti kata kunci suspend?",
+    "pilihan": [
+      "Fungsinya hanya boleh dipanggil sekali",
+      "Fungsinya berjalan paling akhir",
+      "Fungsinya sudah tidak dipakai",
+      "Fungsinya bisa menunggu tanpa membuat layar macet"
+    ],
+    "kunci": 3,
+    "penjelasan": "Fungsi suspend dipanggil dari coroutine atau dari fungsi suspend lain."
+  },
+  "s08": {
+    "pertanyaan": "Di file mana Activity dan izin aplikasi didaftarkan?",
+    "pilihan": [
+      "MainActivity.kt",
+      "AndroidManifest.xml",
+      "build.gradle.kts",
+      "strings.xml"
+    ],
+    "kunci": 1,
+    "penjelasan": "Android membaca manifest sebelum menjalankan aplikasi."
+  },
+  "s09": {
+    "pertanyaan": "Fungsi lifecycle mana yang pertama dipanggil saat Activity dibuat?",
+    "pilihan": [
+      "onStart",
+      "onResume",
+      "onCreate",
+      "onStop"
+    ],
+    "kunci": 2,
+    "penjelasan": "Urutannya onCreate, onStart, lalu onResume."
+  },
+  "s10": {
+    "pertanyaan": "Satuan mana yang dipakai untuk ukuran teks?",
+    "pilihan": [
+      "dp",
+      "cm",
+      "px",
+      "sp"
+    ],
+    "kunci": 3,
+    "penjelasan": "sp mengikuti ukuran huruf yang dipilih pengguna di Pengaturan."
+  },
+  "s11": {
+    "pertanyaan": "Intent mana yang membuka aplikasi telepon tanpa meminta izin?",
+    "pilihan": [
+      "ACTION_MAIN",
+      "ACTION_DIAL",
+      "ACTION_CALL",
+      "ACTION_SEND"
+    ],
+    "kunci": 1,
+    "penjelasan": "ACTION_DIAL hanya menampilkan nomornya. Pengguna sendiri yang menekan tombol panggil."
+  },
+  "s12": {
+    "pertanyaan": "Anotasi apa yang menandai fungsi tampilan di Jetpack Compose?",
+    "pilihan": [
+      "@Test",
+      "@Preview",
+      "@Entity",
+      "@Composable"
+    ],
+    "kunci": 3,
+    "penjelasan": "@Preview hanya menampilkannya di Android Studio."
+  },
+  "s13": {
+    "pertanyaan": "Composable mana yang menyusun isinya dari atas ke bawah?",
+    "pilihan": [
+      "Spacer",
+      "Box",
+      "Column",
+      "Row"
+    ],
+    "kunci": 2,
+    "penjelasan": "Row menyusun ke samping, sedangkan Box menumpuk."
+  },
+  "s14": {
+    "pertanyaan": "Composable mana yang cocok untuk daftar berisi ribuan baris?",
+    "pilihan": [
+      "Column",
+      "Surface",
+      "LazyColumn",
+      "Row"
+    ],
+    "kunci": 2,
+    "penjelasan": "LazyColumn hanya membuat baris yang terlihat di layar."
+  },
+  "s15": {
+    "pertanyaan": "Fungsi mana yang menjaga state tetap ada setelah HP diputar?",
+    "pilihan": [
+      "remember",
+      "LaunchedEffect",
+      "derivedStateOf",
+      "rememberSaveable"
+    ],
+    "kunci": 3,
+    "penjelasan": "remember biasa hilang karena Activity dibuat ulang."
+  },
+  "s16": {
+    "pertanyaan": "Anotasi Room mana yang menandai sebuah tabel?",
+    "pilihan": [
+      "@Entity",
+      "@Dao",
+      "@Query",
+      "@Database"
+    ],
+    "kunci": 0,
+    "penjelasan": "Setiap properti di class @Entity menjadi satu kolom."
+  },
+  "s17": {
+    "pertanyaan": "Apa yang cocok untuk menyimpan pilihan tema gelap?",
+    "pilihan": [
+      "DataStore",
+      "Logcat",
+      "Room",
+      "Folder foto"
+    ],
+    "kunci": 0,
+    "penjelasan": "DataStore cocok untuk pengaturan kecil. Room cocok untuk data berbentuk tabel."
+  },
+  "s18": {
+    "pertanyaan": "Apa arti kode HTTP 404?",
+    "pilihan": [
+      "Server sedang rusak",
+      "Alamatnya tidak ditemukan",
+      "Berhasil",
+      "Belum masuk"
+    ],
+    "kunci": 1,
+    "penjelasan": "200 berarti berhasil, sedangkan 500 ke atas berarti masalah di server."
+  },
+  "s19": {
+    "pertanyaan": "Bagian Firebase mana yang menentukan siapa boleh membaca data?",
+    "pilihan": [
+      "Firebase BoM",
+      "Security Rules",
+      "Logcat",
+      "google-services.json"
+    ],
+    "kunci": 1,
+    "penjelasan": "Rules diperiksa di server, jadi tidak bisa dilewati dengan mengubah aplikasi."
+  },
+  "s20": {
+    "pertanyaan": "Perintah Git mana yang mencatat perubahan ke riwayat?",
+    "pilihan": [
+      "git clone",
+      "git status",
+      "git diff",
+      "git commit"
+    ],
+    "kunci": 3,
+    "penjelasan": "git add memilih perubahannya, lalu git commit mencatatnya."
+  }
+}

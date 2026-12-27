@@ -122,6 +122,7 @@ nav:
       - proyek/index.md
       - "Daftar Tugas": proyek/daftar-tugas.md
       - "Album Foto": proyek/album-foto.md
+      - "Game Kuis": proyek/game-kuis.md
   - Rilis:
       - rilis/index.md
   - "Pelengkap: Views/XML":

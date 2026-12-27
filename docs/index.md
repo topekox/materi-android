@@ -99,7 +99,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 
     - 7.1 [Daftar tugas](proyek/daftar-tugas.md): Room, navigasi, dan pengingat lewat notifikasi
     - 7.2 [Album foto](proyek/album-foto.md): pemilih foto, kamera, Room, dan berbagi file
-    - 7.3 Game kuis: login, soal dari database, timer, dan skor
+    - 7.3 [Game kuis](proyek/game-kuis.md): login, soal dari server, timer, dan papan peringkat
 
     [Buka halaman bab](proyek/index.md)
 
