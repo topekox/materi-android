@@ -113,6 +113,7 @@ nav:
       - Mengambil Data dengan Retrofit: api-firebase/retrofit.md
       - Menangani Loading dan Error: api-firebase/loading-dan-error.md
       - Mengenal Firebase: api-firebase/mengenal-firebase.md
+      - "Authentication: Daftar dan Masuk": api-firebase/authentication.md
   - Proyek:
       - proyek/index.md
   - Rilis:

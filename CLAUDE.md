@@ -22,6 +22,8 @@ Contoh kode dijalankan, dan screenshot materi diambil, memakai Android Studio da
 
 Kalau `.venv` belum ada: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`.
 
+Jangan menambahkan `-q` pada `--strict`: peringatan ikut dibuang, jadi tautan rusak lolos (dicek 2026-12-27).
+
 Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pengumuman upstream, bukan error proyek.
 
 ## Aturan konfigurasi
@@ -76,7 +78,8 @@ Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pen
 - Mengenal REST API (6.1, permintaan pengguna 2026-12-27): artikel konsep dengan tiga ilustrasi SVG buatan sendiri di `docs/assets/images/api-firebase/`, tanpa proyek.
 - Proyek contoh Retrofit (6.2): `android/cuaca-kota-online`, lanjutan `cuaca-kota-simpan`, Retrofit 3.0.0 dan API Open-Meteo (tanpa kunci; wajib menampilkan tautan sumbernya di dekat data).
 - Proyek contoh Menangani loading dan error (6.3): `android/cuaca-kota-tangguh`, lanjutan `cuaca-kota-online` dengan cache Room (offline-first), `sealed interface KeadaanCuaca`, dan `PullToRefreshBox`. Layar selalu membaca dari Room. Anotasi pengubah kolom di Room 3 bernama `@ColumnTypeConverter`, bukan `@TypeConverter`.
-- Proyek contoh Mengenal Firebase (6.4): `android/buku-tamu`, package `id.belajarandroid.bukutamu`, Firebase BoM 35.3.0. Proyek Firebase: `belajar-android-da839` (paket Spark, tanpa Analytics dan Gemini), dibuat 2026-12-27 atas izin pengguna. Akun yang dipakai dicatat di memori lokal, bukan di sini. `google-services.json` ada di `app/`, diabaikan git, dan harus ikut disalin saat membuat salinan proyek. Untuk screenshot konsol, potong bagian "Hello, ..." dan foto akun.
+- Proyek contoh Mengenal Firebase (6.4): `android/buku-tamu`, package `id.belajarandroid.bukutamu`, Firebase BoM 34.19.0 (`firebase-auth` di BoM 35 dibuat dengan Kotlin 2.4 dan gagal di-build dengan Kotlin 2.2.10). Proyek Firebase: `belajar-android-da839` (paket Spark, tanpa Analytics dan Gemini), dibuat 2026-12-27 atas izin pengguna. Akun yang dipakai dicatat di memori lokal, bukan di sini. `google-services.json` ada di `app/`, diabaikan git, dan harus ikut disalin saat membuat salinan proyek. Untuk screenshot konsol, potong bagian "Hello, ..." dan foto akun.
+- Proyek contoh Authentication (6.5): `android/buku-tamu-akun`, lanjutan `buku-tamu` (package sama) dengan email dan kata sandi. Akun uji `ani@example.com` ada di proyek Firebase; kata sandinya di `local.properties` (`akunUji.sandi`, diabaikan git). Jangan menampilkannya di artikel atau screenshot. Preview yang memuat kolom teks menampilkan keyboard tiruan, jadi beri `heightDp = 720`.
 - Cloud Storage (6.7) membutuhkan paket Blaze (dicek 2026-12-27). Jangan mengaktifkan penagihan tanpa keputusan pengguna.
 - Versi rilis dari template (`packageScope` di `optimization`) crash dengan `IllegalAccessError` di `cuaca-kota-simpan` dan `cuaca-kota-online`; hilang setelah baris itu dihapus. Baru dihapus di `cuaca-kota-online`; periksa lagi di Bab 8.
 - Kalau build gagal dengan `jlink executable ... .vscode ... does not exist`, Gradle menumpang daemon milik ekstensi Java VS Code. Pakai `./gradlew --no-daemon`; untuk Android Studio, ubah sementara `-Xmx` di `gradle.properties` proyek, lalu kembalikan.

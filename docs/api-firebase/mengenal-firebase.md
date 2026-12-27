@@ -208,7 +208,7 @@ BukuTamu/
 
 ```toml title="gradle/libs.versions.toml"
 [versions]
-firebaseBom = "35.3.0"
+firebaseBom = "34.19.0"
 googleServices = "4.6.0"
 kotlinxCoroutines = "1.9.0"
 
@@ -252,7 +252,7 @@ Potongan di atas hanya berisi tambahannya. Klik **Sync Now** setelah selesai.
 | `firebase-installations` | Memberi tanda pengenal untuk setiap pemasangan aplikasi. Kita memakainya untuk menguji sambungan |
 | `kotlinx-coroutines-play-services` | Membuat fungsi Firebase bisa ditunggu dengan `await()` |
 
-Perhatikan bahwa `firebase-installations` tidak punya versi. **BoM** (*Bill of Materials*) yang menentukannya, sama seperti BoM milik Compose.
+Perhatikan bahwa `firebase-installations` tidak punya versi. **BoM** (*Bill of Materials*) yang menentukannya, sama seperti BoM milik Compose. Kita memakai `34.19.0` karena library Authentication di BoM 35 belum bisa dipakai dengan Kotlin 2.2 milik proyek ini.
 
 Tambahkan juga izin internet di `AndroidManifest.xml`, di atas `<application>`:
 
@@ -394,7 +394,7 @@ Jalankan dengan `./gradlew test`.
 - BoM mengatur versi library Firebase.
 - `await()` menunggu pekerjaan Firebase dari dalam coroutine.
 
-Aplikasimu sekarang tersambung ke Firebase. Berikutnya, kita kenali penggunanya dengan Authentication.
+Aplikasimu sekarang tersambung ke Firebase. Berikutnya, kita kenali penggunanya dengan [Authentication](authentication.md).
 
 ## Kode lengkap
 

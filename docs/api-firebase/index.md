@@ -9,7 +9,7 @@ Menghubungkan aplikasi dengan internet dan layanan backend.
 - [Mengambil data dengan Retrofit](retrofit.md)
 - [Menangani loading dan error](loading-dan-error.md)
 - [Mengenal Firebase](mengenal-firebase.md)
-- Authentication
+- [Authentication: daftar dan masuk](authentication.md)
 - Realtime Database
 - Cloud Storage
 - Push notification

@@ -86,7 +86,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 6.2 [Mengambil data dengan Retrofit](api-firebase/retrofit.md)
     - 6.3 [Menangani loading dan error](api-firebase/loading-dan-error.md)
     - 6.4 [Mengenal Firebase](api-firebase/mengenal-firebase.md)
-    - 6.5 Authentication
+    - 6.5 [Authentication: daftar dan masuk](api-firebase/authentication.md)
     - 6.6 Realtime Database
     - 6.7 Cloud Storage
     - 6.8 Push notification
