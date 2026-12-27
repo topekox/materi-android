@@ -478,7 +478,7 @@ Bersama test DAO dan migrasi dari artikel sebelumnya, ketujuhnya lolos di emulat
 - Pesan untuk pengguna adalah bagian dari keadaan, dan layar melapor setelah menampilkannya.
 - Dengan `interface`, ViewModel bisa diuji di komputer memakai Repository palsu.
 
-Di `AplikasiDompet`, kita masih menyusun database, DataStore, dan Repository dengan tangan. Berikutnya, kita membahas **dependency injection**, cara menyusunnya saat aplikasi semakin besar. Daftar topiknya ada di [halaman Bab 5](index.md).
+Di `AplikasiDompet`, kita masih menyusun database, DataStore, dan Repository dengan tangan. Berikutnya, kita membahas [**dependency injection**](dependency-injection.md), cara menyusunnya saat aplikasi semakin besar. Daftar topiknya ada di [halaman Bab 5](index.md).
 
 ## Kode lengkap
 

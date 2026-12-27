@@ -408,6 +408,9 @@ Test DAO juga memeriksa pencarian, perubahan data, dan aturan tabel. Keenam test
 ??? question "Migration didn't properly handle: pengeluaran"
     Hasil migrasi berbeda dari Entity. Bandingkan bagian **Expected** dan **Found** di pesannya. Yang sering terlewat adalah `NOT NULL`, `DEFAULT`, dan index.
 
+??? question "A migration should never occur while creating a new database"
+    Database dari test sebelumnya masih ada di HP. Hapus dengan `deleteDatabase` di fungsi `@Before`, seperti di `MigrasiTest.kt`.
+
 ??? question "FOREIGN KEY constraint failed"
     `kategoriId` menunjuk ke kategori yang tidak ada, atau kategori yang dihapus masih dipakai.
 

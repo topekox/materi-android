@@ -73,7 +73,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 5.2 [Dasar SQLite dan Room](data-lokal/sqlite-dan-room.md)
     - 5.3 [Entity, DAO, dan database](data-lokal/entity-dao-database.md)
     - 5.4 [Repository dan ViewModel](data-lokal/repository-dan-viewmodel.md)
-    - 5.5 Dependency injection
+    - 5.5 [Dependency injection](data-lokal/dependency-injection.md)
     - Proyek mini: **Aplikasi catatan**
 
     [Buka halaman bab](data-lokal/index.md)

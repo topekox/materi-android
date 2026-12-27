@@ -9,6 +9,7 @@ import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
+import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -20,10 +21,16 @@ class MigrasiTest {
     @get:Rule
     val alat = MigrationTestHelper(
         instrumentation = instrumentasi,
-        file = instrumentasi.targetContext.getDatabasePath("uji-migrasi.db"),
+        file = instrumentasi.targetContext.getDatabasePath(NAMA),
         driver = AndroidSQLiteDriver(),
         databaseClass = DompetDatabase::class
     )
+
+    // Sisa test sebelumnya membuat createDatabase gagal.
+    @Before
+    fun hapusSisa() {
+        instrumentasi.targetContext.deleteDatabase(NAMA)
+    }
 
     @Test
     fun dataVersi1SampaiKeVersi3() = runBlocking {
@@ -53,5 +60,9 @@ class MigrasiTest {
         assertFalse(hasil.step())
         hasil.close()
         baru.close()
+    }
+
+    private companion object {
+        const val NAMA = "uji-migrasi.db"
     }
 }

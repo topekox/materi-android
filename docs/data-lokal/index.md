@@ -9,7 +9,7 @@ Menyimpan data di perangkat.
 - [Dasar SQLite dan Room](sqlite-dan-room.md)
 - [Entity, DAO, dan database](entity-dao-database.md)
 - [Repository dan ViewModel](repository-dan-viewmodel.md)
-- Dependency injection
+- [Dependency injection](dependency-injection.md)
 
 ## Proyek mini
 
