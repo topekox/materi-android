@@ -57,7 +57,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 4.2 [Layout: Column, Row, dan Box](compose/layout.md)
     - 4.3 [Komponen dasar dan input](compose/komponen-dan-input.md)
     - 4.4 [State dan ViewModel](compose/state-dan-viewmodel.md)
-    - 4.5 Dialog, Snackbar, dan app bar
+    - 4.5 [Dialog, Snackbar, dan app bar](compose/dialog-snackbar-app-bar.md)
     - 4.6 Daftar: LazyColumn, LazyRow, dan grid
     - 4.7 Navigasi
     - 4.8 Tema dan ukuran layar
