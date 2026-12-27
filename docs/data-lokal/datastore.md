@@ -376,7 +376,7 @@ Pilih import dari `androidx.datastore.preferences`, karena ada class lain dengan
     Factory belum dipasang. Tulis `by viewModels { PengaturanViewModel.Factory }`.
 
 ??? question "Bolehkah menyimpan daftar catatan di DataStore?"
-    Sebaiknya tidak. Setiap perubahan menulis ulang seluruh file, dan isinya tidak bisa dicari. Pakai Room, yang dibahas di artikel berikutnya.
+    Sebaiknya tidak. Setiap perubahan menulis ulang seluruh file, dan isinya tidak bisa dicari. Pakai [Room](sqlite-dan-room.md).
 
 ## Latihan
 
@@ -442,7 +442,7 @@ Pilih import dari `androidx.datastore.preferences`, karena ada class lain dengan
 - Pakai `null` selama data belum siap, supaya tampilan tidak berkedip.
 - SharedPreferences adalah cara lama, dan datanya bisa dipindahkan.
 
-Berikutnya, kita mengenal database untuk menyimpan data yang lebih banyak. Daftar topiknya ada di [halaman Bab 5](index.md).
+Berikutnya, kita mengenal database untuk menyimpan data yang lebih banyak: [Dasar SQLite dan Room](sqlite-dan-room.md).
 
 ## Kode lengkap
 

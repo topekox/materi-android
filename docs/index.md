@@ -70,7 +70,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     Menyimpan data di perangkat.
 
     - 5.1 [DataStore dan SharedPreferences](data-lokal/datastore.md)
-    - 5.2 Dasar SQLite dan Room
+    - 5.2 [Dasar SQLite dan Room](data-lokal/sqlite-dan-room.md)
     - 5.3 Entity, DAO, dan database
     - 5.4 Repository dan ViewModel
     - 5.5 Dependency injection

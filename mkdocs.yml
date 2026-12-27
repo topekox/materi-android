@@ -101,6 +101,7 @@ nav:
   - Data Lokal:
       - data-lokal/index.md
       - DataStore dan SharedPreferences: data-lokal/datastore.md
+      - Dasar SQLite dan Room: data-lokal/sqlite-dan-room.md
   - REST API dan Firebase:
       - api-firebase/index.md
   - Proyek:

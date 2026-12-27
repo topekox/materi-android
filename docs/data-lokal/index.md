@@ -6,7 +6,7 @@ Menyimpan data di perangkat.
     Topik yang sudah bertautan bisa dibaca. Sisanya masih direncanakan.
 
 - [DataStore dan SharedPreferences](datastore.md)
-- Dasar SQLite dan Room
+- [Dasar SQLite dan Room](sqlite-dan-room.md)
 - Entity, DAO, dan database
 - Repository dan ViewModel
 - Dependency injection
