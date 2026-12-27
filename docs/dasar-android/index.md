@@ -2,6 +2,7 @@
 
 Cara kerja aplikasi Android dan bagian-bagian penyusunnya.
 
+- [Membuat project](membuat-project.md)
 - [Struktur proyek dan Gradle](struktur-proyek-dan-gradle.md)
 - [Manifest dan resources](manifest-dan-resources.md)
 - [Dukungan multi-bahasa](dukungan-multi-bahasa.md)

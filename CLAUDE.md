@@ -51,11 +51,12 @@ Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pen
 - `cmdline-tools` tidak terpasang, jadi `sdkmanager` dan `avdmanager` tidak tersedia. Tambah komponen SDK lewat SDK Manager di Android Studio.
 - Untuk build, pakai `./gradlew` milik proyek contoh.
 - Proyek contoh Android disimpan di `android/` (disetujui 2026-12-26). Proyek pertama: `android/halo-android` (bab `persiapan`), dibuat dari wizard Android Studio (Empty Activity), package `id.belajarandroid.halo`.
-- Proyek contoh Manifest dan resources (3.2): `android/kartu-profil`, package `id.belajarandroid.profil`. Versi multi-bahasa (3.3) ada di `android/kartu-profil-bahasa`. Kalau proyek dilanjutkan di artikel baru, buat salinan baru, karena artikel lama menampilkan file aslinya. Saat menyalin proyek, jangan ikutkan `.gradle/` dan `build/`: cache-nya menunjuk ke folder lama.
-- Proyek contoh Activity dan lifecycle (3.4): `android/siklus-hidup`, package `id.belajarandroid.siklus`.
-- Proyek contoh Intent (3.5): `android/info-toko`, package `id.belajarandroid.toko`.
-- Proyek contoh Izin aplikasi (3.6): `android/hitung-kontak`, package `id.belajarandroid.kontak`.
-- Proyek contoh Service, receiver, dan notifikasi (3.7): `android/timer-teh`, package `id.belajarandroid.timer`.
+- Proyek contoh Membuat Project (3.1, permintaan pengguna 2026-12-27): `android/kenalan`, package `id.belajarandroid.kenalan`, dari wizard; kolomnya diisi pengguna. Artikel lain di Bab 3 bergeser satu nomor.
+- Proyek contoh Manifest dan resources (3.3): `android/kartu-profil`, package `id.belajarandroid.profil`. Versi multi-bahasa (3.4) ada di `android/kartu-profil-bahasa`. Kalau proyek dilanjutkan di artikel baru, buat salinan baru, karena artikel lama menampilkan file aslinya. Saat menyalin proyek, jangan ikutkan `.gradle/` dan `build/`: cache-nya menunjuk ke folder lama.
+- Proyek contoh Activity dan lifecycle (3.5): `android/siklus-hidup`, package `id.belajarandroid.siklus`.
+- Proyek contoh Intent (3.6): `android/info-toko`, package `id.belajarandroid.toko`.
+- Proyek contoh Izin aplikasi (3.7): `android/hitung-kontak`, package `id.belajarandroid.kontak`.
+- Proyek contoh Service, receiver, dan notifikasi (3.8): `android/timer-teh`, package `id.belajarandroid.timer`.
 - Proyek mini Bab 3, Pengingat sederhana: `android/pengingat`, package `id.belajarandroid.pengingat`.
 - Proyek contoh Composable dan preview (4.2): `android/menu-kedai`, package `id.belajarandroid.kedai`. Versi Layout (4.3): `android/menu-kedai-layout`, dengan `ContohLayout.kt` untuk preview konsep.
 - Proyek contoh Komponen dasar dan input (4.4): `android/form-pesanan`, package `id.belajarandroid.pesanan`.

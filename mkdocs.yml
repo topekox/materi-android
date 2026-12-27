@@ -78,6 +78,7 @@ nav:
       - "Proyek Mini: Kalkulator Teks": kotlin/proyek-kalkulator-teks.md
   - Dasar Android:
       - dasar-android/index.md
+      - Membuat Project: dasar-android/membuat-project.md
       - Struktur Proyek dan Gradle: dasar-android/struktur-proyek-dan-gradle.md
       - Manifest dan Resources: dasar-android/manifest-dan-resources.md
       - Dukungan Multi-bahasa: dasar-android/dukungan-multi-bahasa.md
