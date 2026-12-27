@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daftar Kontak</string>
+    <string name="cari">Cari nama atau nomor</string>
+    <string name="kosongkan_pencarian">Kosongkan pencarian</string>
+    <string name="tambah_kontak">Tambah kontak</string>
+    <string name="ubah_kontak">Ubah kontak</string>
+    <string name="belum_ada">Belum ada kontak. Ketuk tombol tambah untuk membuatnya.</string>
+    <string name="tidak_ditemukan">Tidak ada kontak yang cocok.</string>
+    <string name="kembali">Kembali</string>
+    <string name="ubah">Ubah</string>
+    <string name="hapus">Hapus</string>
+    <string name="telepon">Telepon</string>
+    <string name="email">Email</string>
+    <string name="nama">Nama</string>
+    <string name="nomor_telepon">Nomor telepon</string>
+    <string name="email_opsional">Email (boleh kosong)</string>
+    <string name="simpan">Simpan</string>
+    <string name="galat_nama">Nama wajib diisi</string>
+    <string name="galat_telepon">Isi 6 sampai 15 angka</string>
+    <string name="galat_email">Alamat email belum lengkap</string>
+    <string name="judul_hapus">Hapus %1$s?</string>
+    <string name="batal">Batal</string>
+    <string name="kontak_dihapus">%1$s dihapus</string>
+    <string name="urungkan">Urungkan</string>
+    <string name="tidak_ada_aplikasi">Tidak ada aplikasi yang bisa membukanya</string>
+</resources>

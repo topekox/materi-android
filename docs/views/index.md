@@ -2,9 +2,6 @@
 
 Dasar sistem UI lama, berguna saat membaca atau merawat proyek yang belum memakai Compose.
 
-!!! info "Sedang disusun"
-    Topik tanpa tautan belum tersedia dan masih direncanakan.
-
 - [Layout XML dan ConstraintLayout](layout-xml.md)
 - [Widget dasar dan View Binding](widget-dan-view-binding.md)
 - [RecyclerView](recyclerview.md)
@@ -13,4 +10,4 @@ Dasar sistem UI lama, berguna saat membaca atau merawat proyek yang belum memaka
 
 ## Proyek mini
 
-**Daftar kontak**: menampilkan daftar dengan RecyclerView dan membuka detailnya di Fragment.
+[**Daftar kontak**](proyek-daftar-kontak.md): menampilkan daftar dengan RecyclerView dan membuka detailnya di Fragment.

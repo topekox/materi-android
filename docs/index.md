@@ -122,6 +122,6 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 9.3 [RecyclerView](views/recyclerview.md)
     - 9.4 [WebView](views/webview.md)
     - 9.5 [Fragment dan pengiriman data](views/fragment.md)
-    - Proyek mini: **Daftar kontak**
+    - Proyek mini: [**Daftar kontak**](views/proyek-daftar-kontak.md)
 
     [Buka halaman bab](views/index.md)

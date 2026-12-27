@@ -138,6 +138,7 @@ nav:
       - RecyclerView: views/recyclerview.md
       - WebView: views/webview.md
       - Fragment dan Pengiriman Data: views/fragment.md
+      - "Proyek Mini: Daftar Kontak": views/proyek-daftar-kontak.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
