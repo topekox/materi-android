@@ -136,6 +136,7 @@ nav:
       - Layout XML dan ConstraintLayout: views/layout-xml.md
       - Widget Dasar dan View Binding: views/widget-dan-view-binding.md
       - RecyclerView: views/recyclerview.md
+      - WebView: views/webview.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/muatUlang"
+        android:title="@string/muat_ulang"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/bukaDiBrowser"
+        android:title="@string/buka_di_browser"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/bantuan"
+        android:title="@string/bantuan"
+        app:showAsAction="never" />
+
+</menu>

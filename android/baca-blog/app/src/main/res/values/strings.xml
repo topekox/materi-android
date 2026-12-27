@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Baca Blog</string>
+    <string name="muat_ulang">Muat ulang</string>
+    <string name="buka_di_browser">Buka di browser</string>
+    <string name="bantuan">Bantuan</string>
+    <string name="gagal_judul">Halaman tidak bisa dibuka</string>
+    <string name="gagal_isi">Periksa koneksi internetmu, lalu coba lagi.</string>
+    <string name="coba_lagi">Coba lagi</string>
+    <string name="tidak_ada_aplikasi">Tidak ada aplikasi untuk membuka tautan ini</string>
+</resources>
