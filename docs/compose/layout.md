@@ -312,7 +312,7 @@ fun DaftarMenu(daftar: List<Menu>, modifier: Modifier = Modifier) {
 - `padding` ditulis setelah `verticalScroll`, jadi jaraknya ikut bergulir bersama isi.
 - `spacedBy(20.dp)` menggantikan `padding(top = 24.dp)` pada setiap item. Jaraknya cukup diatur di satu tempat.
 
-Untuk daftar yang panjang, tetap gunakan `LazyColumn`, yang dibahas di artikel tentang daftar.
+Untuk daftar yang panjang, tetap gunakan [`LazyColumn`](daftar-lazy.md).
 
 Setelah desainnya sesuai, klik **Run**. Ketuk **Pesan**, putar layarnya, dan coba tema gelap.
 

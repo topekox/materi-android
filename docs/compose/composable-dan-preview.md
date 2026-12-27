@@ -182,7 +182,7 @@ if (menu.tersedia) {
 Kita tidak "menyembunyikan" tombolnya. Untuk menu yang habis, tombol itu memang tidak pernah dibuat.
 
 !!! note "Untuk daftar yang panjang"
-    `for` di dalam `Column` membuat semua isi sekaligus. Untuk daftar panjang ada `LazyColumn`, yang dibahas di artikel tentang daftar.
+    `for` di dalam `Column` membuat semua isi sekaligus. Untuk daftar panjang ada [`LazyColumn`](daftar-lazy.md).
 
 ## State dan recomposition
 

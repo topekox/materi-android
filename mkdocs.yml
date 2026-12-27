@@ -93,6 +93,7 @@ nav:
       - Komponen Dasar dan Input: compose/komponen-dan-input.md
       - State dan ViewModel: compose/state-dan-viewmodel.md
       - "Dialog, Snackbar, dan App Bar": compose/dialog-snackbar-app-bar.md
+      - "Daftar: LazyColumn, LazyRow, dan Grid": compose/daftar-lazy.md
   - Data Lokal:
       - data-lokal/index.md
   - REST API dan Firebase:
