@@ -3,9 +3,10 @@
 Menghubungkan aplikasi dengan internet dan layanan backend.
 
 !!! info "Sedang disusun"
-    Materi bab ini belum tersedia. Berikut topik yang direncanakan.
+    Topik tanpa tautan belum tersedia dan masih direncanakan.
 
-- Mengambil data dengan Retrofit
+- [Mengenal REST API](mengenal-rest-api.md)
+- [Mengambil data dengan Retrofit](retrofit.md)
 - Menangani loading dan error
 - Mengenal Firebase
 - Authentication

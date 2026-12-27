@@ -109,6 +109,8 @@ nav:
       - "Proyek Mini: Aplikasi Catatan": data-lokal/proyek-catatan.md
   - REST API dan Firebase:
       - api-firebase/index.md
+      - Mengenal REST API: api-firebase/mengenal-rest-api.md
+      - Mengambil Data dengan Retrofit: api-firebase/retrofit.md
   - Proyek:
       - proyek/index.md
   - Rilis:

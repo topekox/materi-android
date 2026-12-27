@@ -82,13 +82,14 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 ??? abstract "6. REST API dan Firebase"
     Menghubungkan aplikasi dengan internet dan layanan backend.
 
-    - 6.1 Mengambil data dengan Retrofit
-    - 6.2 Menangani loading dan error
-    - 6.3 Mengenal Firebase
-    - 6.4 Authentication
-    - 6.5 Realtime Database
-    - 6.6 Cloud Storage
-    - 6.7 Push notification
+    - 6.1 [Mengenal REST API](api-firebase/mengenal-rest-api.md)
+    - 6.2 [Mengambil data dengan Retrofit](api-firebase/retrofit.md)
+    - 6.3 Menangani loading dan error
+    - 6.4 Mengenal Firebase
+    - 6.5 Authentication
+    - 6.6 Realtime Database
+    - 6.7 Cloud Storage
+    - 6.8 Push notification
     - Proyek mini: **Buku tamu**
 
     [Buka halaman bab](api-firebase/index.md)
