@@ -106,7 +106,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 ??? abstract "8. Rilis"
     Menguji dan menerbitkan aplikasi.
 
-    - 8.1 Pengujian aplikasi
+    - 8.1 [Pengujian aplikasi](rilis/pengujian.md)
     - 8.2 Versi dan build rilis
     - 8.3 Penandatanganan aplikasi
     - 8.4 Publikasi ke Google Play

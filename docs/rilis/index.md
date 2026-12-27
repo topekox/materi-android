@@ -3,9 +3,9 @@
 Menguji dan menerbitkan aplikasi.
 
 !!! info "Sedang disusun"
-    Materi bab ini belum tersedia. Berikut topik yang direncanakan.
+    Topik tanpa tautan belum tersedia dan masih direncanakan.
 
-- Pengujian aplikasi
+- [Pengujian aplikasi](pengujian.md)
 - Versi dan build rilis
 - Penandatanganan aplikasi
 - Publikasi ke Google Play

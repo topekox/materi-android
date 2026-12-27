@@ -125,6 +125,7 @@ nav:
       - "Game Kuis": proyek/game-kuis.md
   - Rilis:
       - rilis/index.md
+      - Pengujian Aplikasi: rilis/pengujian.md
   - "Pelengkap: Views/XML":
       - views/index.md
 
