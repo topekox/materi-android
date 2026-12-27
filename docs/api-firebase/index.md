@@ -10,7 +10,7 @@ Menghubungkan aplikasi dengan internet dan layanan backend.
 - [Menangani loading dan error](loading-dan-error.md)
 - [Mengenal Firebase](mengenal-firebase.md)
 - [Authentication: daftar dan masuk](authentication.md)
-- Realtime Database
+- [Realtime Database: pesan bersama](realtime-database.md)
 - Cloud Storage
 - Push notification
 

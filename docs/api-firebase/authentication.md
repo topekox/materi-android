@@ -371,7 +371,7 @@ Jalankan dengan `./gradlew test`. Ada tujuh test, termasuk satu yang memeriksa s
 - Firebase menyimpan token, jadi pengguna tetap masuk setelah aplikasi ditutup.
 - Kata sandi tidak disimpan dan tidak dicatat.
 
-Sekarang Buku Tamu mengenal penggunanya. Berikutnya, mereka bisa menulis pesan yang langsung muncul di semua HP dengan Realtime Database.
+Sekarang Buku Tamu mengenal penggunanya. Berikutnya, mereka bisa menulis pesan yang langsung muncul di semua HP dengan [Realtime Database](realtime-database.md).
 
 ## Kode lengkap
 

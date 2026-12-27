@@ -114,6 +114,7 @@ nav:
       - Menangani Loading dan Error: api-firebase/loading-dan-error.md
       - Mengenal Firebase: api-firebase/mengenal-firebase.md
       - "Authentication: Daftar dan Masuk": api-firebase/authentication.md
+      - "Realtime Database: Pesan Bersama": api-firebase/realtime-database.md
   - Proyek:
       - proyek/index.md
   - Rilis:
