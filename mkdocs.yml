@@ -117,6 +117,7 @@ nav:
       - "Realtime Database: Pesan Bersama": api-firebase/realtime-database.md
       - "Cloud Storage: Foto Profil": api-firebase/cloud-storage.md
       - "Push Notification: Pengumuman": api-firebase/push-notification.md
+      - "Proyek Mini: Buku Tamu": api-firebase/proyek-buku-tamu.md
   - Proyek:
       - proyek/index.md
   - Rilis:

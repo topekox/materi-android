@@ -90,7 +90,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 6.6 [Realtime Database: pesan bersama](api-firebase/realtime-database.md)
     - 6.7 [Cloud Storage: foto profil](api-firebase/cloud-storage.md)
     - 6.8 [Push notification: pengumuman](api-firebase/push-notification.md)
-    - Proyek mini: **Buku tamu**
+    - Proyek mini: [**Buku tamu**](api-firebase/proyek-buku-tamu.md)
 
     [Buka halaman bab](api-firebase/index.md)
 

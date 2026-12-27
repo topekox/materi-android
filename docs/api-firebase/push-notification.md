@@ -337,7 +337,7 @@ Semuanya di emulator Android 17. Kami belum mencobanya di HP sungguhan.
 - Simpan pilihan pengguna sendiri, lalu samakan dengan server di `onRegistered`.
 - Kunci pengiriman tidak boleh ada di dalam aplikasi.
 
-Semua bahan Bab 6 sudah lengkap. Berikutnya, kita rangkai menjadi proyek mini Buku Tamu.
+Semua bahan Bab 6 sudah lengkap. Berikutnya, kita rangkai menjadi [proyek mini Buku Tamu](proyek-buku-tamu.md).
 
 ## Kode lengkap
 

@@ -1,0 +1,17 @@
+{
+  "rules": {
+    "pesan": {
+      ".read": "auth !== null",
+      ".indexOn": "uid",
+      "$id": {
+        ".write": "auth !== null && (!data.exists() || (data.child('uid').val() === auth.uid && !newData.exists()))",
+        ".validate": "newData.hasChildren(['uid', 'nama', 'isi', 'waktu'])",
+        "uid": { ".validate": "newData.val() === auth.uid" },
+        "nama": { ".validate": "newData.val() === auth.token.name" },
+        "isi": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 300" },
+        "waktu": { ".validate": "newData.val() === now" },
+        "$lainnya": { ".validate": false }
+      }
+    }
+  }
+}

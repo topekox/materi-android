@@ -2,9 +2,6 @@
 
 Menghubungkan aplikasi dengan internet dan layanan backend.
 
-!!! info "Sedang disusun"
-    Topik tanpa tautan belum tersedia dan masih direncanakan.
-
 - [Mengenal REST API](mengenal-rest-api.md)
 - [Mengambil data dengan Retrofit](retrofit.md)
 - [Menangani loading dan error](loading-dan-error.md)
@@ -16,4 +13,4 @@ Menghubungkan aplikasi dengan internet dan layanan backend.
 
 ## Proyek mini
 
-**Buku tamu**: login dengan Firebase, lalu menulis dan membaca pesan bersama.
+[**Buku tamu**](proyek-buku-tamu.md): login dengan Firebase, menulis dan membaca pesan bersama, menerima pengumuman, dan menghapus akun.
