@@ -2,9 +2,6 @@
 
 Menguji dan menerbitkan aplikasi.
 
-!!! info "Sedang disusun"
-    Topik tanpa tautan belum tersedia dan masih direncanakan.
-
 - [Pengujian aplikasi](pengujian.md)
 - [Versi dan build rilis](versi-dan-build-rilis.md)
 - [Penandatanganan aplikasi](penandatanganan.md)
@@ -12,4 +9,4 @@ Menguji dan menerbitkan aplikasi.
 
 ## Proyek mini
 
-**Rilis kalkulator**: menguji kalkulator dari bab Compose dan membuat build rilis yang sudah ditandatangani.
+[**Rilis kalkulator**](proyek-rilis-kalkulator.md): memberi kalkulator ikon sendiri dan halaman Tentang, lalu membuat file rilis yang ditandatangani dan bahan untuk toko.

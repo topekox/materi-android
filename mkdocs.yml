@@ -129,6 +129,8 @@ nav:
       - Versi dan Build Rilis: rilis/versi-dan-build-rilis.md
       - Penandatanganan Aplikasi: rilis/penandatanganan.md
       - Publikasi ke Google Play: rilis/publikasi-google-play.md
+      - "Proyek Mini: Rilis Kalkulator": rilis/proyek-rilis-kalkulator.md
+      - "Contoh: Kebijakan Privasi": rilis/kebijakan-privasi-kalkulator.md
   - "Pelengkap: Views/XML":
       - views/index.md
 
