@@ -435,7 +435,7 @@ Kedelapan test di emulator lolos: satu test layar, satu test Repository, satu te
 - `hiltViewModel()` menggantikan `Factory`.
 - Test ViewModel tidak membutuhkan Hilt. Test layar memakainya untuk mengganti penyimpanan.
 
-Semua bekal Bab 5 sudah lengkap. Berikutnya, kita menggabungkannya di proyek mini **Aplikasi catatan**. Daftar topiknya ada di [halaman Bab 5](index.md).
+Semua bekal Bab 5 sudah lengkap. Berikutnya, kita menggabungkannya di proyek mini [**Aplikasi catatan**](proyek-catatan.md). Daftar topiknya ada di [halaman Bab 5](index.md).
 
 ## Kode lengkap
 

@@ -105,6 +105,7 @@ nav:
       - "Entity, DAO, dan Database": data-lokal/entity-dao-database.md
       - Repository dan ViewModel: data-lokal/repository-dan-viewmodel.md
       - Dependency Injection: data-lokal/dependency-injection.md
+      - "Proyek Mini: Aplikasi Catatan": data-lokal/proyek-catatan.md
   - REST API dan Firebase:
       - api-firebase/index.md
   - Proyek:
