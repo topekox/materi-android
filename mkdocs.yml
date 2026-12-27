@@ -123,6 +123,7 @@ nav:
       - "Daftar Tugas": proyek/daftar-tugas.md
       - "Album Foto": proyek/album-foto.md
       - "Game Kuis": proyek/game-kuis.md
+      - "Restoran: Server REST API": proyek/restoran-server.md
   - Rilis:
       - rilis/index.md
       - Pengujian Aplikasi: rilis/pengujian.md

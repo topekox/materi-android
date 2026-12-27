@@ -187,3 +187,22 @@ Urutan bab, masing-masing satu folder di `docs/` dengan `index.md`:
 - Diambil dari kursus atas persetujuan pengguna: multi-bahasa serta email/telepon lewat Intent (`dasar-android`), dan WebView (`views`).
 - Bab harus bisa dibuka-tutup: jangan aktifkan `navigation.sections`, dan samakan daftar `???` di `docs/index.md` dengan topik di `index.md` tiap bab.
 - Daftar topik di tiap `index.md` masih rencana dan boleh disesuaikan. Saat artikel ditulis, tautkan topiknya, daftarkan di `nav`, dan hapus kotak "Sedang disusun" kalau sudah tidak berlaku.
+
+## Rencana masa depan (dicatat 2026-12-27)
+
+Semua topik di kerangka awal blog sudah terbit. Pekerjaan bernomor di bawah membutuhkan paket Firebase Blaze; jangan dimulai sebelum diminta pengguna. Mengaktifkan Blaze, mendaftarkan kartu, dan memasang budget alert dilakukan sendiri oleh pengguna.
+
+1. Persiapan: periksa ulang harga, jatah gratis, dan lokasi bucket yang mendapat jatah gratis sebelum pengguna mengaktifkan Blaze. Setelah aktif, buat bucket dan publikasikan `storage.rules`.
+2. Perbarui 6.7 Cloud Storage (perubahan kecil): uji `android/buku-tamu-foto` di server asli, lalu perbarui bagian "Kalau nanti memakai Blaze" di `docs/api-firebase/cloud-storage.md` dengan langkah yang sudah diuji dan screenshot. Cara gratis lewat emulator tetap menjadi jalur utama, dan kode seharusnya tidak berubah.
+3. Album Foto versi cloud (lanjutan 7.2): proyek dan artikel baru; `android/album-foto` dan artikel 7.2 tetap ada, cukup ditambah tautan.
+4. Restoran versi cloud: server Ktor dari 7.4 di-hosting di cloud berbayar dengan database, supaya aplikasinya bisa dipakai tanpa komputer pembaca. Pilih layanannya dan periksa harganya saat diminta.
+
+## Proyek Restoran (rancangan disetujui 2026-12-27, sedang dikerjakan)
+
+Tambahan Bab 7: pembeli memilih menu bergambar, dapur memasak, pelayan menghidangkan, lalu kasir menerima pembayaran. Tiga artikel, masing-masing diterbitkan setelah disetujui:
+
+- 7.4 Restoran: server REST API (`android/restoran-server`), selesai ditulis 2026-12-27. Ktor 3.3.3 (3.4 ke atas memakai Kotlin 2.3), mesin CIO dan log tanpa warna (Netty dan Jansi memunculkan peringatan di JDK 25). Jalankan dengan `./gradlew run`; 11 test. Data hanya di memori. Alamat, port, dan PIN dibaca dari environment variable supaya mudah dipindah ke cloud.
+- 7.5 Restoran: aplikasi pembeli (menu, keranjang, kirim pesanan, pantau status).
+- 7.6 Restoran: dapur dan kasir (PIN, antrean, hidangkan, bayar, uji alur lengkap).
+
+Keputusan: satu aplikasi dengan tiga peran, status diperbarui dengan bertanya berkala, pembayaran hanya simulasi, gambar menu buatan sendiri dan dikirim server, harga dan total dihitung server. Status: BARU, DIMASAK, SIAP, DIHIDANGKAN, LUNAS, dan DIBATALKAN (hanya dari BARU).
