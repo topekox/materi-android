@@ -128,6 +128,7 @@ nav:
       - Pengujian Aplikasi: rilis/pengujian.md
       - Versi dan Build Rilis: rilis/versi-dan-build-rilis.md
       - Penandatanganan Aplikasi: rilis/penandatanganan.md
+      - Publikasi ke Google Play: rilis/publikasi-google-play.md
   - "Pelengkap: Views/XML":
       - views/index.md
 
