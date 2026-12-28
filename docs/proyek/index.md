@@ -7,4 +7,4 @@ Menggabungkan materi dari beberapa bab ke dalam aplikasi yang lebih besar.
 - [Game kuis](game-kuis.md): login, soal dari server, timer, dan papan peringkat
 - [Restoran: server REST API](restoran-server.md): membuat API sendiri dengan Ktor
 - [Restoran: aplikasi pembeli](restoran-pembeli.md): menu bergambar, keranjang, dan status pesanan
-- Restoran: dapur dan kasir (sedang disusun)
+- [Restoran: dapur dan kasir](restoran-dapur-dan-kasir.md): masuk dengan PIN, antrean masak, dan pembayaran

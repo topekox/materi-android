@@ -322,7 +322,7 @@ Pastikan server menyala dan `adb reverse` sudah dijalankan, lalu klik **Run**.
 | Pesan saat server mati | Keranjang terkunci, muncul **Kirim ulang** |
 | Nyalakan server, lalu ketuk **Kirim ulang** | Pesanan masuk satu kali |
 
-Aplikasi dapur baru dibuat di artikel berikutnya. Sementara itu, kamu bisa berperan sebagai dapur lewat terminal. Ganti `<PIN dapur>` dengan PIN yang tampil di konsol server:
+Layar dapur baru dibuat di [artikel berikutnya](restoran-dapur-dan-kasir.md). Sementara itu, kamu bisa berperan sebagai dapur lewat terminal. Ganti `<PIN dapur>` dengan PIN yang tampil di konsol server:
 
 === "macOS"
 
@@ -400,7 +400,7 @@ Dalam 3 detik, status di HP berubah menjadi **Sedang dimasak** dan tombol **Bata
 - Polling harus berhenti saat layarnya tidak terlihat dan saat pesanannya selesai.
 - `adb reverse` menyambungkan HP ke server di komputer tanpa melewati Wi-Fi.
 
-Berikutnya: layar dapur dan kasir, supaya pesanan bisa dimasak, dihidangkan, dan dibayar tanpa terminal.
+Berikutnya: [layar dapur dan kasir](restoran-dapur-dan-kasir.md), supaya pesanan bisa dimasak, dihidangkan, dan dibayar tanpa terminal.
 
 ## Kode lengkap
 

@@ -179,6 +179,7 @@ Urutan bab, masing-masing satu folder di `docs/` dengan `index.md`:
 7. Proyek: `docs/proyek/`
 8. Rilis: `docs/rilis/`
 9. Pelengkap: Views/XML: `docs/views/`
+10. Pelengkap: Android dengan Java: `docs/java/` (rencana, lihat bagian "Rencana Bab 10")
 
 - Compose adalah jalur UI utama; Views/XML hanya pelengkap.
 - Setiap bab selain Proyek ditutup dengan satu proyek mini (disetujui 2026-12-26): `persiapan` Halo Android; `kotlin` Kalkulator teks; `dasar-android` Pengingat sederhana; `compose` Kalkulator; `data-lokal` Aplikasi catatan; `api-firebase` Buku tamu; `rilis` Rilis kalkulator; `views` Daftar kontak. Bab Proyek khusus untuk aplikasi yang menggabungkan beberapa bab.
@@ -197,12 +198,34 @@ Semua topik di kerangka awal blog sudah terbit. Pekerjaan bernomor di bawah memb
 3. Album Foto versi cloud (lanjutan 7.2): proyek dan artikel baru; `android/album-foto` dan artikel 7.2 tetap ada, cukup ditambah tautan.
 4. Restoran versi cloud: server Ktor dari 7.4 di-hosting di cloud berbayar dengan database, supaya aplikasinya bisa dipakai tanpa komputer pembaca. Pilih layanannya dan periksa harganya saat diminta.
 
-## Proyek Restoran (rancangan disetujui 2026-12-27, sedang dikerjakan)
+## Rencana Bab 10: Pelengkap: Android dengan Java (disetujui 2026-12-28, belum dikerjakan)
+
+Pelengkap, bukan jalur utama; Kotlin tetap bahasa utama blog. Prasyarat wajib pembaca: sudah menguasai Java, jadi dasar bahasa, OOP, dan pengenalan Java tidak dibahas (keputusan pengguna). Pembaca tidak perlu bisa Kotlin: setiap artikel berdiri sendiri dengan kode Java, dan tautan ke bab Kotlin hanya bacaan tambahan. Tampilannya memakai Views/XML, karena layar Compose hanya bisa ditulis dengan Kotlin.
+
+Ada 9 sub-bab dan 39 artikel. Tiap sub-bab menjadi grup bersarang yang bisa dibuka-tutup di `nav`. Kerjakan berurutan, satu sub-bab per tahap, dan terbitkan setelah disetujui pengguna.
+
+- 10.1 Persiapan: 10.1.1 Membuat project Java; 10.1.2 Struktur project dan Gradle
+- 10.2 Dasar Android: 10.2.1 Manifest dan resources; 10.2.2 Activity dan lifecycle; 10.2.3 Intent; 10.2.4 Izin aplikasi; 10.2.5 Service, receiver, dan notifikasi
+- 10.3 Tampilan: 10.3.1 Layout XML dan ConstraintLayout; 10.3.2 Widget dan View Binding; 10.3.3 Toolbar, menu, dialog, dan Snackbar; 10.3.4 RecyclerView; 10.3.5 Fragment dan navigasi; 10.3.6 Tema gelap dan ukuran layar; 10.3.7 WebView
+- 10.4 Arsitektur dan pekerjaan latar belakang: 10.4.1 Main thread, `ExecutorService`, dan `Handler`; 10.4.2 ViewModel dan LiveData; 10.4.3 WorkManager; 10.4.4 Dependency injection dengan Hilt
+- 10.5 Data lokal: 10.5.1 SharedPreferences; 10.5.2 Menyimpan file; 10.5.3 Dasar SQLite; 10.5.4 Room: Entity, DAO, dan database; 10.5.5 Relasi dan migrasi database; 10.5.6 Repository dan LiveData
+- 10.6 REST API: 10.6.1 Mengambil data dengan Retrofit; 10.6.2 Mengirim, mengubah, dan menghapus data; 10.6.3 Menangani loading dan error; 10.6.4 Menampilkan gambar dari internet; 10.6.5 Menyimpan data API untuk dipakai offline
+- 10.7 Firebase: 10.7.1 Menghubungkan aplikasi ke Firebase; 10.7.2 Authentication; 10.7.3 Realtime Database; 10.7.4 Cloud Storage (unggah, tampilkan, dan hapus foto); 10.7.5 Push notification
+- 10.8 Pengujian dan rilis: 10.8.1 Unit test dengan JUnit; 10.8.2 UI test dengan Espresso; 10.8.3 Build rilis dan tanda tangan aplikasi
+- 10.9 Proyek: 10.9.1 Buku utang (Room, pencarian, total, dan pengingat); 10.9.2 Pemesanan restoran (REST API, memakai server dari 7.4)
+
+Catatan:
+
+- Cloud Storage memakai emulator Firebase seperti 6.7, karena server aslinya membutuhkan Blaze.
+- Sebelum menulis 10.4.4 dan 10.5.4, pastikan di dokumentasi resmi versi Hilt dan Room yang mendukung Java. Room 3 diduga hanya untuk Kotlin (belum dicek), jadi kemungkinan memakai Room 2.x.
+
+## Proyek Restoran (rancangan disetujui 2026-12-27, artikel selesai ditulis 2026-12-28)
 
 Tambahan Bab 7: pembeli memilih menu bergambar, dapur memasak, pelayan menghidangkan, lalu kasir menerima pembayaran. Tiga artikel, masing-masing diterbitkan setelah disetujui:
 
 - 7.4 Restoran: server REST API (`android/restoran-server`), selesai ditulis 2026-12-27. Ktor 3.3.3 (3.4 ke atas memakai Kotlin 2.3), mesin CIO dan log tanpa warna (Netty dan Jansi memunculkan peringatan di JDK 25). Jalankan dengan `./gradlew run`; 11 test. Data hanya di memori. Alamat, port, dan PIN dibaca dari environment variable supaya mudah dipindah ke cloud.
 - 7.5 Restoran: aplikasi pembeli (`android/restoran-pembeli`, package `id.belajarandroid.restoran`), selesai ditulis 2026-12-27. Berdasarkan `album-foto` ditambah Retrofit dan `coil-network-okhttp`. Keranjang dikunci selama ada baris di tabel `pengiriman`; **Kirim ulang** harus selalu bisa ditekan, juga saat menunya habis. Uji dengan server menyala dan `adb reverse tcp:8080 tcp:8080`. Periksa grid di preview 360 dp, karena emulator (411 dp) lebih lebar.
-- 7.6 Restoran: dapur dan kasir (PIN, antrean, hidangkan, bayar, uji alur lengkap).
+- 7.6 Restoran: dapur dan kasir (`android/restoran-lengkap`, lanjutan `restoran-pembeli`, package sama), selesai ditulis 2026-12-28. Token petugas hanya di memori (`Sesi`). `POST` petugas memakai klien `retryOnConnectionFailure(false)`, karena OkHttp bisa mengirim ulang pembayaran diam-diam; jangan dipasang untuk `GET`, karena memunculkan peringatan palsu setelah aplikasi ditinggal lama. Test-nya wajib memakai `127.0.0.1`, bukan `localhost`. Untuk PIN tetap saat menguji, isi `PIN_DAPUR` dan `PIN_KASIR`.
+- **Tertunda untuk 7.6:** dua foto Android Studio, `studio-restoran-lengkap.png` (`LayarDapur.kt` di mode Split, untuk bagian 6) dan `studio-restoran-lengkap-file.png` (panel Android, untuk bagian 1). Butuh izin akses Android Studio dari pengguna di dialog aplikasi. Setelah ada, pasang di artikel dan hapus catatan ini.
 
 Keputusan: satu aplikasi dengan tiga peran, status diperbarui dengan bertanya berkala, pembayaran hanya simulasi, gambar menu buatan sendiri dan dikirim server, harga dan total dihitung server. Status: BARU, DIMASAK, SIAP, DIHIDANGKAN, LUNAS, dan DIBATALKAN (hanya dari BARU).
