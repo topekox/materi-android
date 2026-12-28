@@ -2987,6 +2987,8 @@
       
         
       
+        
+      
     
     
     
@@ -4222,6 +4224,213 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_7">
+        
+          
+          <label class="md-nav__link" for="__nav_11_7" id="__nav_11_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    REST API
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    REST API
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rest-api/retrofit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mengambil Data dengan Retrofit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rest-api/mengirim-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mengirim, Mengubah, dan Menghapus Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rest-api/loading-dan-error/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Menangani Loading dan Error
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rest-api/gambar-dari-internet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Menampilkan Gambar dari Internet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rest-api/data-offline/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Menyimpan Data API untuk Dipakai Offline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4595,7 +4804,7 @@
 </span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="w">        </span><span class="p">}</span>
 </span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w">    </span><span class="p">}</span>
 </span></code></pre></div>
-<p><code>HEAD</code> hanya meminta keterangan halaman, bukan isinya, jadi hemat kuota. Batas tunggu wajib diisi supaya Worker tidak menggantung. Cara yang lebih nyaman untuk mengambil data dibahas di 10.6.</p>
+<p><code>HEAD</code> hanya meminta keterangan halaman, bukan isinya, jadi hemat kuota. Batas tunggu wajib diisi supaya Worker tidak menggantung. Cara yang lebih nyaman untuk mengambil data dibahas di <a href="../../rest-api/retrofit/">Mengambil data dengan Retrofit</a>.</p>
 <p>Hasilnya dicatat di <code>CatatanCek</code>, sebuah class kecil yang memakai <code>SharedPreferences</code>. Penjelasannya ada di <a href="../../data-lokal/sharedpreferences/">SharedPreferences</a>. Untuk sekarang cukup diketahui bahwa isinya tetap ada setelah aplikasi ditutup.</p>
 <h2 id="permintaan-kapan-dikerjakan">Permintaan: kapan dikerjakan<a class="headerlink" href="#permintaan-kapan-dikerjakan" title="Permanent link">¶</a></h2>
 <div class="language-java highlight"><span class="filename">JadwalCek.java</span><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">Constraints</span><span class="w"> </span><span class="n">BUTUH_INTERNET</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Constraints</span><span class="p">.</span><span class="na">Builder</span><span class="p">()</span>
