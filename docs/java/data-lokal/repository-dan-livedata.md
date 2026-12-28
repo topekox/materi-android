@@ -157,7 +157,7 @@ Test ini berjalan di komputer dalam hitungan detik. SQL-nya tetap diuji terpisah
 - `MediatorLiveData` dan `switchMap` menggabungkan beberapa pilihan menjadi satu query.
 - Interface membuat ViewModel bisa diuji tanpa database.
 
-Sub-bab 10.5 selesai. Berikutnya, 10.6 REST API, masih disusun. Sementara itu, lihat [daftar isi bab ini](../index.md).
+Sub-bab 10.5 selesai. Selanjutnya: [Mengambil data dengan Retrofit](../rest-api/retrofit.md).
 
 ## Kode lengkap
 

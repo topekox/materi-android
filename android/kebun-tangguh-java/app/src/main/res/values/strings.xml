@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Kebun</string>
+    <string name="siram_tiap">Siram tiap %1$d hari</string>
+    <string name="muat_ulang">Muat ulang</string>
+    <string name="kosong">Belum ada tanaman.</string>
+    <string name="tambah">Tambah tanaman</string>
+    <string name="ubah">Ubah tanaman</string>
+    <string name="nama">Nama</string>
+    <string name="jarak_siram">Siram tiap berapa hari?</string>
+    <string name="catatan">Catatan (boleh kosong)</string>
+    <string name="simpan">Simpan</string>
+    <string name="hapus">Hapus</string>
+    <string name="batal">Batal</string>
+    <string name="kembali">Kembali</string>
+    <string name="hapus_judul">Hapus %1$s?</string>
+    <string name="hapus_penjelasan">Tanaman ini dihapus dari server dan tidak bisa dikembalikan.</string>
+    <string name="coba_lagi">Coba lagi</string>
+    <string name="tidak_terhubung">Tidak bisa terhubung ke server.</string>
+    <string name="terlalu_lama">Server terlalu lama menjawab.</string>
+    <string name="jawaban_aneh">Jawaban server tidak bisa dibaca.</string>
+    <string name="server_bermasalah">Server menjawab dengan kode %1$d.</string>
+</resources>

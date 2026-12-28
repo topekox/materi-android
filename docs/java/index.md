@@ -54,11 +54,11 @@ Membuat aplikasi Android dengan Java, dari proyek pertama sampai rilis. Cocok ka
 
 ## 10.6 REST API
 
-- Mengambil data dengan Retrofit
-- Mengirim, mengubah, dan menghapus data
-- Menangani loading dan error
-- Menampilkan gambar dari internet
-- Menyimpan data API untuk dipakai offline
+- [Mengambil data dengan Retrofit](rest-api/retrofit.md)
+- [Mengirim, mengubah, dan menghapus data](rest-api/mengirim-data.md)
+- [Menangani loading dan error](rest-api/loading-dan-error.md)
+- [Menampilkan gambar dari internet](rest-api/gambar-dari-internet.md)
+- [Menyimpan data API untuk dipakai offline](rest-api/data-offline.md)
 
 ## 10.7 Firebase
 

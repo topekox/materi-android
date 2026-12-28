@@ -83,7 +83,7 @@ Batasi jumlah percobaannya. Tanpa batas, pekerjaan yang tidak mungkin berhasil a
 --8<-- "cek-situs-java/app/src/main/java/id/belajarandroid/ceksitus/CekSitusWorker.java:44:54"
 ```
 
-`HEAD` hanya meminta keterangan halaman, bukan isinya, jadi hemat kuota. Batas tunggu wajib diisi supaya Worker tidak menggantung. Cara yang lebih nyaman untuk mengambil data dibahas di 10.6.
+`HEAD` hanya meminta keterangan halaman, bukan isinya, jadi hemat kuota. Batas tunggu wajib diisi supaya Worker tidak menggantung. Cara yang lebih nyaman untuk mengambil data dibahas di [Mengambil data dengan Retrofit](../rest-api/retrofit.md).
 
 Hasilnya dicatat di `CatatanCek`, sebuah class kecil yang memakai `SharedPreferences`. Penjelasannya ada di [SharedPreferences](../data-lokal/sharedpreferences.md). Untuk sekarang cukup diketahui bahwa isinya tetap ada setelah aplikasi ditutup.
 

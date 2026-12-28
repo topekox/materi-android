@@ -174,11 +174,11 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 
     **10.6 REST API**
 
-    - 10.6.1 Mengambil data dengan Retrofit
-    - 10.6.2 Mengirim, mengubah, dan menghapus data
-    - 10.6.3 Menangani loading dan error
-    - 10.6.4 Menampilkan gambar dari internet
-    - 10.6.5 Menyimpan data API untuk dipakai offline
+    - 10.6.1 [Mengambil data dengan Retrofit](java/rest-api/retrofit.md)
+    - 10.6.2 [Mengirim, mengubah, dan menghapus data](java/rest-api/mengirim-data.md)
+    - 10.6.3 [Menangani loading dan error](java/rest-api/loading-dan-error.md)
+    - 10.6.4 [Menampilkan gambar dari internet](java/rest-api/gambar-dari-internet.md)
+    - 10.6.5 [Menyimpan data API untuk dipakai offline](java/rest-api/data-offline.md)
 
     **10.7 Firebase**
 

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Kebun</string>
+    <string name="siram_tiap">Siram tiap %1$d hari</string>
+    <string name="muat_ulang">Muat ulang</string>
+    <string name="kosong">Belum ada tanaman.</string>
+    <string name="memuat">Memuat</string>
+    <string name="gagal_memuat">Daftar tanaman tidak bisa dimuat.</string>
+</resources>
