@@ -1,0 +1,80 @@
+# Pelengkap: Android dengan Java
+
+Membuat aplikasi Android dengan Java, dari proyek pertama sampai rilis. Cocok kalau kamu merawat aplikasi Java yang sudah ada, atau sudah menguasai Java dan ingin langsung membuat aplikasi.
+
+!!! warning "Prasyarat: sudah menguasai Java"
+    Class, interface, generics, lambda, exception, dan collections tidak dijelaskan lagi di sini. Kamu **tidak** perlu bisa Kotlin.
+
+??? question "Java atau Kotlin?"
+    Java masih didukung penuh di Android. Namun, Google mengutamakan Kotlin, dan sebagian library baru, termasuk Jetpack Compose, hanya bisa dipakai dari Kotlin. Karena itu, tampilan di bab ini memakai XML.
+
+    Untuk aplikasi baru tanpa kode Java lama, kami menyarankan jalur utama blog ini, mulai dari [Kotlin](../kotlin/index.md).
+
+!!! note "Sedang disusun"
+    Topik yang belum bertautan masih direncanakan dan bisa berubah.
+
+## 10.1 Persiapan
+
+- [Membuat project Java](persiapan/membuat-project.md)
+- [Struktur project dan Gradle](persiapan/struktur-project-dan-gradle.md)
+
+## 10.2 Dasar Android
+
+- Manifest dan resources
+- Activity dan lifecycle
+- Intent
+- Izin aplikasi
+- Service, receiver, dan notifikasi
+
+## 10.3 Tampilan
+
+- Layout XML dan ConstraintLayout
+- Widget dan View Binding
+- Toolbar, menu, dialog, dan Snackbar
+- RecyclerView
+- Fragment dan navigasi
+- Tema gelap dan ukuran layar
+- WebView
+
+## 10.4 Arsitektur dan pekerjaan latar belakang
+
+- Main thread, `ExecutorService`, dan `Handler`
+- ViewModel dan LiveData
+- WorkManager
+- Dependency injection dengan Hilt
+
+## 10.5 Data lokal
+
+- SharedPreferences
+- Menyimpan file
+- Dasar SQLite
+- Room: Entity, DAO, dan database
+- Relasi dan migrasi database
+- Repository dan LiveData
+
+## 10.6 REST API
+
+- Mengambil data dengan Retrofit
+- Mengirim, mengubah, dan menghapus data
+- Menangani loading dan error
+- Menampilkan gambar dari internet
+- Menyimpan data API untuk dipakai offline
+
+## 10.7 Firebase
+
+- Menghubungkan aplikasi ke Firebase
+- Authentication
+- Realtime Database
+- Cloud Storage
+- Push notification
+
+## 10.8 Pengujian dan rilis
+
+- Unit test dengan JUnit
+- UI test dengan Espresso
+- Build rilis dan tanda tangan aplikasi
+
+## 10.9 Proyek
+
+- Buku utang
+- Pemesanan restoran

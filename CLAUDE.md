@@ -101,6 +101,8 @@ Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pen
 - Proyek mini Bab 9, Daftar kontak: `android/daftar-kontak`, package `id.belajarandroid.daftarkontak` (`...kontak` sudah dipakai 3.7), Views dengan Room 3.0.3 dan KSP, tanpa Hilt. Yang dikirim antar-Fragment hanya `id`; Detail membaca Room. Tutup aplikasi Telepon dengan tombol kembali saat menguji, bukan membuka ulang lewat `monkey`.
 - Proyek contoh Info gempa (7.7, permintaan pengguna 2026-12-28): `android/info-gempa`, package `id.belajarandroid.gempa`, MapLibre 13.8.1 (dibuat dengan Kotlin 2.2.10) dan peta OpenFreeMap, tanpa API key. Data BMKG: `https://www.bmkg.go.id/publik/gempa/m5` dan `/dirasakan` (alamat lama `data.bmkg.go.id` dialihkan ke sini); wajib menyebut BMKG dan paling banyak 60 permintaan per menit. Jangan menambah notifikasi gempa: aplikasinya bukan alat peringatan dini. Mode pesawat di emulator: `adb shell cmd connectivity airplane-mode enable`, matikan lagi sesudahnya.
 - **Tertunda untuk 7.7:** foto Android Studio `studio-info-gempa.png` (`LayarGempa.kt` di mode Split) dan `studio-info-gempa-file.png` (panel Android), menunggu izin yang sama dengan 7.6.
+- Proyek contoh Bab 10 (Java): Membuat project Java (10.1.1) di `android/halo-java`, dan Struktur project dan Gradle (10.1.2) di `android/halo-java-gradle` (salinannya, ditambah Java 17, core library desugaring, `BuildConfig`, dan akhiran `.debug`); package `id.belajarandroid.halojava`. Kodenya dicocokkan dengan template **Empty Views Activity** Java di `wizard-template.jar` milik Android Studio 2026.2: memakai `WindowCompat.enableEdgeToEdge(getWindow())`, yang butuh `androidx.core` 1.17. Fungsi itu tidak mengatur warna ikon status bar, jadi tema wajib berisi `windowLightStatusBar` = `?attr/isLightTheme`. Artikelnya di `docs/java/<sub-bab>/`.
+- **Tertunda untuk 10.1:** foto Android Studio `studio-halo-java.png` (`activity_main.xml` di mode Split) dan `studio-halo-java-file.png` (panel Android), menunggu izin yang sama dengan 7.6.
 - Versi rilis dari template (`packageScope` di `optimization`, masih percobaan) crash dengan `IllegalAccessError` di `cuaca-kota-simpan`, `cuaca-kota-online`, dan `kalkulator` (dicek 2026-12-27); hilang setelah baris itu dihapus. Sudah dihapus dari semua proyek contoh (persetujuan pengguna, 2026-12-27); hapus juga dari proyek baru buatan wizard.
 - Kalau build gagal dengan `jlink executable ... .vscode ... does not exist`, Gradle menumpang daemon milik ekstensi Java VS Code. Pakai `./gradlew --no-daemon`; untuk Android Studio, ubah sementara `-Xmx` di `gradle.properties` proyek, lalu kembalikan.
 - Contoh kode bab Kotlin ada di modul `android/halo-android/latihan-kotlin` (Kotlin/JVM, package `id.belajarandroid.latihan`), satu file per contoh dengan `main()` sendiri. Build: `./gradlew :latihan-kotlin:build`.
@@ -200,7 +202,7 @@ Semua topik di kerangka awal blog sudah terbit. Pekerjaan bernomor di bawah memb
 3. Album Foto versi cloud (lanjutan 7.2): proyek dan artikel baru; `android/album-foto` dan artikel 7.2 tetap ada, cukup ditambah tautan.
 4. Restoran versi cloud: server Ktor dari 7.4 di-hosting di cloud berbayar dengan database, supaya aplikasinya bisa dipakai tanpa komputer pembaca. Pilih layanannya dan periksa harganya saat diminta.
 
-## Rencana Bab 10: Pelengkap: Android dengan Java (disetujui 2026-12-28, belum dikerjakan)
+## Rencana Bab 10: Pelengkap: Android dengan Java (disetujui 2026-12-28, sedang dikerjakan)
 
 Pelengkap, bukan jalur utama; Kotlin tetap bahasa utama blog. Prasyarat wajib pembaca: sudah menguasai Java, jadi dasar bahasa, OOP, dan pengenalan Java tidak dibahas (keputusan pengguna). Pembaca tidak perlu bisa Kotlin: setiap artikel berdiri sendiri dengan kode Java, dan tautan ke bab Kotlin hanya bacaan tambahan. Tampilannya memakai Views/XML, karena layar Compose hanya bisa ditulis dengan Kotlin.
 
@@ -220,6 +222,17 @@ Catatan:
 
 - Cloud Storage memakai emulator Firebase seperti 6.7, karena server aslinya membutuhkan Blaze.
 - Sebelum menulis 10.4.4 dan 10.5.4, pastikan di dokumentasi resmi versi Hilt dan Room yang mendukung Java. Room 3 diduga hanya untuk Kotlin (belum dicek), jadi kemungkinan memakai Room 2.x.
+
+## Rencana 7.8 dan 7.9: Absensi dengan wajah (disetujui 2026-12-28, ditunda pengguna 2026-12-28)
+
+- **Tunggakan 7.8:** aplikasi `android/absensi` sudah jadi (10 unit test lolos, versi rilis berjalan di emulator), tetapi belum di-commit dan artikelnya belum ditulis. Sisa: uji kedip, foto wajah, kacamata, dan cahaya redup di HP asli pengguna (minta izin sebelum memasang); sesuaikan batas di `PemeriksaKedip.kt`; uji absen sampai tersimpan, Riwayat berisi, dan posisi mendatar; lalu tulis artikelnya. Jangan dilanjutkan sebelum diminta.
+- Temuan 7.8: ML Kit menambahkan izin internet (dibuang di manifest dengan `tools:node="remove"`). Versi rilis butuh `app/src/main/keepRules/aturan.keep` dan `@Keep` pada enum yang dipakai di rute Navigation. Uji rilis memakai kamera emulator (`-camera-front emulated`).
+
+- 7.8 Absensi: kamera dan deteksi wajah (`android/absensi`, package `id.belajarandroid.absensi`): kelola karyawan, CameraX dengan bingkai oval, ML Kit (hanya menemukan wajah), pemeriksaan kedip, absen masuk dan pulang tanpa catatan ganda, dan riwayat per tanggal. Tidak ada foto yang disimpan.
+- 7.9 Absensi: mengenali wajah (`android/absensi-wajah`, lanjutan 7.8): persetujuan, pendaftaran wajah, pengenalan dengan model SFace dari OpenCV Zoo (berkasnya Apache 2.0, asal data latihnya belum jelas), jawaban "Tidak dikenali", pilih nama manual, dan hapus data wajah. Yang disimpan hanya deretan angka, terenkripsi di HP, tanpa cadangan cloud.
+- Urutan: 7.8 sampai terbit, uji kecil model di HP pengguna, baru menulis 7.9. Kalau hasilnya buruk, 7.9 diubah atau dibatalkan bersama pengguna. Minta izin (nama berkas, sumber, ukuran) sebelum mengunduh model.
+- Pengujian kedip dan pengenalan membutuhkan HP asli milik pengguna. Jangan memakai webcam Mac tanpa izin. Wajah siapa pun tidak boleh tampil di blog: pakai ilustrasi atau tutup wajahnya.
+- Tulis di kedua artikel: contoh belajar, bukan untuk penggajian; kedipan tidak menghalangi video; jam berasal dari HP; data wajah dilindungi UU Pelindungan Data Pribadi.
 
 ## Proyek Restoran (rancangan disetujui 2026-12-27, artikel selesai ditulis 2026-12-28)
 

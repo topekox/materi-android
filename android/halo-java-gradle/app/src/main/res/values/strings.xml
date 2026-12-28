@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Halo Java</string>
+    <string name="sapaan_awal">Halo dari Java!</string>
+    <string name="sapaan">Kamu sudah menyapa %1$d kali</string>
+    <string name="sapa">Sapa</string>
+    <string name="versi">Versi %1$s (%2$s)</string>
+</resources>

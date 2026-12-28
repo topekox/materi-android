@@ -129,3 +129,74 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - Proyek mini: [**Daftar kontak**](views/proyek-daftar-kontak.md)
 
     [Buka halaman bab](views/index.md)
+
+??? abstract "10. Pelengkap: Android dengan Java"
+    Membuat aplikasi dengan Java dan XML. Wajib sudah menguasai Java. Topik yang belum bertautan masih disusun.
+
+    **10.1 Persiapan**
+
+    - 10.1.1 [Membuat project Java](java/persiapan/membuat-project.md)
+    - 10.1.2 [Struktur project dan Gradle](java/persiapan/struktur-project-dan-gradle.md)
+
+    **10.2 Dasar Android**
+
+    - 10.2.1 Manifest dan resources
+    - 10.2.2 Activity dan lifecycle
+    - 10.2.3 Intent
+    - 10.2.4 Izin aplikasi
+    - 10.2.5 Service, receiver, dan notifikasi
+
+    **10.3 Tampilan**
+
+    - 10.3.1 Layout XML dan ConstraintLayout
+    - 10.3.2 Widget dan View Binding
+    - 10.3.3 Toolbar, menu, dialog, dan Snackbar
+    - 10.3.4 RecyclerView
+    - 10.3.5 Fragment dan navigasi
+    - 10.3.6 Tema gelap dan ukuran layar
+    - 10.3.7 WebView
+
+    **10.4 Arsitektur dan pekerjaan latar belakang**
+
+    - 10.4.1 Main thread, `ExecutorService`, dan `Handler`
+    - 10.4.2 ViewModel dan LiveData
+    - 10.4.3 WorkManager
+    - 10.4.4 Dependency injection dengan Hilt
+
+    **10.5 Data lokal**
+
+    - 10.5.1 SharedPreferences
+    - 10.5.2 Menyimpan file
+    - 10.5.3 Dasar SQLite
+    - 10.5.4 Room: Entity, DAO, dan database
+    - 10.5.5 Relasi dan migrasi database
+    - 10.5.6 Repository dan LiveData
+
+    **10.6 REST API**
+
+    - 10.6.1 Mengambil data dengan Retrofit
+    - 10.6.2 Mengirim, mengubah, dan menghapus data
+    - 10.6.3 Menangani loading dan error
+    - 10.6.4 Menampilkan gambar dari internet
+    - 10.6.5 Menyimpan data API untuk dipakai offline
+
+    **10.7 Firebase**
+
+    - 10.7.1 Menghubungkan aplikasi ke Firebase
+    - 10.7.2 Authentication
+    - 10.7.3 Realtime Database
+    - 10.7.4 Cloud Storage
+    - 10.7.5 Push notification
+
+    **10.8 Pengujian dan rilis**
+
+    - 10.8.1 Unit test dengan JUnit
+    - 10.8.2 UI test dengan Espresso
+    - 10.8.3 Build rilis dan tanda tangan aplikasi
+
+    **10.9 Proyek**
+
+    - 10.9.1 Buku utang
+    - 10.9.2 Pemesanan restoran
+
+    [Buka halaman bab](java/index.md)

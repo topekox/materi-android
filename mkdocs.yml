@@ -143,6 +143,11 @@ nav:
       - WebView: views/webview.md
       - Fragment dan Pengiriman Data: views/fragment.md
       - "Proyek Mini: Daftar Kontak": views/proyek-daftar-kontak.md
+  - "Pelengkap: Android dengan Java":
+      - java/index.md
+      - Persiapan:
+          - Membuat Project Java: java/persiapan/membuat-project.md
+          - Struktur Project dan Gradle: java/persiapan/struktur-project-dan-gradle.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
