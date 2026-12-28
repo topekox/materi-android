@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigasi"
+    app:startDestination="@id/daftarFragment">
+
+    <fragment
+        android:id="@+id/daftarFragment"
+        android:name="id.belajarandroid.resepjava.DaftarFragment"
+        android:label="@string/app_name"
+        tools:layout="@layout/fragment_daftar">
+        <action
+            android:id="@+id/keDetail"
+            app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="id.belajarandroid.resepjava.DetailFragment"
+        android:label="{namaResep}"
+        tools:layout="@layout/fragment_detail">
+        <argument
+            android:name="idResep"
+            app:argType="integer" />
+        <argument
+            android:name="namaResep"
+            app:argType="string" />
+        <action
+            android:id="@+id/kePorsi"
+            app:destination="@id/porsiDialog" />
+    </fragment>
+
+    <dialog
+        android:id="@+id/porsiDialog"
+        android:name="id.belajarandroid.resepjava.PorsiDialog" />
+
+</navigation>

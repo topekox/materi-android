@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Kartu Buku</string>
+    <string name="sampul">Sampul buku</string>
+    <string name="judul">Kebun di Atas Atap</string>
+    <string name="penulis">Ratna Wulandari</string>
+    <string name="ringkas">Menanam sayur di lahan sempit, dari benih sampai panen pertama.</string>
+    <string name="halaman">184\nhalaman</string>
+    <string name="tahun">2026\nterbit</string>
+    <string name="bahasa">Indonesia\nbahasa</string>
+    <string name="sinopsis">Ratna tinggal di rumah kecil tanpa halaman. Satu-satunya tempat kosong adalah atap jemuran di lantai dua.\n\nBuku ini mencatat tahun pertamanya berkebun: tomat yang gagal berbuah, kangkung yang tumbuh terlalu cepat, dan tetangga yang mulai ikut menanam.\n\nSetiap bab ditutup dengan daftar alat, perkiraan biaya, dan jadwal menyiram yang bisa langsung dicoba.</string>
+    <string name="pinjam">Pinjam buku</string>
+    <string name="dipinjam">Sudah dipinjam</string>
+</resources>

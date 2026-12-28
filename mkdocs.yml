@@ -154,6 +154,14 @@ nav:
           - Intent: java/dasar-android/intent.md
           - Izin Aplikasi: java/dasar-android/izin-aplikasi.md
           - "Service, Receiver, dan Notifikasi": java/dasar-android/service-receiver-notifikasi.md
+      - Tampilan:
+          - Layout XML dan ConstraintLayout: java/tampilan/layout-xml-dan-constraintlayout.md
+          - Widget dan View Binding: java/tampilan/widget-dan-view-binding.md
+          - "Toolbar, Menu, Dialog, dan Snackbar": java/tampilan/toolbar-menu-dialog-snackbar.md
+          - RecyclerView: java/tampilan/recyclerview.md
+          - Fragment dan Navigasi: java/tampilan/fragment-dan-navigasi.md
+          - Tema Gelap dan Ukuran Layar: java/tampilan/tema-gelap-dan-ukuran-layar.md
+          - WebView: java/tampilan/webview.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

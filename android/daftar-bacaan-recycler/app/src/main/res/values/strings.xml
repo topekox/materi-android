@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Daftar Bacaan</string>
+    <string name="tambah">Tambah buku</string>
+    <string name="hapus_semua">Hapus semua</string>
+    <string name="judul_buku">Judul buku</string>
+    <string name="simpan">Simpan</string>
+    <string name="batal">Batal</string>
+    <string name="terhapus">Daftar dikosongkan</string>
+    <string name="urungkan">Urungkan</string>
+    <string name="kosong">Belum ada buku. Ketuk tanda tambah.</string>
+    <string name="isi_contoh">Isi 50 contoh</string>
+    <string name="buku_contoh">Buku contoh %1$d</string>
+    <string name="satu_terhapus">Buku dihapus</string>
+</resources>

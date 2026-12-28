@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Baca Java</string>
+    <string name="gagal">Halaman tidak bisa dimuat. Periksa internetmu.</string>
+    <string name="coba_lagi">Coba lagi</string>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.CuacaJava" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Ikon status bar gelap di tema terang, dan terang di tema gelap. -->
+        <item name="android:windowLightStatusBar">?attr/isLightTheme</item>
+        <item name="colorPrimary">@color/utama</item>
+        <item name="colorOnPrimary">@color/di_atas_utama</item>
+        <item name="colorPrimaryContainer">@color/wadah</item>
+        <item name="colorOnPrimaryContainer">@color/di_atas_wadah</item>
+    </style>
+</resources>

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Resep Java</string>
+    <string name="menit">%1$d menit</string>
+    <string name="untuk_porsi">Bahan untuk %1$d porsi</string>
+    <string name="ubah_porsi">Ubah porsi</string>
+    <string name="batal">Batal</string>
+    <string-array name="pilihan_porsi">
+        <item>1 porsi</item>
+        <item>2 porsi</item>
+        <item>3 porsi</item>
+        <item>4 porsi</item>
+    </string-array>
+</resources>

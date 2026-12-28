@@ -1,0 +1,4 @@
+<resources>
+    <dimen name="jarak">16dp</dimen>
+    <dimen name="huruf_suhu">72sp</dimen>
+</resources>

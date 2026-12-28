@@ -1,0 +1,20 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menuTambah"
+        android:icon="@drawable/ic_tambah"
+        android:title="@string/tambah"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/menuContoh"
+        android:title="@string/isi_contoh"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menuHapus"
+        android:title="@string/hapus_semua"
+        app:showAsAction="never" />
+
+</menu>

@@ -93,6 +93,10 @@ Lanjutkan proyek dari 7.5. Tidak ada library baru. Hasil akhirnya ada di folder 
 | `LayarKasir.kt`, `KasirViewModel.kt` | Hidangkan dan bayar |
 | `KomponenPetugas.kt` | Bagian yang dipakai dapur dan kasir |
 
+Semuanya berada di package yang sama dengan file dari 7.5:
+
+![Daftar file proyek Restoran di panel Android, termasuk file untuk dapur dan kasir](../assets/images/proyek/studio-restoran-lengkap-file.png)
+
 ## 2. Sesi: siapa yang sedang masuk
 
 Server menukar PIN dengan **token**. Aplikasi menyimpan token itu selama petugas bekerja:
@@ -175,6 +179,10 @@ Layar dapur juga tidak boleh mati sendiri, karena tangan koki sering kotor:
 - Catatan pembeli ditulis tebal dan berwarna, karena mudah terlewat.
 
 Kartu memakai `GridCells.Adaptive(minSize = 300.dp)`: satu kolom saat HP tegak, dua saat mendatar.
+
+Preview di `LayarDapur.kt` memakai pesanan contoh, jadi tampilannya bisa diperiksa tanpa server:
+
+![LayarDapur.kt di mode Split dengan kode di kiri dan preview antrean di kanan](../assets/images/proyek/studio-restoran-lengkap.png)
 
 ### Mencegah ketukan ganda
 

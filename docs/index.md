@@ -148,13 +148,13 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 
     **10.3 Tampilan**
 
-    - 10.3.1 Layout XML dan ConstraintLayout
-    - 10.3.2 Widget dan View Binding
-    - 10.3.3 Toolbar, menu, dialog, dan Snackbar
-    - 10.3.4 RecyclerView
-    - 10.3.5 Fragment dan navigasi
-    - 10.3.6 Tema gelap dan ukuran layar
-    - 10.3.7 WebView
+    - 10.3.1 [Layout XML dan ConstraintLayout](java/tampilan/layout-xml-dan-constraintlayout.md)
+    - 10.3.2 [Widget dan View Binding](java/tampilan/widget-dan-view-binding.md)
+    - 10.3.3 [Toolbar, menu, dialog, dan Snackbar](java/tampilan/toolbar-menu-dialog-snackbar.md)
+    - 10.3.4 [RecyclerView](java/tampilan/recyclerview.md)
+    - 10.3.5 [Fragment dan navigasi](java/tampilan/fragment-dan-navigasi.md)
+    - 10.3.6 [Tema gelap dan ukuran layar](java/tampilan/tema-gelap-dan-ukuran-layar.md)
+    - 10.3.7 [WebView](java/tampilan/webview.md)
 
     **10.4 Arsitektur dan pekerjaan latar belakang**
 

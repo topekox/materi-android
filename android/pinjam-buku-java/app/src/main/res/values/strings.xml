@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Pinjam Buku</string>
+    <string name="nama">Nama lengkap</string>
+    <string name="nomor">Nomor HP</string>
+    <string name="nama_salah">Isi paling sedikit 3 huruf</string>
+    <string name="nomor_salah">Isi nomor yang diawali 08</string>
+    <string name="lama">Lama pinjam</string>
+    <string name="tiga">3 hari</string>
+    <string name="tujuh">7 hari</string>
+    <string name="empat_belas">14 hari</string>
+    <string name="ingatkan">Ingatkan sebelum jatuh tempo</string>
+    <string name="setuju">Saya akan menjaga bukunya</string>
+    <string name="pinjam">Pinjam</string>
+    <string name="hasil">%1$s meminjam selama %2$d hari, %3$s.</string>
+    <string name="dengan_pengingat">dengan pengingat</string>
+    <string name="tanpa_pengingat">tanpa pengingat</string>
+</resources>

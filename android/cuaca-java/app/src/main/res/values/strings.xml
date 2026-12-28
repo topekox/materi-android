@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Cuaca Java</string>
+    <string name="tema">Tema</string>
+    <string-array name="pilihan_tema">
+        <item>Ikuti sistem</item>
+        <item>Terang</item>
+        <item>Gelap</item>
+    </string-array>
+    <string name="kota">Bandung</string>
+    <string name="suhu">27°</string>
+    <string name="keadaan">Berawan, angin pelan</string>
+    <string name="lima_hari">Lima hari ke depan</string>
+    <string-array name="ramalan">
+        <item>Selasa: cerah, 32°</item>
+        <item>Rabu: berawan, 30°</item>
+        <item>Kamis: hujan, 28°</item>
+        <item>Jumat: hujan, 27°</item>
+        <item>Sabtu: cerah, 31°</item>
+    </string-array>
+</resources>

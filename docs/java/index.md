@@ -28,13 +28,13 @@ Membuat aplikasi Android dengan Java, dari proyek pertama sampai rilis. Cocok ka
 
 ## 10.3 Tampilan
 
-- Layout XML dan ConstraintLayout
-- Widget dan View Binding
-- Toolbar, menu, dialog, dan Snackbar
-- RecyclerView
-- Fragment dan navigasi
-- Tema gelap dan ukuran layar
-- WebView
+- [Layout XML dan ConstraintLayout](tampilan/layout-xml-dan-constraintlayout.md)
+- [Widget dan View Binding](tampilan/widget-dan-view-binding.md)
+- [Toolbar, menu, dialog, dan Snackbar](tampilan/toolbar-menu-dialog-snackbar.md)
+- [RecyclerView](tampilan/recyclerview.md)
+- [Fragment dan navigasi](tampilan/fragment-dan-navigasi.md)
+- [Tema gelap dan ukuran layar](tampilan/tema-gelap-dan-ukuran-layar.md)
+- [WebView](tampilan/webview.md)
 
 ## 10.4 Arsitektur dan pekerjaan latar belakang
 
