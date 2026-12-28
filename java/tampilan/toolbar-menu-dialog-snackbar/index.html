@@ -4080,6 +4080,8 @@
 <h2 id="menyiapkan-proyek">Menyiapkan proyek<a class="headerlink" href="#menyiapkan-proyek" title="Permanent link">¶</a></h2>
 <p>Buat proyek <strong>Empty Views Activity</strong> bernama <code>Daftar Bacaan</code> dengan package <code>id.belajarandroid.daftarbacaan</code>, lalu aktifkan View Binding seperti di <a href="../widget-dan-view-binding/">artikel sebelumnya</a>.</p>
 <p>Daftarnya kita tampilkan dulu di satu <code>TextView</code>. Cara yang benar untuk daftar panjang dibahas di artikel berikutnya.</p>
+<p>Selain layout layar, nanti ada <code>dialog_tambah.xml</code> untuk isi dialog dan folder <code>menu</code>:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-daftar-bacaan-java-file.png" data-desc-position="bottom"><img alt="Daftar file proyek Daftar Bacaan di panel Android, dengan folder layout dan menu" src="../../../assets/images/java/studio-daftar-bacaan-java-file.png"></a></p>
 <h2 id="toolbar">Toolbar<a class="headerlink" href="#toolbar" title="Permanent link">¶</a></h2>
 <p><code>MaterialToolbar</code> adalah View biasa yang diletakkan paling atas:</p>
 <div class="language-xml highlight"><span class="filename">layout/activity_main.xml</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="w">    </span><span class="nt">&lt;com.google.android.material.appbar.MaterialToolbar</span>
@@ -4173,6 +4175,8 @@
 <p class="admonition-title">Menemukan setSupportActionBar di proyek lain?</p>
 <p>Cara itu menjadikan toolbar sebagai app bar milik Activity, dan menunya dibuat di <code>onCreateOptionsMenu</code>. Keduanya masih bekerja. Untuk satu toolbar di satu layar, cara di atas lebih pendek.</p>
 </div>
+<p>Karena menunya dipasang lewat <code>app:menu</code> di layout, ikon tambah dan ⋮ langsung terlihat di preview:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-daftar-bacaan-java.png" data-desc-position="bottom"><img alt="activity_main.xml proyek Daftar Bacaan di mode Split dengan toolbar dan menunya" src="../../../assets/images/java/studio-daftar-bacaan-java.png"></a></p>
 <h2 id="dialog-dengan-isian">Dialog dengan isian<a class="headerlink" href="#dialog-dengan-isian" title="Permanent link">¶</a></h2>
 <div class="language-java highlight"><span class="filename">MainActivity.java</span><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">tanyaJudul</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">        </span><span class="n">DialogTambahBinding</span><span class="w"> </span><span class="n">isi</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">DialogTambahBinding</span><span class="p">.</span><span class="na">inflate</span><span class="p">(</span><span class="n">getLayoutInflater</span><span class="p">());</span>

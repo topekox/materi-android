@@ -4302,6 +4302,8 @@
     D --&gt;|menghentikan| B
     B --&gt;|waktu habis| E[Notifikasi: teh siap]</code></pre>
 <p>Buat proyek <strong>Empty Views Activity</strong> dengan nama <code>Timer Java</code> dan package <code>id.belajarandroid.timerjava</code>. Salin <code>strings.xml</code>, <code>activity_main.xml</code>, dan <code>ic_teh.xml</code> dari <a href="#kode-lengkap">Kode lengkap</a>. Lalu buat tiga class baru: <code>Notifikasi</code>, <code>BatalReceiver</code>, dan <code>TimerService</code>.</p>
+<p>Hasilnya di panel <strong>Android</strong>:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-timer-java-file.png" data-desc-position="bottom"><img alt="Daftar file proyek Timer Java di panel Android, dengan BatalReceiver, MainActivity, Notifikasi, dan TimerService" src="../../../assets/images/java/studio-timer-java-file.png"></a></p>
 <h2 id="bagian-1-notifikasi">Bagian 1: notifikasi<a class="headerlink" href="#bagian-1-notifikasi" title="Permanent link">¶</a></h2>
 <h3 id="channel">Channel<a class="headerlink" href="#channel" title="Permanent link">¶</a></h3>
 <p>Setiap notifikasi masuk ke sebuah <strong>channel</strong>, supaya pengguna bisa mematikan satu jenis saja:</p>
@@ -4495,6 +4497,8 @@
 <summary>Mengapa sisaDetik() static?</summary>
 <p>Supaya layar bisa membacanya tanpa memegang objek service. Ini cukup untuk satu angka. Untuk data yang lebih banyak, pakai LiveData (10.4). Yang disimpan hanya sebuah angka, bukan Activity atau View, jadi tidak menyebabkan memory leak.</p>
 </details>
+<p>Tampilan layarnya di mode <strong>Split</strong>:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-timer-java.png" data-desc-position="bottom"><img alt="activity_main.xml proyek Timer Java di mode Split dengan sisa waktu dan tombol mulai" src="../../../assets/images/java/studio-timer-java.png"></a></p>
 <h2 id="memilih-alat-yang-tepat">Memilih alat yang tepat<a class="headerlink" href="#memilih-alat-yang-tepat" title="Permanent link">¶</a></h2>
 <table>
 <thead>

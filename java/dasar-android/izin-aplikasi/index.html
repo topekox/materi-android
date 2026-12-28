@@ -4191,6 +4191,10 @@
 <p class="admonition-title">Kalau baris ini lupa ditulis</p>
 <p>Dialognya tidak pernah muncul, dan izinnya langsung dianggap ditolak. Tidak ada pesan error yang jelas.</p>
 </div>
+<p>Seluruh kodenya ada di satu class:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-kontak-java-file.png" data-desc-position="bottom"><img alt="Daftar file proyek Kontak Java di panel Android" src="../../../assets/images/java/studio-kontak-java-file.png"></a></p>
+<p>Layarnya hanya satu teks dan satu tombol. Isi keduanya diganti dari Java menurut keadaan izin:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-kontak-java.png" data-desc-position="bottom"><img alt="activity_main.xml proyek Kontak Java di mode Split dengan satu teks dan satu tombol" src="../../../assets/images/java/studio-kontak-java.png"></a></p>
 <h2 id="langkah-1-menyiapkan-peminta-izin">Langkah 1: menyiapkan peminta izin<a class="headerlink" href="#langkah-1-menyiapkan-peminta-izin" title="Permanent link">¶</a></h2>
 <div class="language-java highlight"><span class="filename">MainActivity.java</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">ActivityResultLauncher</span><span class="o">&lt;</span><span class="n">String</span><span class="o">&gt;</span><span class="w"> </span><span class="n">pemintaIzin</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">registerForActivityResult</span><span class="p">(</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">            </span><span class="k">new</span><span class="w"> </span><span class="n">ActivityResultContracts</span><span class="p">.</span><span class="na">RequestPermission</span><span class="p">(),</span>

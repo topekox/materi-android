@@ -4285,6 +4285,8 @@
 <p class="admonition-title">Ukuran aplikasi</p>
 <p>MapLibre membawa kode khusus untuk beberapa jenis prosesor, sehingga APK rilisnya sekitar 50 MB. Kalau diterbitkan sebagai App Bundle, Google Play hanya mengirim bagian yang cocok untuk HP penggunanya.</p>
 </div>
+<p>Setelah semua langkah di artikel ini selesai, susunan filenya seperti ini:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/proyek/studio-info-gempa-file.png" data-desc-position="bottom"><img alt="Daftar file proyek Info Gempa di panel Android" src="../../assets/images/proyek/studio-info-gempa-file.png"></a></p>
 <h2 id="3-mengambil-data-bmkg">3. Mengambil data BMKG<a class="headerlink" href="#3-mengambil-data-bmkg" title="Permanent link">¶</a></h2>
 <p>Buka dua alamat ini di browser untuk melihat bentuk datanya:</p>
 <ul>
@@ -4524,6 +4526,8 @@
 </span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="w">    </span><span class="p">}</span>
 </span></code></pre></div>
 <p><code>SavedStateHandle</code> menjaga pilihan itu saat HP diputar atau aplikasinya dimatikan sistem.</p>
+<p>Peta tidak bisa digambar di preview, jadi di sana diganti kotak bertuliskan "Peta". Bagian lainnya bisa diperiksa tanpa menjalankan aplikasi:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/proyek/studio-info-gempa.png" data-desc-position="bottom"><img alt="LayarGempa.kt di mode Split dengan kode di kiri dan preview daftar gempa di kanan" src="../../assets/images/proyek/studio-info-gempa.png"></a></p>
 <h2 id="9-menguji">9. Menguji<a class="headerlink" href="#9-menguji" title="Permanent link">¶</a></h2>
 <p>Bagian yang paling mudah salah adalah mengubah teks menjadi angka, jadi itulah yang diuji:</p>
 <div class="language-kotlin highlight"><span class="filename">GempaTest.kt</span><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="w">    </span><span class="kd">fun</span><span class="w"> </span><span class="nf">dataRusakDilewati</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>

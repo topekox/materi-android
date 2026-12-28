@@ -4291,6 +4291,8 @@
 </table>
 <p>Nama file di <code>res</code> hanya boleh memakai huruf kecil, angka, dan garis bawah. <code>FotoProfil.png</code> membuat build gagal, karena namanya dijadikan field di class <code>R</code>.</p>
 <p>Mengapa tidak ditulis langsung di Java? Karena Android bisa memilihkan versi yang tepat, dan kamu tidak perlu menulis <code>if (bahasa == ...)</code> di mana-mana.</p>
+<p>Di panel <strong>Android</strong>, file yang punya beberapa versi digabung menjadi satu. Angka <code>(2)</code> di samping <code>strings</code> berarti ada dua versi, yaitu bawaan dan bahasa Inggris:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-kartu-nama-java-file.png" data-desc-position="bottom"><img alt="Isi folder res proyek Kartu Nama di panel Android, dengan colors dan strings yang masing-masing punya dua versi" src="../../../assets/images/java/studio-kartu-nama-java-file.png"></a></p>
 <h2 id="teks">Teks<a class="headerlink" href="#teks" title="Permanent link">¶</a></h2>
 <div class="language-xml highlight"><span class="filename">values/strings.xml</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">&lt;resources&gt;</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">    </span><span class="nt">&lt;string</span><span class="w"> </span><span class="na">name=</span><span class="s">"app_name"</span><span class="nt">&gt;</span>Kartu<span class="w"> </span>Nama<span class="nt">&lt;/string&gt;</span>
@@ -4436,6 +4438,8 @@
 </table>
 <p><code>contentDescription</code> dibacakan kepada pengguna yang memakai pembaca layar. Isi untuk setiap gambar yang bermakna.</p>
 <p>Awalan <code>tools:</code> di layout, misalnya <code>tools:text</code>, hanya tampil di Android Studio. Isinya tidak ikut ke aplikasi.</p>
+<p>Di mode <strong>Split</strong>, teks dari <code>tools:text</code> terlihat di preview:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-kartu-nama-java.png" data-desc-position="bottom"><img alt="activity_main.xml proyek Kartu Nama di mode Split dengan gambar profil dan sapaan" src="../../../assets/images/java/studio-kartu-nama-java.png"></a></p>
 <h2 id="mencoba-aplikasinya">Mencoba aplikasinya<a class="headerlink" href="#mencoba-aplikasinya" title="Permanent link">¶</a></h2>
 <table>
 <thead>

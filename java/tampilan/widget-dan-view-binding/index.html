@@ -4198,6 +4198,8 @@
 <li><code>getRoot()</code> adalah View paling luar, yang dipasang sebagai isi layar.</li>
 <li><code>Type.ime()</code> adalah keyboard. Saat keyboard muncul, bagian bawah layar diberi jarak supaya formulir tetap bisa digulir.</li>
 </ul>
+<p>Susunan file setelah artikel ini selesai. Class <code>ActivityMainBinding</code> tidak ada di sini, karena dibuat otomatis saat build:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-pinjam-buku-java-file.png" data-desc-position="bottom"><img alt="Daftar file proyek Pinjam Buku di panel Android, termasuk FormPinjam dan test-nya" src="../../../assets/images/java/studio-pinjam-buku-java-file.png"></a></p>
 <h2 id="menyusun-formulir">Menyusun formulir<a class="headerlink" href="#menyusun-formulir" title="Permanent link">¶</a></h2>
 <p>Isi layar dibungkus <code>ScrollView</code>, karena layar bisa kurang tinggi saat keyboard terbuka atau HP diputar.</p>
 <h3 id="kolom-teks">Kolom teks<a class="headerlink" href="#kolom-teks" title="Permanent link">¶</a></h3>
@@ -4257,6 +4259,8 @@
 <p class="admonition-title">Kenapa bukan switch-case?</p>
 <p>Nilai <code>R.id</code> bukan konstanta saat kompilasi di proyek Android sekarang, jadi <code>case R.id.tigaHari:</code> ditolak. Pakai <code>if</code>.</p>
 </div>
+<p>Formulir lengkapnya di mode <strong>Split</strong>:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-pinjam-buku-java.png" data-desc-position="bottom"><img alt="activity_main.xml proyek Pinjam Buku di mode Split dengan formulir peminjaman" src="../../../assets/images/java/studio-pinjam-buku-java.png"></a></p>
 <h2 id="menanggapi-pengguna">Menanggapi pengguna<a class="headerlink" href="#menanggapi-pengguna" title="Permanent link">¶</a></h2>
 <p>Tombol baru aktif setelah kotak centang dicentang:</p>
 <div class="language-java highlight"><span class="filename">MainActivity.java</span><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="w">        </span><span class="n">binding</span><span class="p">.</span><span class="na">centangSetuju</span><span class="p">.</span><span class="na">setOnCheckedChangeListener</span><span class="p">((</span><span class="n">v</span><span class="p">,</span><span class="w"> </span><span class="n">dicentang</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span>

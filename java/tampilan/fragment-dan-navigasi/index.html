@@ -4143,6 +4143,8 @@
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">implementation</span><span class="p">(</span><span class="n">libs</span><span class="p">.</span><span class="na">navigation</span><span class="p">.</span><span class="na">ui</span><span class="p">)</span>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">implementation</span><span class="p">(</span><span class="n">libs</span><span class="p">.</span><span class="na">recyclerview</span><span class="p">)</span>
 </span></code></pre></div>
+<p>Susunan file setelah artikel ini selesai:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-resep-java-file.png" data-desc-position="bottom"><img alt="Daftar file proyek Resep Java di panel Android, dengan tiga layar dan folder navigation" src="../../../assets/images/java/studio-resep-java-file.png"></a></p>
 <h2 id="peta-navigasi">Peta navigasi<a class="headerlink" href="#peta-navigasi" title="Permanent link">¶</a></h2>
 <p>Semua layar dan jalurnya ditulis di satu file. Klik kanan <code>res</code> &gt; <strong>New &gt; Android Resource File</strong>, pilih tipe <strong>Navigation</strong>, dan beri nama <code>navigasi</code>:</p>
 <div class="language-xml highlight"><span class="filename">navigation/navigasi.xml</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nt">&lt;navigation</span><span class="w"> </span><span class="na">xmlns:android=</span><span class="s">"http://schemas.android.com/apk/res/android"</span>
@@ -4189,6 +4191,8 @@
 <li><code>&lt;argument&gt;</code> adalah data yang dibutuhkan layar itu.</li>
 <li><code>label</code> menjadi judul di toolbar. <code>{namaResep}</code> diganti dengan isi argumennya.</li>
 </ul>
+<p>Di mode <strong>Split</strong>, peta itu digambar sebagai diagram. Ikon rumah menandai layar pertama. Dialog porsi bertuliskan "Preview Unavailable" karena tampilannya dibuat dari Java, bukan dari layout:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-resep-java.png" data-desc-position="bottom"><img alt="navigasi.xml di mode Split dengan panah dari daftar ke detail lalu ke dialog porsi" src="../../../assets/images/java/studio-resep-java.png"></a></p>
 <h2 id="activity-sebagai-rumah">Activity sebagai rumah<a class="headerlink" href="#activity-sebagai-rumah" title="Permanent link">¶</a></h2>
 <div class="language-xml highlight"><span class="filename">layout/activity_main.xml</span><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="w">    </span><span class="nt">&lt;androidx.fragment.app.FragmentContainerView</span>
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">        </span><span class="na">android:id=</span><span class="s">"@+id/wadah"</span>

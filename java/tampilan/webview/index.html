@@ -4123,6 +4123,8 @@
 <div class="language-xml highlight"><span class="filename">AndroidManifest.xml</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="w">    </span><span class="nt">&lt;uses-permission</span><span class="w"> </span><span class="na">android:name=</span><span class="s">"android.permission.INTERNET"</span><span class="w"> </span><span class="nt">/&gt;</span>
 </span></code></pre></div>
 <p>Izin ini diberikan otomatis tanpa dialog.</p>
+<p>Susunan file setelah artikel ini selesai:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-baca-java-file.png" data-desc-position="bottom"><img alt="Daftar file proyek Baca Java di panel Android, termasuk Tautan dan test-nya" src="../../../assets/images/java/studio-baca-java-file.png"></a></p>
 <h2 id="memuat-halaman">Memuat halaman<a class="headerlink" href="#memuat-halaman" title="Permanent link">¶</a></h2>
 <div class="language-java highlight"><span class="filename">MainActivity.java</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="w">        </span><span class="c1">// Menu dan pencarian di blog ini membutuhkan JavaScript.</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">        </span><span class="n">binding</span><span class="p">.</span><span class="na">halaman</span><span class="p">.</span><span class="na">getSettings</span><span class="p">().</span><span class="na">setJavaScriptEnabled</span><span class="p">(</span><span class="kc">true</span><span class="p">);</span>
@@ -4140,6 +4142,8 @@
 <li>JavaScript mati secara bawaan. Nyalakan hanya kalau halamannya butuh dan kamu mempercayainya. <code>@SuppressLint</code> menandakan bahwa peringatan soal ini sudah dipertimbangkan.</li>
 <li><code>WebViewClient</code> mengurus perpindahan halaman, sedangkan <code>WebChromeClient</code> mengurus hal seperti kemajuan memuat.</li>
 </ul>
+<p>Di preview, WebView hanya terlihat sebagai kotak abu-abu. Halamannya baru dimuat saat aplikasi dijalankan:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-baca-java.png" data-desc-position="bottom"><img alt="activity_main.xml proyek Baca Java di mode Split, dengan WebView sebagai kotak abu-abu" src="../../../assets/images/java/studio-baca-java.png"></a></p>
 <h2 id="membatasi-alamat">Membatasi alamat<a class="headerlink" href="#membatasi-alamat" title="Permanent link">¶</a></h2>
 <div class="language-java highlight"><span class="filename">Tautan.java</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Tautan</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>

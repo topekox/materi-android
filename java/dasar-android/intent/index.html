@@ -4142,6 +4142,10 @@
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">            </span><span class="na">android:label=</span><span class="s">"@string/judul_jumlah"</span><span class="w"> </span><span class="nt">/&gt;</span>
 </span></code></pre></div>
 <p><code>exported="false"</code> membuat layar ini hanya bisa dibuka dari aplikasimu.</p>
+<p>Sekarang ada dua layar dan dua layout. Class <code>Aksi</code> dibuat di Bagian 3:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-kedai-java-file.png" data-desc-position="bottom"><img alt="Daftar file proyek Kedai Java di panel Android, dengan dua Activity dan dua layout" src="../../../assets/images/java/studio-kedai-java-file.png"></a></p>
+<p>Layar pertama berisi pesanan dan lima tombol. Layout-nya ada di <a href="#kode-lengkap">Kode lengkap</a>:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-kedai-java.png" data-desc-position="bottom"><img alt="activity_main.xml proyek Kedai Java di mode Split dengan lima tombol" src="../../../assets/images/java/studio-kedai-java.png"></a></p>
 <h2 id="bagian-1-membuka-layar-dan-mengirim-data">Bagian 1: membuka layar dan mengirim data<a class="headerlink" href="#bagian-1-membuka-layar-dan-mengirim-data" title="Permanent link">¶</a></h2>
 <p>Data tambahan di dalam intent disebut <strong>extra</strong>, berupa pasangan nama dan nilai:</p>
 <div class="language-java highlight"><span class="filename">JumlahActivity.java</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="w">    </span><span class="cm">/** Satu-satunya cara membuka layar ini, supaya nama extra tidak perlu diketahui layar lain. */</span>

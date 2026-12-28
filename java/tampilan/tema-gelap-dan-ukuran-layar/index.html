@@ -4152,6 +4152,8 @@
 </tbody>
 </table>
 <p>Kode Java-nya tidak perlu tahu file mana yang dipakai.</p>
+<p>Di panel <strong>Android</strong>, folder dengan qualifier tidak tampil terpisah. Filenya dikelompokkan, dengan qualifier di dalam kurung:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-cuaca-java-file.png" data-desc-position="bottom"><img alt="File colors, dimens, dan activity_main proyek Cuaca Java di panel Android, masing-masing dengan versi night atau w600dp" src="../../../assets/images/java/studio-cuaca-java-file.png"></a></p>
 <h2 id="tema-gelap">Tema gelap<a class="headerlink" href="#tema-gelap" title="Permanent link">¶</a></h2>
 <p>Buat proyek <strong>Empty Views Activity</strong> bernama <code>Cuaca Java</code> dengan package <code>id.belajarandroid.cuacajava</code>, lalu aktifkan View Binding.</p>
 <p>Nama warnanya sama di kedua file, hanya nilainya berbeda:</p>
@@ -4312,6 +4314,8 @@
 </span></code></pre></div>
 <p>Untuk membuatnya, klik kanan <code>res</code> &gt; <strong>New &gt; Android Resource File</strong>, pilih tipe <strong>Layout</strong>, lalu tambahkan qualifier <strong>Screen Width</strong> dengan nilai 600.</p>
 <p><code>id</code> di kedua layout harus sama. View Binding menggabungkan keduanya menjadi satu class, dan <code>&lt;include&gt;</code> yang punya <code>id</code> menjadi binding di dalam binding: <code>binding.besok.teksHari</code>.</p>
+<p>Versi layar sempit di mode <strong>Split</strong>:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/images/java/studio-cuaca-java.png" data-desc-position="bottom"><img alt="activity_main.xml proyek Cuaca Java di mode Split dengan kartu cuaca di atas daftar hari" src="../../../assets/images/java/studio-cuaca-java.png"></a></p>
 <h3 id="ukuran-yang-ikut-menyesuaikan">Ukuran yang ikut menyesuaikan<a class="headerlink" href="#ukuran-yang-ikut-menyesuaikan" title="Permanent link">¶</a></h3>
 <div class="language-xml highlight"><span class="filename">values/dimens.xml</span><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nt">&lt;resources&gt;</span>
 </span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="w">    </span><span class="nt">&lt;dimen</span><span class="w"> </span><span class="na">name=</span><span class="s">"jarak"</span><span class="nt">&gt;</span>16dp<span class="nt">&lt;/dimen&gt;</span>
