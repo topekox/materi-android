@@ -69,6 +69,10 @@ Nama file di `res` hanya boleh memakai huruf kecil, angka, dan garis bawah. `Fot
 
 Mengapa tidak ditulis langsung di Java? Karena Android bisa memilihkan versi yang tepat, dan kamu tidak perlu menulis `if (bahasa == ...)` di mana-mana.
 
+Di panel **Android**, file yang punya beberapa versi digabung menjadi satu. Angka `(2)` di samping `strings` berarti ada dua versi, yaitu bawaan dan bahasa Inggris:
+
+![Isi folder res proyek Kartu Nama di panel Android, dengan colors dan strings yang masing-masing punya dua versi](../../assets/images/java/studio-kartu-nama-java-file.png)
+
 ## Teks
 
 ```xml title="values/strings.xml"
@@ -172,6 +176,10 @@ Di XML, tulis `@jenis/nama`:
 `contentDescription` dibacakan kepada pengguna yang memakai pembaca layar. Isi untuk setiap gambar yang bermakna.
 
 Awalan `tools:` di layout, misalnya `tools:text`, hanya tampil di Android Studio. Isinya tidak ikut ke aplikasi.
+
+Di mode **Split**, teks dari `tools:text` terlihat di preview:
+
+![activity_main.xml proyek Kartu Nama di mode Split dengan gambar profil dan sapaan](../../assets/images/java/studio-kartu-nama-java.png)
 
 ## Mencoba aplikasinya
 

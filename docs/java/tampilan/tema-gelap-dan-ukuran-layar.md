@@ -38,6 +38,10 @@ Akhiran di nama folder disebut **qualifier**. Android memilih folder yang paling
 
 Kode Java-nya tidak perlu tahu file mana yang dipakai.
 
+Di panel **Android**, folder dengan qualifier tidak tampil terpisah. Filenya dikelompokkan, dengan qualifier di dalam kurung:
+
+![File colors, dimens, dan activity_main proyek Cuaca Java di panel Android, masing-masing dengan versi night atau w600dp](../../assets/images/java/studio-cuaca-java-file.png)
+
 ## Tema gelap
 
 Buat proyek **Empty Views Activity** bernama `Cuaca Java` dengan package `id.belajarandroid.cuacajava`, lalu aktifkan View Binding.
@@ -109,6 +113,10 @@ Di layar lebar, keduanya bersebelahan dan bisa digulir sendiri-sendiri:
 Untuk membuatnya, klik kanan `res` > **New > Android Resource File**, pilih tipe **Layout**, lalu tambahkan qualifier **Screen Width** dengan nilai 600.
 
 `id` di kedua layout harus sama. View Binding menggabungkan keduanya menjadi satu class, dan `<include>` yang punya `id` menjadi binding di dalam binding: `binding.besok.teksHari`.
+
+Versi layar sempit di mode **Split**:
+
+![activity_main.xml proyek Cuaca Java di mode Split dengan kartu cuaca di atas daftar hari](../../assets/images/java/studio-cuaca-java.png)
 
 ### Ukuran yang ikut menyesuaikan
 

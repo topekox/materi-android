@@ -35,6 +35,10 @@ Dua atribut jarak yang sering tertukar: `padding` adalah jarak **di dalam** tepi
 
 Buat proyek **Empty Views Activity** dengan nama `Kartu Buku` dan package `id.belajarandroid.kartubukujava`. Langkahnya ada di [Membuat project Java](../persiapan/membuat-project.md). Teks dan gambar sampulnya ada di [Kode lengkap](#kode-lengkap).
 
+Ada dua layout: `contoh_linear.xml` untuk percobaan pertama, dan `activity_main.xml` untuk kartu bukunya.
+
+![Daftar file proyek Kartu Buku di panel Android, dengan activity_main.xml dan contoh_linear.xml](../../assets/images/java/studio-kartu-buku-java-file.png)
+
 ## LinearLayout: berjajar
 
 `LinearLayout` menyusun isinya ke bawah (`vertical`) atau ke samping (`horizontal`):
@@ -115,6 +119,10 @@ Sinopsis diletakkan di `ScrollView` dengan tinggi `0dp`, terikat di antara baris
 ```
 
 `ScrollView` hanya boleh berisi satu anak langsung. Kalau isinya lebih dari satu, bungkus dengan `LinearLayout`.
+
+Hasil lengkapnya di mode **Split**. Garis putus-putus tegak adalah guideline 40%:
+
+![activity_main.xml proyek Kartu Buku di mode Split dengan kartu buku dan Blueprint di kanan](../../assets/images/java/studio-kartu-buku-java.png)
 
 ## Menghubungkan ke Java
 

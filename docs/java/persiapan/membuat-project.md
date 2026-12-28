@@ -100,6 +100,10 @@ Yang penting untuk sekarang:
 
 Aturan letaknya dibahas khusus di 10.3.
 
+Pindah ke mode **Split** untuk melihat kode dan hasilnya bersebelahan. Gambar kanan yang berwarna biru adalah **Blueprint**, yaitu kerangka letak komponennya:
+
+![activity_main.xml di mode Split dengan kode di kiri, tampilan dan Blueprint di kanan](../../assets/images/java/studio-halo-java.png)
+
 ### Warna ikon status bar
 
 Tambahkan satu baris di `app/res/values/themes.xml`, supaya jam dan ikon di atas layar tetap terbaca di tema terang maupun gelap:
@@ -135,6 +139,10 @@ Baca dari atas ke bawah:
 
 ??? question "Mengapa jumlahSapaan tidak ditulis di dalam onCreate?"
     Lambda di Java hanya boleh memakai variabel lokal yang nilainya tidak berubah. Karena angkanya bertambah, ia dijadikan field.
+
+Sebelum menjalankan, cocokkan letak filenya di panel **Android**:
+
+![Letak MainActivity dan activity_main.xml proyek Halo Java di panel Android](../../assets/images/java/studio-halo-java-file.png)
 
 ## Langkah 6: menjalankan
 

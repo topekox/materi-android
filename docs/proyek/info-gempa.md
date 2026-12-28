@@ -103,6 +103,10 @@ Baris pertama masuk ke `[versions]`, baris kedua ke `[libraries]`. Lalu tambahka
 !!! info "Ukuran aplikasi"
     MapLibre membawa kode khusus untuk beberapa jenis prosesor, sehingga APK rilisnya sekitar 50 MB. Kalau diterbitkan sebagai App Bundle, Google Play hanya mengirim bagian yang cocok untuk HP penggunanya.
 
+Setelah semua langkah di artikel ini selesai, susunan filenya seperti ini:
+
+![Daftar file proyek Info Gempa di panel Android](../assets/images/proyek/studio-info-gempa-file.png)
+
 ## 3. Mengambil data BMKG
 
 Buka dua alamat ini di browser untuk melihat bentuk datanya:
@@ -223,6 +227,10 @@ flowchart LR
 ```
 
 `SavedStateHandle` menjaga pilihan itu saat HP diputar atau aplikasinya dimatikan sistem.
+
+Peta tidak bisa digambar di preview, jadi di sana diganti kotak bertuliskan "Peta". Bagian lainnya bisa diperiksa tanpa menjalankan aplikasi:
+
+![LayarGempa.kt di mode Split dengan kode di kiri dan preview daftar gempa di kanan](../assets/images/proyek/studio-info-gempa.png)
 
 ## 9. Menguji
 

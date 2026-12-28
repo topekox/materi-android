@@ -50,6 +50,10 @@ Ubah juga versi Java menjadi 17, supaya kita bisa memakai `record`:
 --8<-- "daftar-bacaan-recycler/app/build.gradle.kts:31:34"
 ```
 
+File barunya adalah `Buku`, `BukuAdapter`, dan `baris_buku.xml`:
+
+![Daftar file proyek Daftar Bacaan versi RecyclerView di panel Android](../../assets/images/java/studio-daftar-bacaan-recycler-file.png)
+
 ## Data
 
 ```java title="Buku.java"
@@ -75,6 +79,10 @@ Ubah juga versi Java menjadi 17, supaya kita bisa memakai `record`:
 ```
 
 `tools:listitem` hanya untuk pratinjau di editor.
+
+Berkat baris itu, preview menampilkan contoh daftar walaupun datanya belum ada:
+
+![activity_main.xml di mode Split dengan RecyclerView berisi baris contoh](../../assets/images/java/studio-daftar-bacaan-recycler.png)
 
 ## Adapter
 

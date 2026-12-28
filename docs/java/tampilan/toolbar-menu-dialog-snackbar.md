@@ -31,6 +31,10 @@ Buat proyek **Empty Views Activity** bernama `Daftar Bacaan` dengan package `id.
 
 Daftarnya kita tampilkan dulu di satu `TextView`. Cara yang benar untuk daftar panjang dibahas di artikel berikutnya.
 
+Selain layout layar, nanti ada `dialog_tambah.xml` untuk isi dialog dan folder `menu`:
+
+![Daftar file proyek Daftar Bacaan di panel Android, dengan folder layout dan menu](../../assets/images/java/studio-daftar-bacaan-java-file.png)
+
 ## Toolbar
 
 `MaterialToolbar` adalah View biasa yang diletakkan paling atas:
@@ -77,6 +81,10 @@ Keadaan menu diatur dari satu tempat, bersama isi daftarnya:
 
 !!! note "Menemukan setSupportActionBar di proyek lain?"
     Cara itu menjadikan toolbar sebagai app bar milik Activity, dan menunya dibuat di `onCreateOptionsMenu`. Keduanya masih bekerja. Untuk satu toolbar di satu layar, cara di atas lebih pendek.
+
+Karena menunya dipasang lewat `app:menu` di layout, ikon tambah dan ⋮ langsung terlihat di preview:
+
+![activity_main.xml proyek Daftar Bacaan di mode Split dengan toolbar dan menunya](../../assets/images/java/studio-daftar-bacaan-java.png)
 
 ## Dialog dengan isian
 

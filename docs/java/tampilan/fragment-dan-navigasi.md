@@ -58,6 +58,10 @@ implementation(libs.navigation.ui)
 implementation(libs.recyclerview)
 ```
 
+Susunan file setelah artikel ini selesai:
+
+![Daftar file proyek Resep Java di panel Android, dengan tiga layar dan folder navigation](../../assets/images/java/studio-resep-java-file.png)
+
 ## Peta navigasi
 
 Semua layar dan jalurnya ditulis di satu file. Klik kanan `res` > **New > Android Resource File**, pilih tipe **Navigation**, dan beri nama `navigasi`:
@@ -70,6 +74,10 @@ Semua layar dan jalurnya ditulis di satu file. Klik kanan `res` > **New > Androi
 - `<action>` adalah jalur ke layar lain.
 - `<argument>` adalah data yang dibutuhkan layar itu.
 - `label` menjadi judul di toolbar. `{namaResep}` diganti dengan isi argumennya.
+
+Di mode **Split**, peta itu digambar sebagai diagram. Ikon rumah menandai layar pertama. Dialog porsi bertuliskan "Preview Unavailable" karena tampilannya dibuat dari Java, bukan dari layout:
+
+![navigasi.xml di mode Split dengan panah dari daftar ke detail lalu ke dialog porsi](../../assets/images/java/studio-resep-java.png)
 
 ## Activity sebagai rumah
 

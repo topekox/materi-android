@@ -64,6 +64,14 @@ Buat proyek **Empty Views Activity** dengan nama `Kontak Java` dan package `id.b
 !!! warning "Kalau baris ini lupa ditulis"
     Dialognya tidak pernah muncul, dan izinnya langsung dianggap ditolak. Tidak ada pesan error yang jelas.
 
+Seluruh kodenya ada di satu class:
+
+![Daftar file proyek Kontak Java di panel Android](../../assets/images/java/studio-kontak-java-file.png)
+
+Layarnya hanya satu teks dan satu tombol. Isi keduanya diganti dari Java menurut keadaan izin:
+
+![activity_main.xml proyek Kontak Java di mode Split dengan satu teks dan satu tombol](../../assets/images/java/studio-kontak-java.png)
+
 ## Langkah 1: menyiapkan peminta izin
 
 ```java title="MainActivity.java"

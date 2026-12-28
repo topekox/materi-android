@@ -38,6 +38,10 @@ flowchart TD
 
 Buat proyek **Empty Views Activity** dengan nama `Timer Java` dan package `id.belajarandroid.timerjava`. Salin `strings.xml`, `activity_main.xml`, dan `ic_teh.xml` dari [Kode lengkap](#kode-lengkap). Lalu buat tiga class baru: `Notifikasi`, `BatalReceiver`, dan `TimerService`.
 
+Hasilnya di panel **Android**:
+
+![Daftar file proyek Timer Java di panel Android, dengan BatalReceiver, MainActivity, Notifikasi, dan TimerService](../../assets/images/java/studio-timer-java-file.png)
+
 ## Bagian 1: notifikasi
 
 ### Channel
@@ -157,6 +161,10 @@ Izin notifikasi diminta saat **Mulai** diketuk. Kalau ditolak, timer tetap berja
 
 ??? question "Mengapa sisaDetik() static?"
     Supaya layar bisa membacanya tanpa memegang objek service. Ini cukup untuk satu angka. Untuk data yang lebih banyak, pakai LiveData (10.4). Yang disimpan hanya sebuah angka, bukan Activity atau View, jadi tidak menyebabkan memory leak.
+
+Tampilan layarnya di mode **Split**:
+
+![activity_main.xml proyek Timer Java di mode Split dengan sisa waktu dan tombol mulai](../../assets/images/java/studio-timer-java.png)
 
 ## Memilih alat yang tepat
 

@@ -48,6 +48,10 @@ Nama class-nya mengikuti nama file: `activity_main.xml` menjadi `ActivityMainBin
 - `getRoot()` adalah View paling luar, yang dipasang sebagai isi layar.
 - `Type.ime()` adalah keyboard. Saat keyboard muncul, bagian bawah layar diberi jarak supaya formulir tetap bisa digulir.
 
+Susunan file setelah artikel ini selesai. Class `ActivityMainBinding` tidak ada di sini, karena dibuat otomatis saat build:
+
+![Daftar file proyek Pinjam Buku di panel Android, termasuk FormPinjam dan test-nya](../../assets/images/java/studio-pinjam-buku-java-file.png)
+
 ## Menyusun formulir
 
 Isi layar dibungkus `ScrollView`, karena layar bisa kurang tinggi saat keyboard terbuka atau HP diputar.
@@ -76,6 +80,10 @@ Isi layar dibungkus `ScrollView`, karena layar bisa kurang tinggi saat keyboard 
 
 !!! note "Kenapa bukan switch-case?"
     Nilai `R.id` bukan konstanta saat kompilasi di proyek Android sekarang, jadi `case R.id.tigaHari:` ditolak. Pakai `if`.
+
+Formulir lengkapnya di mode **Split**:
+
+![activity_main.xml proyek Pinjam Buku di mode Split dengan formulir peminjaman](../../assets/images/java/studio-pinjam-buku-java.png)
 
 ## Menanggapi pengguna
 

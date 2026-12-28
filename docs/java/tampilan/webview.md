@@ -41,6 +41,10 @@ Buat proyek **Empty Views Activity** bernama `Baca Java` dengan package `id.bela
 
 Izin ini diberikan otomatis tanpa dialog.
 
+Susunan file setelah artikel ini selesai:
+
+![Daftar file proyek Baca Java di panel Android, termasuk Tautan dan test-nya](../../assets/images/java/studio-baca-java-file.png)
+
 ## Memuat halaman
 
 ```java title="MainActivity.java"
@@ -49,6 +53,10 @@ Izin ini diberikan otomatis tanpa dialog.
 
 - JavaScript mati secara bawaan. Nyalakan hanya kalau halamannya butuh dan kamu mempercayainya. `@SuppressLint` menandakan bahwa peringatan soal ini sudah dipertimbangkan.
 - `WebViewClient` mengurus perpindahan halaman, sedangkan `WebChromeClient` mengurus hal seperti kemajuan memuat.
+
+Di preview, WebView hanya terlihat sebagai kotak abu-abu. Halamannya baru dimuat saat aplikasi dijalankan:
+
+![activity_main.xml proyek Baca Java di mode Split, dengan WebView sebagai kotak abu-abu](../../assets/images/java/studio-baca-java.png)
 
 ## Membatasi alamat
 

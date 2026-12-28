@@ -61,6 +61,14 @@ Setiap callback mencatat namanya ke **Logcat**, yaitu tempat catatan aplikasi di
 
 Jalankan aplikasinya, buka panel **Logcat** di bawah, lalu ketik `tag:Siklus` di kolom saringan.
 
+Proyeknya hanya punya satu class dan satu layout:
+
+![Daftar file proyek Siklus Java di panel Android](../../assets/images/java/studio-siklus-java-file.png)
+
+Angka 3 di preview berasal dari `tools:text`, jadi hanya terlihat di Android Studio:
+
+![activity_main.xml proyek Siklus Java di mode Split dengan dua hitungan dan dua tombol](../../assets/images/java/studio-siklus-java.png)
+
 ## Percobaan
 
 Semua catatan di bawah berasal dari emulator Android 17.

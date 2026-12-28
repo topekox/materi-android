@@ -50,6 +50,14 @@ Untuk layar kedua, klik kanan package-nya, lalu pilih **New → Activity → Emp
 
 `exported="false"` membuat layar ini hanya bisa dibuka dari aplikasimu.
 
+Sekarang ada dua layar dan dua layout. Class `Aksi` dibuat di Bagian 3:
+
+![Daftar file proyek Kedai Java di panel Android, dengan dua Activity dan dua layout](../../assets/images/java/studio-kedai-java-file.png)
+
+Layar pertama berisi pesanan dan lima tombol. Layout-nya ada di [Kode lengkap](#kode-lengkap):
+
+![activity_main.xml proyek Kedai Java di mode Split dengan lima tombol](../../assets/images/java/studio-kedai-java.png)
+
 ## Bagian 1: membuka layar dan mengirim data
 
 Data tambahan di dalam intent disebut **extra**, berupa pasangan nama dan nilai:
