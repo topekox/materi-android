@@ -38,10 +38,10 @@ Membuat aplikasi Android dengan Java, dari proyek pertama sampai rilis. Cocok ka
 
 ## 10.4 Arsitektur dan pekerjaan latar belakang
 
-- Main thread, `ExecutorService`, dan `Handler`
-- ViewModel dan LiveData
-- WorkManager
-- Dependency injection dengan Hilt
+- [Main thread, `ExecutorService`, dan `Handler`](arsitektur/thread-dan-handler.md)
+- [ViewModel dan LiveData](arsitektur/viewmodel-dan-livedata.md)
+- [WorkManager](arsitektur/workmanager.md)
+- [Dependency injection dengan Hilt](arsitektur/dependency-injection-hilt.md)
 
 ## 10.5 Data lokal
 

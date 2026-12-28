@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Hitung Prima</string>
+    <string name="tanda_hidup">Berputar selama layar tidak macet</string>
+    <string name="siap">Pilih batas, lalu mulai menghitung</string>
+    <string name="menghitung">Menghitung… %1$d%%</string>
+    <string name="hasil">%1$,d bilangan prima\n%2$.1f detik</string>
+    <string name="dibatalkan">Dibatalkan</string>
+    <string name="hitung_sampai">Hitung sampai</string>
+    <string name="satu_juta">1 juta</string>
+    <string name="sepuluh_juta">10 juta</string>
+    <string name="lima_puluh_juta">50 juta</string>
+    <string name="hitung_main">Hitung di main thread</string>
+    <string name="hitung_latar">Hitung di latar belakang</string>
+    <string name="batal">Batal</string>
+</resources>

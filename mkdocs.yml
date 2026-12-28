@@ -162,6 +162,11 @@ nav:
           - Fragment dan Navigasi: java/tampilan/fragment-dan-navigasi.md
           - Tema Gelap dan Ukuran Layar: java/tampilan/tema-gelap-dan-ukuran-layar.md
           - WebView: java/tampilan/webview.md
+      - Arsitektur dan Pekerjaan Latar Belakang:
+          - "Main Thread, ExecutorService, dan Handler": java/arsitektur/thread-dan-handler.md
+          - ViewModel dan LiveData: java/arsitektur/viewmodel-dan-livedata.md
+          - WorkManager: java/arsitektur/workmanager.md
+          - Dependency Injection dengan Hilt: java/arsitektur/dependency-injection-hilt.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

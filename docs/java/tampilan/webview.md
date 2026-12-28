@@ -154,7 +154,7 @@ Riwayat dan alamatnya kembali, tetapi halamannya dimuat ulang. Isian formulir di
 - Periksa alamat dengan `URI`, bukan dengan `contains`.
 - Tombol kembali, putar layar, dan kegagalan memuat harus ditangani sendiri.
 
-Sub-bab Tampilan selesai. Kembali ke [daftar materi](../index.md).
+Sub-bab Tampilan selesai. Berikutnya: [Main thread, ExecutorService, dan Handler](../arsitektur/thread-dan-handler.md).
 
 ## Kode lengkap
 

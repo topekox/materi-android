@@ -160,7 +160,7 @@ Pembacaannya dimulai di `onStart` dan dihentikan di `onStop`. Saat layar tidak t
 Izin notifikasi diminta saat **Mulai** diketuk. Kalau ditolak, timer tetap berjalan dan aplikasi menjelaskan akibatnya.
 
 ??? question "Mengapa sisaDetik() static?"
-    Supaya layar bisa membacanya tanpa memegang objek service. Ini cukup untuk satu angka. Untuk data yang lebih banyak, pakai LiveData (10.4). Yang disimpan hanya sebuah angka, bukan Activity atau View, jadi tidak menyebabkan memory leak.
+    Supaya layar bisa membacanya tanpa memegang objek service. Ini cukup untuk satu angka. Untuk data yang lebih banyak, pakai [LiveData](../arsitektur/viewmodel-dan-livedata.md). Yang disimpan hanya sebuah angka, bukan Activity atau View, jadi tidak menyebabkan memory leak.
 
 Tampilan layarnya di mode **Split**:
 

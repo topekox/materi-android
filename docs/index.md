@@ -158,10 +158,10 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 
     **10.4 Arsitektur dan pekerjaan latar belakang**
 
-    - 10.4.1 Main thread, `ExecutorService`, dan `Handler`
-    - 10.4.2 ViewModel dan LiveData
-    - 10.4.3 WorkManager
-    - 10.4.4 Dependency injection dengan Hilt
+    - 10.4.1 [Main thread, `ExecutorService`, dan `Handler`](java/arsitektur/thread-dan-handler.md)
+    - 10.4.2 [ViewModel dan LiveData](java/arsitektur/viewmodel-dan-livedata.md)
+    - 10.4.3 [WorkManager](java/arsitektur/workmanager.md)
+    - 10.4.4 [Dependency injection dengan Hilt](java/arsitektur/dependency-injection-hilt.md)
 
     **10.5 Data lokal**
 

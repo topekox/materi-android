@@ -131,7 +131,7 @@ Intent ini langsung membuka halaman Pengaturan milik aplikasimu.
 - `Cursor` mirip `ResultSet` di JDBC, dan harus ditutup. *try-with-resources* menutupnya otomatis.
 
 !!! note "Sebaiknya di thread lain"
-    Menghitung kontak biasanya cepat, jadi di sini ditulis langsung. Untuk membaca banyak data, pindahkan ke thread lain supaya layar tidak tersendat. Caranya dibahas di 10.4.
+    Menghitung kontak biasanya cepat, jadi di sini ditulis langsung. Untuk membaca banyak data, pindahkan ke thread lain supaya layar tidak tersendat. Caranya ada di [Main thread, ExecutorService, dan Handler](../arsitektur/thread-dan-handler.md).
 
 ## Mengulang percobaan
 

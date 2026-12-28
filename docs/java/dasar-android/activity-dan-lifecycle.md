@@ -173,7 +173,7 @@ Lalu ambil lagi di `onCreate`:
 | Data | Simpan di |
 |---|---|
 | Pilihan, hitungan, atau `id` di layar | `onSaveInstanceState` |
-| Data yang dimuat dari internet | ViewModel (10.4) |
+| Data yang dimuat dari internet | [ViewModel](../arsitektur/viewmodel-dan-livedata.md) |
 | Catatan atau pengaturan pengguna | Penyimpanan tetap (10.5) |
 
 !!! tip "EditText menyimpan isinya sendiri"

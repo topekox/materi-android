@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Cek Situs</string>
+    <string name="alamat">topekox.my.id/materi-android</string>
+    <string name="belum_ada_hasil">Belum pernah dicek</string>
+    <string name="hasil_normal">Situs normal\n%1$s</string>
+    <string name="hasil_masalah">Situs bermasalah (kode %1$d)\n%2$s</string>
+    <string name="hasil_tidak_terhubung">Situs tidak bisa dihubungi\n%1$s</string>
+    <string name="belum_dijadwalkan">Ketuk tombol untuk mengecek</string>
+    <string name="menunggu">Menunggu giliran atau internet…</string>
+    <string name="mengecek">Sedang mengecek…</string>
+    <string name="selesai">Pengecekan selesai</string>
+    <string name="gagal">Gagal setelah 3 kali mencoba</string>
+    <string name="dibatalkan">Pengecekan dibatalkan</string>
+    <string name="cek_sekarang">Cek sekarang</string>
+    <string name="batal">Batal</string>
+    <string name="cek_berkala">Cek otomatis sekitar tiap 15 menit</string>
+</resources>
