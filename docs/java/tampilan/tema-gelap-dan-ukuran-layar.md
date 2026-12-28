@@ -92,7 +92,7 @@ Tema induknya, `Theme.Material3.DayNight`, sudah menyediakan versi gelap untuk w
 `setDefaultNightMode` membuat ulang Activity supaya warnanya diganti. Jadikan **Ikuti sistem** sebagai pilihan awal.
 
 !!! note "Pilihannya belum disimpan"
-    Setelah aplikasi ditutup dan prosesnya berakhir, pilihan kembali ke **Ikuti sistem**. Cara menyimpannya dibahas di SharedPreferences (10.5).
+    Setelah aplikasi ditutup dan prosesnya berakhir, pilihan kembali ke **Ikuti sistem**. Cara menyimpannya dibahas di [SharedPreferences](../data-lokal/sharedpreferences.md).
 
 ## Layar lebar
 

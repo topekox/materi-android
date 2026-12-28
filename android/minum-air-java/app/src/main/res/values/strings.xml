@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Minum Air</string>
+    <string name="sapaan_umum">Halo!</string>
+    <string name="sapaan">Halo, %1$s!</string>
+    <string name="gelas">%1$d dari %2$d gelas</string>
+    <string name="target">Target: %1$d gelas</string>
+    <string name="atur_target">Target gelas per hari</string>
+    <string name="tambah">Tambah satu gelas</string>
+    <string name="kurangi">Kurangi satu</string>
+    <string name="nama">Namamu</string>
+    <string name="hapus_semua">Hapus semua data</string>
+</resources>

@@ -205,7 +205,7 @@ Tidak selalu. Untuk satu atau dua layar, memberi objek lewat konstruktor secara 
 - `@Binds` untuk interface, `@Provides` untuk class dari library.
 - Objek yang dibagi dengan `@Singleton` tidak boleh dimatikan oleh satu pemakainya.
 
-Sub-bab 10.4 selesai. Berikutnya, 10.5 Data lokal, masih disusun. Sementara itu, lihat [daftar isi bab ini](../index.md).
+Sub-bab 10.4 selesai. Berikutnya, 10.5 Data lokal: [SharedPreferences](../data-lokal/sharedpreferences.md).
 
 ## Kode lengkap
 

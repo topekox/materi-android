@@ -167,6 +167,13 @@ nav:
           - ViewModel dan LiveData: java/arsitektur/viewmodel-dan-livedata.md
           - WorkManager: java/arsitektur/workmanager.md
           - Dependency Injection dengan Hilt: java/arsitektur/dependency-injection-hilt.md
+      - Data Lokal:
+          - SharedPreferences: java/data-lokal/sharedpreferences.md
+          - Menyimpan File: java/data-lokal/menyimpan-file.md
+          - Dasar SQLite: java/data-lokal/dasar-sqlite.md
+          - "Room: Entity, DAO, dan Database": java/data-lokal/room.md
+          - Relasi dan Migrasi Database: java/data-lokal/relasi-dan-migrasi.md
+          - Repository dan LiveData: java/data-lokal/repository-dan-livedata.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

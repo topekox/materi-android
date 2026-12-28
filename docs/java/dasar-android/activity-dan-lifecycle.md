@@ -174,7 +174,7 @@ Lalu ambil lagi di `onCreate`:
 |---|---|
 | Pilihan, hitungan, atau `id` di layar | `onSaveInstanceState` |
 | Data yang dimuat dari internet | [ViewModel](../arsitektur/viewmodel-dan-livedata.md) |
-| Catatan atau pengaturan pengguna | Penyimpanan tetap (10.5) |
+| Catatan atau pengaturan pengguna | [Penyimpanan tetap](../data-lokal/sharedpreferences.md) |
 
 !!! tip "EditText menyimpan isinya sendiri"
     View yang bisa diisi pengguna dan punya `android:id` memulihkan isinya secara otomatis. Yang perlu kamu simpan adalah field milikmu sendiri.

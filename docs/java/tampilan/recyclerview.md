@@ -141,7 +141,7 @@ Angka `0` berarti baris tidak bisa dipindah urutannya. `START | END` mengizinkan
 
 ### Bertahan saat diputar
 
-`onSaveInstanceState` menyimpan `id`, judul, dan centang sebagai tiga array. Posisi guliran disimpan sendiri oleh `RecyclerView`. Data ini tetap hilang kalau aplikasinya ditutup dari daftar aplikasi terbaru; penyimpanan permanen dibahas di sub-bab 10.5.
+`onSaveInstanceState` menyimpan `id`, judul, dan centang sebagai tiga array. Posisi guliran disimpan sendiri oleh `RecyclerView`. Data ini tetap hilang kalau aplikasinya ditutup dari daftar aplikasi terbaru; penyimpanan permanen dibahas mulai dari [SharedPreferences](../data-lokal/sharedpreferences.md).
 
 ## Membuktikan pemakaian ulang
 

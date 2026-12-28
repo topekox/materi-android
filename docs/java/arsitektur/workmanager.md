@@ -85,7 +85,7 @@ Batasi jumlah percobaannya. Tanpa batas, pekerjaan yang tidak mungkin berhasil a
 
 `HEAD` hanya meminta keterangan halaman, bukan isinya, jadi hemat kuota. Batas tunggu wajib diisi supaya Worker tidak menggantung. Cara yang lebih nyaman untuk mengambil data dibahas di 10.6.
 
-Hasilnya dicatat di `CatatanCek`, sebuah class kecil yang memakai `SharedPreferences`. Penjelasannya ada di 10.5. Untuk sekarang cukup diketahui bahwa isinya tetap ada setelah aplikasi ditutup.
+Hasilnya dicatat di `CatatanCek`, sebuah class kecil yang memakai `SharedPreferences`. Penjelasannya ada di [SharedPreferences](../data-lokal/sharedpreferences.md). Untuk sekarang cukup diketahui bahwa isinya tetap ada setelah aplikasi ditutup.
 
 ## Permintaan: kapan dikerjakan
 

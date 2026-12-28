@@ -45,12 +45,12 @@ Membuat aplikasi Android dengan Java, dari proyek pertama sampai rilis. Cocok ka
 
 ## 10.5 Data lokal
 
-- SharedPreferences
-- Menyimpan file
-- Dasar SQLite
-- Room: Entity, DAO, dan database
-- Relasi dan migrasi database
-- Repository dan LiveData
+- [SharedPreferences](data-lokal/sharedpreferences.md)
+- [Menyimpan file](data-lokal/menyimpan-file.md)
+- [Dasar SQLite](data-lokal/dasar-sqlite.md)
+- [Room: Entity, DAO, dan database](data-lokal/room.md)
+- [Relasi dan migrasi database](data-lokal/relasi-dan-migrasi.md)
+- [Repository dan LiveData](data-lokal/repository-dan-livedata.md)
 
 ## 10.6 REST API
 

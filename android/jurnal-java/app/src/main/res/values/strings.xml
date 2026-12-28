@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Jurnal</string>
+    <string name="petunjuk">Tulis apa saja hari ini…</string>
+    <string name="ekspor">Simpan salinan</string>
+    <string name="impor">Buka file</string>
+    <string name="impor_penjelasan">Isi jurnal sekarang akan diganti dengan isi file yang dipilih.</string>
+    <string name="pilih_file">Pilih file</string>
+    <string name="batal">Batal</string>
+    <string name="sudah_ekspor">Salinan tersimpan</string>
+    <string name="sudah_impor">Isi file sudah dibuka</string>
+    <string name="gagal_membaca">Jurnal tidak bisa dibaca</string>
+    <string name="gagal_menyimpan">Jurnal tidak bisa disimpan</string>
+    <string name="gagal_ekspor">Salinan tidak bisa disimpan</string>
+    <string name="gagal_impor">File tidak bisa dibuka</string>
+</resources>

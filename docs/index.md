@@ -165,12 +165,12 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 
     **10.5 Data lokal**
 
-    - 10.5.1 SharedPreferences
-    - 10.5.2 Menyimpan file
-    - 10.5.3 Dasar SQLite
-    - 10.5.4 Room: Entity, DAO, dan database
-    - 10.5.5 Relasi dan migrasi database
-    - 10.5.6 Repository dan LiveData
+    - 10.5.1 [SharedPreferences](java/data-lokal/sharedpreferences.md)
+    - 10.5.2 [Menyimpan file](java/data-lokal/menyimpan-file.md)
+    - 10.5.3 [Dasar SQLite](java/data-lokal/dasar-sqlite.md)
+    - 10.5.4 [Room: Entity, DAO, dan database](java/data-lokal/room.md)
+    - 10.5.5 [Relasi dan migrasi database](java/data-lokal/relasi-dan-migrasi.md)
+    - 10.5.6 [Repository dan LiveData](java/data-lokal/repository-dan-livedata.md)
 
     **10.6 REST API**
 

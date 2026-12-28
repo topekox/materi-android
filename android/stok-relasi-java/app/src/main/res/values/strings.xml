@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Stok Warung</string>
+    <string name="cari">Cari barang</string>
+    <string name="kosong">Tidak ada barang. Ketuk + untuk menambah.</string>
+    <string name="nilai_stok">Nilai stok: %1$s</string>
+    <string name="tambah_barang">Tambah barang</string>
+    <string name="ubah_barang">Ubah barang</string>
+    <string name="isi_contoh">Isi contoh</string>
+    <string name="nama_barang">Nama barang</string>
+    <string name="harga">Harga (rupiah)</string>
+    <string name="stok">Stok</string>
+    <string name="simpan">Simpan</string>
+    <string name="batal">Batal</string>
+    <string name="hapus">Hapus</string>
+    <string name="terhapus">%1$s dihapus</string>
+    <string name="urungkan">Urungkan</string>
+    <string name="kurangi_stok">Kurangi stok %1$s</string>
+    <string name="tambah_stok">Tambah stok %1$s</string>
+    <string name="kategori">Kategori</string>
+    <string name="kategori_opsional">Kategori (boleh kosong)</string>
+    <string name="tanpa_kategori">Tanpa kategori</string>
+    <string name="rincian">%1$s · %2$s</string>
+    <string name="kategori_jumlah">%1$s (%2$d barang)</string>
+    <string name="kategori_kosong">Belum ada kategori.</string>
+    <string name="hapus_kategori">Hapus kategori %1$s?</string>
+    <string name="hapus_kategori_penjelasan">Barangnya tetap ada, tetapi menjadi tanpa kategori.</string>
+    <string name="tutup">Tutup</string>
+</resources>
