@@ -190,9 +190,9 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 
     **10.8 Pengujian dan rilis**
 
-    - 10.8.1 Unit test dengan JUnit
-    - 10.8.2 UI test dengan Espresso
-    - 10.8.3 Build rilis dan tanda tangan aplikasi
+    - 10.8.1 [Unit test dengan JUnit](java/pengujian-dan-rilis/unit-test.md)
+    - 10.8.2 [UI test dengan Espresso](java/pengujian-dan-rilis/ui-test.md)
+    - 10.8.3 [Build rilis dan tanda tangan aplikasi](java/pengujian-dan-rilis/build-rilis.md)
 
     **10.9 Proyek**
 

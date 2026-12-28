@@ -70,9 +70,9 @@ Membuat aplikasi Android dengan Java, dari proyek pertama sampai rilis. Cocok ka
 
 ## 10.8 Pengujian dan rilis
 
-- Unit test dengan JUnit
-- UI test dengan Espresso
-- Build rilis dan tanda tangan aplikasi
+- [Unit test dengan JUnit](pengujian-dan-rilis/unit-test.md)
+- [UI test dengan Espresso](pengujian-dan-rilis/ui-test.md)
+- [Build rilis dan tanda tangan aplikasi](pengujian-dan-rilis/build-rilis.md)
 
 ## 10.9 Proyek
 

@@ -186,6 +186,10 @@ nav:
           - "Realtime Database: Kabar Bersama": java/firebase/realtime-database.md
           - "Cloud Storage: Foto di Dalam Kabar": java/firebase/cloud-storage.md
           - "Push Notification: Pengumuman RT": java/firebase/push-notification.md
+      - Pengujian dan Rilis:
+          - Unit Test dengan JUnit: java/pengujian-dan-rilis/unit-test.md
+          - UI Test dengan Espresso: java/pengujian-dan-rilis/ui-test.md
+          - Build Rilis dan Tanda Tangan Aplikasi: java/pengujian-dan-rilis/build-rilis.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

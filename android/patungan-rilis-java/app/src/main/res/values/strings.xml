@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Patungan</string>
+    <string name="acara">Nama acara (boleh kosong)</string>
+    <string name="tagihan">Total tagihan</string>
+    <string name="jumlah_orang">%1$d orang</string>
+    <string name="tambah_orang">Tambah orang</string>
+    <string name="kurangi_orang">Kurangi orang</string>
+    <string name="biaya_layanan">Biaya layanan</string>
+    <string name="tanpa_layanan">Tidak ada</string>
+    <string name="layanan_5">5%</string>
+    <string name="layanan_10">10%</string>
+    <string name="bulatkan">Bulatkan ke atas ke Rp 500</string>
+    <string name="masing_masing">Masing-masing membayar</string>
+    <string name="total">Total: %1$s</string>
+    <string name="lebih">Uang lebih: %1$s</string>
+    <string name="simpan">Simpan</string>
+    <string name="bagikan">Bagikan</string>
+    <string name="tersimpan">Tersimpan di riwayat</string>
+    <string name="tanpa_nama">Tanpa nama</string>
+    <string name="pesan_bagikan">%1$s: %2$s dibagi %3$d orang. Masing-masing %4$s.</string>
+    <string name="salah_bukan_angka">Tulis angka saja, misalnya 150.000</string>
+    <string name="salah_nol">Tagihannya harus lebih dari nol</string>
+    <string name="salah_terlalu_besar">Paling banyak Rp 1.000.000.000</string>
+    <string name="riwayat">Riwayat</string>
+    <string name="riwayat_kosong">Belum ada patungan yang disimpan</string>
+    <string name="rincian">%1$s × %2$d orang</string>
+    <string name="kembali">Kembali</string>
+    <string name="hapus_semua">Hapus semua</string>
+    <string name="tanya_hapus">Hapus semua riwayat?</string>
+    <string name="tanya_hapus_isi">Riwayat yang dihapus tidak bisa dikembalikan.</string>
+    <string name="batal">Batal</string>
+    <string name="hapus">Hapus</string>
+</resources>
