@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Kedai Java</string>
+    <string name="produk">Kopi Susu</string>
+    <string name="belum_pesan">Belum ada pesanan</string>
+    <string name="pesanan">%1$d %2$s</string>
+    <string name="pilih_jumlah">Pilih jumlah</string>
+    <string name="bagikan">Bagikan pesanan</string>
+    <string name="telepon">Telepon kedai</string>
+    <string name="email">Kirim email</string>
+    <string name="situs">Buka situs</string>
+    <string name="judul_email">Tanya menu</string>
+    <string name="tidak_ada_aplikasi">Tidak ada aplikasi yang bisa membukanya</string>
+    <string name="judul_jumlah">Pilih jumlah</string>
+    <string name="jumlah">%1$d gelas</string>
+    <string name="tambah">Tambah</string>
+    <string name="kurang">Kurangi</string>
+    <string name="simpan">Simpan</string>
+</resources>

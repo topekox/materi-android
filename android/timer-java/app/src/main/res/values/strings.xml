@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Timer Java</string>
+    <string name="siap_menyeduh">Siap menyeduh teh?</string>
+    <string name="mulai">Mulai 30 detik</string>
+    <string name="batal">Batal</string>
+    <string name="sisa">Sisa %1$d detik</string>
+    <string name="tanpa_izin">Izin notifikasi ditolak. Timer tetap berjalan, tetapi kamu tidak diberi tahu saat teh siap.</string>
+    <string name="channel_berjalan">Timer berjalan</string>
+    <string name="channel_selesai">Teh siap</string>
+    <string name="judul_berjalan">Menyeduh teh</string>
+    <string name="judul_selesai">Teh siap!</string>
+    <string name="isi_selesai">Angkat kantong tehnya sekarang.</string>
+</resources>

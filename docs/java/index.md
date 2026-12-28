@@ -20,11 +20,11 @@ Membuat aplikasi Android dengan Java, dari proyek pertama sampai rilis. Cocok ka
 
 ## 10.2 Dasar Android
 
-- Manifest dan resources
-- Activity dan lifecycle
-- Intent
-- Izin aplikasi
-- Service, receiver, dan notifikasi
+- [Manifest dan resources](dasar-android/manifest-dan-resources.md)
+- [Activity dan lifecycle](dasar-android/activity-dan-lifecycle.md)
+- [Intent](dasar-android/intent.md)
+- [Izin aplikasi](dasar-android/izin-aplikasi.md)
+- [Service, receiver, dan notifikasi](dasar-android/service-receiver-notifikasi.md)
 
 ## 10.3 Tampilan
 

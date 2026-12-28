@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Kontak Java</string>
+    <string name="ajakan">Berapa banyak kontak di HP-mu?</string>
+    <string name="penjelasan">Izin kontak dipakai untuk menghitung jumlahnya. Nama dan nomor tidak dibaca.</string>
+    <string name="ditolak">Izin kontak ditolak. Nyalakan lewat Pengaturan.</string>
+    <string name="jumlah_kontak">Kontak di HP ini: %1$d</string>
+    <string name="hitung">Hitung kontak</string>
+    <string name="buka_pengaturan">Buka Pengaturan</string>
+</resources>

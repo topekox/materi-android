@@ -148,6 +148,12 @@ nav:
       - Persiapan:
           - Membuat Project Java: java/persiapan/membuat-project.md
           - Struktur Project dan Gradle: java/persiapan/struktur-project-dan-gradle.md
+      - Dasar Android:
+          - Manifest dan Resources: java/dasar-android/manifest-dan-resources.md
+          - Activity dan Lifecycle: java/dasar-android/activity-dan-lifecycle.md
+          - Intent: java/dasar-android/intent.md
+          - Izin Aplikasi: java/dasar-android/izin-aplikasi.md
+          - "Service, Receiver, dan Notifikasi": java/dasar-android/service-receiver-notifikasi.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

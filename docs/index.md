@@ -140,11 +140,11 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 
     **10.2 Dasar Android**
 
-    - 10.2.1 Manifest dan resources
-    - 10.2.2 Activity dan lifecycle
-    - 10.2.3 Intent
-    - 10.2.4 Izin aplikasi
-    - 10.2.5 Service, receiver, dan notifikasi
+    - 10.2.1 [Manifest dan resources](java/dasar-android/manifest-dan-resources.md)
+    - 10.2.2 [Activity dan lifecycle](java/dasar-android/activity-dan-lifecycle.md)
+    - 10.2.3 [Intent](java/dasar-android/intent.md)
+    - 10.2.4 [Izin aplikasi](java/dasar-android/izin-aplikasi.md)
+    - 10.2.5 [Service, receiver, dan notifikasi](java/dasar-android/service-receiver-notifikasi.md)
 
     **10.3 Tampilan**
 

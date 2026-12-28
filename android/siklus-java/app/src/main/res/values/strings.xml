@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Siklus Java</string>
+    <string name="biasa">Hitungan biasa: %1$d</string>
+    <string name="disimpan">Hitungan disimpan: %1$d</string>
+    <string name="tambah">Tambah</string>
+    <string name="tutup">Tutup layar</string>
+</resources>

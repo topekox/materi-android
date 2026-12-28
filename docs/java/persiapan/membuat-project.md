@@ -167,7 +167,7 @@ Lewat terminal, dari folder proyek:
 
 Ketuk **Sapa** tiga kali, lalu putar HP. Teksnya kembali menjadi "Halo dari Java!".
 
-Itu bukan kesalahanmu. Saat layar diputar, Android membuang Activity lama dan membuat yang baru, sehingga `jumlahSapaan` mulai lagi dari 0. Alasan dan cara mengatasinya dibahas di Activity dan lifecycle (10.2).
+Itu bukan kesalahanmu. Saat layar diputar, Android membuang Activity lama dan membuat yang baru, sehingga `jumlahSapaan` mulai lagi dari 0. Alasan dan cara mengatasinya dibahas di [Activity dan lifecycle](../dasar-android/activity-dan-lifecycle.md).
 
 ## Kalau ada masalah
 

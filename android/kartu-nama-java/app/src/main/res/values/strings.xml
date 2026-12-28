@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Kartu Nama</string>
+    <string name="nama" translatable="false">Budi Santoso</string>
+    <string name="sapaan">Halo, saya %1$s!</string>
+    <string name="pekerjaan">Pengembang Android</string>
+    <string name="foto_profil">Gambar profil</string>
+    <string name="tambah">Tambah satu tahun</string>
+    <plurals name="pengalaman">
+        <item quantity="other">%1$d tahun pengalaman</item>
+    </plurals>
+</resources>
