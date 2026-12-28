@@ -174,7 +174,7 @@ Test ini memakai Room sungguhan di memori dan server tiruan:
 - Tulis kapan data terakhir diperbarui.
 - Perubahan data tetap membutuhkan server.
 
-Sub-bab 10.6 selesai. Berikutnya, 10.7 Firebase, masih disusun. Sementara itu, lihat [daftar isi bab ini](../index.md).
+Sub-bab 10.6 selesai. Berikutnya, [Menghubungkan aplikasi ke Firebase](../firebase/menghubungkan-firebase.md).
 
 ## Kode lengkap
 

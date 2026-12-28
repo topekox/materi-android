@@ -180,6 +180,12 @@ nav:
           - "Menangani Loading dan Error": java/rest-api/loading-dan-error.md
           - "Menampilkan Gambar dari Internet": java/rest-api/gambar-dari-internet.md
           - "Menyimpan Data API untuk Dipakai Offline": java/rest-api/data-offline.md
+      - Firebase:
+          - "Menghubungkan Aplikasi ke Firebase": java/firebase/menghubungkan-firebase.md
+          - "Authentication: Daftar dan Masuk": java/firebase/authentication.md
+          - "Realtime Database: Kabar Bersama": java/firebase/realtime-database.md
+          - "Cloud Storage: Foto di Dalam Kabar": java/firebase/cloud-storage.md
+          - "Push Notification: Pengumuman RT": java/firebase/push-notification.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

@@ -182,11 +182,11 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 
     **10.7 Firebase**
 
-    - 10.7.1 Menghubungkan aplikasi ke Firebase
-    - 10.7.2 Authentication
-    - 10.7.3 Realtime Database
-    - 10.7.4 Cloud Storage
-    - 10.7.5 Push notification
+    - 10.7.1 [Menghubungkan aplikasi ke Firebase](java/firebase/menghubungkan-firebase.md)
+    - 10.7.2 [Authentication](java/firebase/authentication.md)
+    - 10.7.3 [Realtime Database](java/firebase/realtime-database.md)
+    - 10.7.4 [Cloud Storage](java/firebase/cloud-storage.md)
+    - 10.7.5 [Push notification](java/firebase/push-notification.md)
 
     **10.8 Pengujian dan rilis**
 

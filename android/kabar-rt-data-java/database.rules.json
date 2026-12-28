@@ -1,0 +1,17 @@
+{
+  "rules": {
+    "kabar": {
+      ".read": "auth !== null",
+      "$id": {
+        ".write": "auth !== null && (!data.exists() || data.child('uid').val() === auth.uid)",
+        ".validate": "newData.hasChildren(['uid', 'nama', 'judul', 'isi', 'waktu'])",
+        "uid": { ".validate": "newData.val() === auth.uid" },
+        "nama": { ".validate": "newData.val() === auth.token.name" },
+        "judul": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 60" },
+        "isi": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 500" },
+        "waktu": { ".validate": "newData.val() === now" },
+        "$lainnya": { ".validate": false }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Kabar RT</string>
+    <string name="proyek_firebase">Proyek Firebase</string>
+    <string name="belum_diperiksa">Belum diperiksa</string>
+    <string name="memeriksa">Memeriksa…</string>
+    <string name="terhubung">Terhubung ke Firebase</string>
+    <string name="tidak_terhubung">Tidak bisa terhubung. Periksa internet.</string>
+    <string name="periksa">Periksa koneksi</string>
+</resources>

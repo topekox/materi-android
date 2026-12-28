@@ -62,11 +62,11 @@ Membuat aplikasi Android dengan Java, dari proyek pertama sampai rilis. Cocok ka
 
 ## 10.7 Firebase
 
-- Menghubungkan aplikasi ke Firebase
-- Authentication
-- Realtime Database
-- Cloud Storage
-- Push notification
+- [Menghubungkan aplikasi ke Firebase](firebase/menghubungkan-firebase.md)
+- [Authentication](firebase/authentication.md)
+- [Realtime Database](firebase/realtime-database.md)
+- [Cloud Storage](firebase/cloud-storage.md)
+- [Push notification](firebase/push-notification.md)
 
 ## 10.8 Pengujian dan rilis
 
