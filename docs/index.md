@@ -103,6 +103,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 7.4 [Restoran: server REST API](proyek/restoran-server.md): membuat API sendiri dengan Ktor
     - 7.5 [Restoran: aplikasi pembeli](proyek/restoran-pembeli.md): menu bergambar, keranjang, dan status pesanan
     - 7.6 [Restoran: dapur dan kasir](proyek/restoran-dapur-dan-kasir.md): masuk dengan PIN, antrean masak, dan pembayaran
+    - 7.7 [Info gempa](proyek/info-gempa.md): peta gempa terbaru dari data BMKG
 
     [Buka halaman bab](proyek/index.md)
 

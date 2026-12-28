@@ -1,0 +1,107 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "1970b2f1d34fc713138904a27f3220e8",
+    "entities": [
+      {
+        "tableName": "gempa",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `jenis` TEXT NOT NULL, `waktu` INTEGER NOT NULL, `lintang` REAL NOT NULL, `bujur` REAL NOT NULL, `magnitudo` REAL NOT NULL, `kedalaman` INTEGER NOT NULL, `wilayah` TEXT NOT NULL, `potensi` TEXT, `dirasakan` TEXT, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "jenis",
+            "columnName": "jenis",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "waktu",
+            "columnName": "waktu",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lintang",
+            "columnName": "lintang",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "bujur",
+            "columnName": "bujur",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "magnitudo",
+            "columnName": "magnitudo",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "kedalaman",
+            "columnName": "kedalaman",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "wilayah",
+            "columnName": "wilayah",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "potensi",
+            "columnName": "potensi",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "dirasakan",
+            "columnName": "dirasakan",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "pembaruan",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`jenis` TEXT NOT NULL, `waktu` INTEGER NOT NULL, PRIMARY KEY(`jenis`))",
+        "fields": [
+          {
+            "fieldPath": "jenis",
+            "columnName": "jenis",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "waktu",
+            "columnName": "waktu",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "jenis"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '1970b2f1d34fc713138904a27f3220e8')"
+    ]
+  }
+}

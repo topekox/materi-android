@@ -8,3 +8,4 @@ Menggabungkan materi dari beberapa bab ke dalam aplikasi yang lebih besar.
 - [Restoran: server REST API](restoran-server.md): membuat API sendiri dengan Ktor
 - [Restoran: aplikasi pembeli](restoran-pembeli.md): menu bergambar, keranjang, dan status pesanan
 - [Restoran: dapur dan kasir](restoran-dapur-dan-kasir.md): masuk dengan PIN, antrean masak, dan pembayaran
+- [Info gempa](info-gempa.md): peta gempa terbaru dari data BMKG
