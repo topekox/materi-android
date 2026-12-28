@@ -196,7 +196,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
 
     **10.9 Proyek**
 
-    - 10.9.1 Buku utang
-    - 10.9.2 Pemesanan restoran
+    - 10.9.1 [Buku utang](java/proyek/buku-utang.md)
+    - 10.9.2 [Pemesanan restoran](java/proyek/pemesanan-restoran.md)
 
     [Buka halaman bab](java/index.md)

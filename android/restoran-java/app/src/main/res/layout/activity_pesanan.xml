@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".PesananActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/bilahAtas"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:navigationContentDescription="@string/kembali"
+        app:navigationIcon="@drawable/ic_kembali"
+        tools:title="Pesanan 1 · Meja 4" />
+
+    <TextView
+        android:id="@+id/teksMasalah"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="?attr/textAppearanceBodyMedium"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="8dp"
+        android:textColor="?attr/colorError"
+        android:visibility="gone"
+        tools:text="@string/tidak_terhubung"
+        tools:visibility="visible" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/teksStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceHeadlineMedium"
+                tools:text="Sedang dimasak" />
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/kemajuan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="16dp"
+                tools:max="5"
+                tools:progress="2" />
+
+            <TextView
+                android:id="@+id/teksIsi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBodyLarge"
+                android:lineSpacingMultiplier="1.2"
+                tools:text="2 × Nasi Goreng, Rp 50.000" />
+
+            <TextView
+                android:id="@+id/teksTotal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceTitleLarge"
+                android:layout_marginTop="16dp"
+                tools:text="Total Rp 56.000" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/tombolBatal"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/batalkan_pesanan" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

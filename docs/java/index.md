@@ -10,9 +10,6 @@ Membuat aplikasi Android dengan Java, dari proyek pertama sampai rilis. Cocok ka
 
     Untuk aplikasi baru tanpa kode Java lama, kami menyarankan jalur utama blog ini, mulai dari [Kotlin](../kotlin/index.md).
 
-!!! note "Sedang disusun"
-    Topik yang belum bertautan masih direncanakan dan bisa berubah.
-
 ## 10.1 Persiapan
 
 - [Membuat project Java](persiapan/membuat-project.md)
@@ -76,5 +73,5 @@ Membuat aplikasi Android dengan Java, dari proyek pertama sampai rilis. Cocok ka
 
 ## 10.9 Proyek
 
-- Buku utang
-- Pemesanan restoran
+- [Buku utang](proyek/buku-utang.md)
+- [Pemesanan restoran](proyek/pemesanan-restoran.md)

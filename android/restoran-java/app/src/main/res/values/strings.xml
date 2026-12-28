@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Restoran Java</string>
+    <string name="semua">Semua</string>
+    <string name="tambah">Tambah</string>
+    <string name="habis">Habis</string>
+    <string name="kurangi">Kurangi satu</string>
+    <string name="tambah_satu">Tambah satu</string>
+    <string name="tanda_kurang" translatable="false">−</string>
+    <string name="tanda_lebih" translatable="false">+</string>
+    <string name="lihat_keranjang">Lihat keranjang (%1$d) · %2$s</string>
+    <string name="keranjang">Keranjang</string>
+    <string name="kosong">Keranjangmu masih kosong.</string>
+    <string name="tambah_catatan">Tambah catatan</string>
+    <string name="catatan">Catatan untuk dapur</string>
+    <string name="nomor_meja">Nomor meja</string>
+    <string name="nomor_meja_contoh">Isi angka 1 sampai %1$d</string>
+    <string name="meja_terkunci">Dikirim untuk meja %1$d</string>
+    <string name="total">Total %1$s</string>
+    <string name="pesan">Pesan</string>
+    <string name="mengirim">Mengirim…</string>
+    <string name="kirim_ulang">Kirim ulang</string>
+    <string name="belum_pasti">Belum ada jawaban dari server, jadi pesananmu mungkin sudah masuk. Ketuk Kirim ulang untuk memastikan. Pesanannya tidak akan tercatat dua kali.</string>
+    <string name="simpan">Simpan</string>
+    <string name="batal">Batal</string>
+    <string name="kembali">Kembali</string>
+    <string name="riwayat">Pesananku</string>
+    <string name="riwayat_kosong">Belum ada pesanan.</string>
+    <string name="nomor_dan_meja">Pesanan %1$d · Meja %2$d</string>
+    <string name="isi_pesanan">%1$d × %2$s, %3$s</string>
+    <string name="isi_catatan">Catatan: %1$s</string>
+    <string name="pesanan_hilang">Pesanan ini sudah tidak ada di server</string>
+    <string name="batalkan_pesanan">Batalkan pesanan</string>
+    <string name="tanya_batal">Batalkan pesanan ini?</string>
+    <string name="ya_batalkan">Ya, batalkan</string>
+    <string name="tidak">Tidak</string>
+    <string name="status_baru">Menunggu dapur</string>
+    <string name="status_dimasak">Sedang dimasak</string>
+    <string name="status_siap">Siap diantar</string>
+    <string name="status_dihidangkan">Sudah dihidangkan</string>
+    <string name="status_lunas">Lunas</string>
+    <string name="status_dibatalkan">Dibatalkan</string>
+    <string name="tidak_terhubung">Tidak bisa terhubung ke server restoran.</string>
+    <string name="terlalu_lama">Server terlalu lama menjawab.</string>
+    <string name="jawaban_aneh">Jawaban server tidak bisa dibaca.</string>
+    <string name="server_bermasalah">Server sedang bermasalah (kode %1$d).</string>
+</resources>

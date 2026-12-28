@@ -190,6 +190,9 @@ nav:
           - Unit Test dengan JUnit: java/pengujian-dan-rilis/unit-test.md
           - UI Test dengan Espresso: java/pengujian-dan-rilis/ui-test.md
           - Build Rilis dan Tanda Tangan Aplikasi: java/pengujian-dan-rilis/build-rilis.md
+      - Proyek:
+          - Buku Utang: java/proyek/buku-utang.md
+          - Pemesanan Restoran: java/proyek/pemesanan-restoran.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Restoran" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Ikon status bar gelap di tema terang, dan terang di tema gelap. -->
+        <item name="android:windowLightStatusBar">?attr/isLightTheme</item>
+        <!-- Tanpa ini, tulisan di menu bilah atas menjadi huruf besar semua. -->
+        <item name="actionMenuTextAppearance">?attr/textAppearanceLabelLarge</item>
+    </style>
+</resources>
