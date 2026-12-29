@@ -1,0 +1,5 @@
+# Anotasi milik Guava (dibawa CameraX dan ML Kit) yang tidak dipakai saat aplikasi berjalan.
+-dontwarn com.google.j2objc.annotations.RetainedWith
+
+# ML Kit membuat kelas pendaftarannya lewat nama, jadi constructor-nya harus tetap ada.
+-keep class * implements com.google.firebase.components.ComponentRegistrar { <init>(); }

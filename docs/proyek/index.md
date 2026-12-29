@@ -9,3 +9,4 @@ Menggabungkan materi dari beberapa bab ke dalam aplikasi yang lebih besar.
 - [Restoran: aplikasi pembeli](restoran-pembeli.md): menu bergambar, keranjang, dan status pesanan
 - [Restoran: dapur dan kasir](restoran-dapur-dan-kasir.md): masuk dengan PIN, antrean masak, dan pembayaran
 - [Info gempa](info-gempa.md): peta gempa terbaru dari data BMKG
+- [Absensi dengan kamera](absensi.md): kamera, deteksi wajah, dan pemeriksaan kedip

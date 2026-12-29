@@ -104,6 +104,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 7.5 [Restoran: aplikasi pembeli](proyek/restoran-pembeli.md): menu bergambar, keranjang, dan status pesanan
     - 7.6 [Restoran: dapur dan kasir](proyek/restoran-dapur-dan-kasir.md): masuk dengan PIN, antrean masak, dan pembayaran
     - 7.7 [Info gempa](proyek/info-gempa.md): peta gempa terbaru dari data BMKG
+    - 7.8 [Absensi dengan kamera](proyek/absensi.md): kamera, deteksi wajah, dan pemeriksaan kedip
 
     [Buka halaman bab](proyek/index.md)
 

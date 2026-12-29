@@ -127,6 +127,7 @@ nav:
       - "Restoran: Aplikasi Pembeli": proyek/restoran-pembeli.md
       - "Restoran: Dapur dan Kasir": proyek/restoran-dapur-dan-kasir.md
       - "Info Gempa": proyek/info-gempa.md
+      - "Absensi dengan Kamera": proyek/absensi.md
   - Rilis:
       - rilis/index.md
       - Pengujian Aplikasi: rilis/pengujian.md

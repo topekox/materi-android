@@ -230,9 +230,9 @@ Catatan:
 - Cloud Storage memakai emulator Firebase seperti 6.7, karena server aslinya membutuhkan Blaze.
 - Sebelum menulis 10.4.4 dan 10.5.4, pastikan di dokumentasi resmi versi Hilt dan Room yang mendukung Java. Room 3 diduga hanya untuk Kotlin (belum dicek), jadi kemungkinan memakai Room 2.x.
 
-## Rencana 7.8 dan 7.9: Absensi dengan wajah (disetujui 2026-12-28, ditunda pengguna 2026-12-28)
+## Rencana 7.8 dan 7.9: Absensi dengan wajah (disetujui 2026-12-28; artikel 7.8 selesai ditulis 2026-12-29, 7.9 belum dimulai)
 
-- **Tunggakan 7.8:** aplikasi `android/absensi` sudah jadi (10 unit test lolos, versi rilis berjalan di emulator), tetapi belum di-commit dan artikelnya belum ditulis. Sisa: uji kedip, foto wajah, kacamata, dan cahaya redup di HP asli pengguna (minta izin sebelum memasang); sesuaikan batas di `PemeriksaKedip.kt`; uji absen sampai tersimpan, Riwayat berisi, dan posisi mendatar; lalu tulis artikelnya. Jangan dilanjutkan sebelum diminta.
+- Pengujian 7.8 (`docs/proyek/absensi.md`): versi debug diuji di HP asli pengguna (Infinix NOTE 50 Pro, Android 16, 2026-12-29) tanpa mengubah batas di `PemeriksaKedip.kt`. Kacamata belum diuji. Sesudahnya letak oval diperbaiki (dulu tertutup petunjuk saat mendatar) dan hanya diperiksa di emulator. Untuk screenshot, kamera depan emulator dijalankan dengan `-camera-front emulated` (tunggu sekitar 8 detik sampai gambarnya muncul), dan jam absennya diisi langsung ke database lewat `run-as`, karena kedipan tidak bisa ditiru di emulator.
 - Temuan 7.8: ML Kit menambahkan izin internet (dibuang di manifest dengan `tools:node="remove"`). Versi rilis butuh `app/src/main/keepRules/aturan.keep` dan `@Keep` pada enum yang dipakai di rute Navigation. Uji rilis memakai kamera emulator (`-camera-front emulated`).
 
 - 7.8 Absensi: kamera dan deteksi wajah (`android/absensi`, package `id.belajarandroid.absensi`): kelola karyawan, CameraX dengan bingkai oval, ML Kit (hanya menemukan wajah), pemeriksaan kedip, absen masuk dan pulang tanpa catatan ganda, dan riwayat per tanggal. Tidak ada foto yang disimpan.
