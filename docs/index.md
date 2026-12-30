@@ -47,6 +47,7 @@ Klik nama bab untuk membuka atau menutup daftar sub-babnya. Sub-bab yang bertaut
     - 3.6 [Intent, termasuk membuka aplikasi email dan telepon](dasar-android/intent.md)
     - 3.7 [Izin aplikasi](dasar-android/izin-aplikasi.md)
     - 3.8 [Service, receiver, dan notifikasi](dasar-android/service-receiver-notifikasi.md)
+    - 3.9 [Mengganti ikon aplikasi](dasar-android/mengganti-ikon-aplikasi.md)
     - Proyek mini: [**Pengingat sederhana**](dasar-android/proyek-pengingat-sederhana.md)
 
     [Buka halaman bab](dasar-android/index.md)

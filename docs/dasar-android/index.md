@@ -10,6 +10,7 @@ Cara kerja aplikasi Android dan bagian-bagian penyusunnya.
 - [Intent, termasuk membuka aplikasi email dan telepon](intent.md)
 - [Izin aplikasi](izin-aplikasi.md)
 - [Service, receiver, dan notifikasi](service-receiver-notifikasi.md)
+- [Mengganti ikon aplikasi](mengganti-ikon-aplikasi.md)
 
 ## Proyek mini
 

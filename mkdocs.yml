@@ -86,6 +86,7 @@ nav:
       - Intent: dasar-android/intent.md
       - Izin Aplikasi: dasar-android/izin-aplikasi.md
       - Service, Receiver, dan Notifikasi: dasar-android/service-receiver-notifikasi.md
+      - Mengganti Ikon Aplikasi: dasar-android/mengganti-ikon-aplikasi.md
       - "Proyek Mini: Pengingat Sederhana": dasar-android/proyek-pengingat-sederhana.md
   - Jetpack Compose:
       - compose/index.md

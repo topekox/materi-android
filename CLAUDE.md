@@ -60,6 +60,7 @@ Kotak peringatan "Material for MkDocs reaches end of life" saat build adalah pen
 - Proyek contoh Intent (3.6): `android/info-toko`, package `id.belajarandroid.toko`.
 - Proyek contoh Izin aplikasi (3.7): `android/hitung-kontak`, package `id.belajarandroid.kontak`.
 - Proyek contoh Service, receiver, dan notifikasi (3.8): `android/timer-teh`, package `id.belajarandroid.timer`.
+- Proyek contoh Mengganti ikon aplikasi (3.9, permintaan pengguna 2026-12-30): `android/kenalan-ikon`, salinan `kenalan` (package sama). Lapis `monochrome` memakai gambar khusus, karena gambar depannya kehilangan wajah di ikon bertema. Laci aplikasi emulator dibuka dengan `input keyevent 284`, lalu gulir sedikit supaya keyboard-nya hilang; tombol kembali menutup lacinya. Langkah wizard Image Asset ditulis dari dokumentasi, belum dijalankan.
 - Proyek mini Bab 3, Pengingat sederhana: `android/pengingat`, package `id.belajarandroid.pengingat`.
 - Proyek contoh Composable dan preview (4.2): `android/menu-kedai`, package `id.belajarandroid.kedai`. Versi Layout (4.3): `android/menu-kedai-layout`, dengan `ContohLayout.kt` untuk preview konsep.
 - Proyek contoh Komponen dasar dan input (4.4): `android/form-pesanan`, package `id.belajarandroid.pesanan`.

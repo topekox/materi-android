@@ -296,7 +296,7 @@ Kita membuat ikon vektor sederhana. Klik kanan `drawable`, pilih **New → Drawa
 
 ### Drawable dan mipmap
 
-Folder `mipmap` khusus untuk ikon aplikasi. Ada beberapa folder dengan akhiran seperti `hdpi` dan `xxhdpi`, masing-masing untuk kerapatan layar yang berbeda. Untuk mengganti ikon aplikasi, klik kanan `res`, lalu pilih **New → Image Asset**. Android Studio membuat semua ukurannya untukmu.
+Folder `mipmap` khusus untuk ikon aplikasi. Ada beberapa folder dengan akhiran seperti `hdpi` dan `xxhdpi`, masing-masing untuk kerapatan layar yang berbeda. Untuk mengganti ikon aplikasi, klik kanan `res`, lalu pilih **New → Image Asset**. Android Studio membuat semua ukurannya untukmu. Langkah lengkapnya ada di [Mengganti Ikon Aplikasi](mengganti-ikon-aplikasi.md).
 
 ## Memakai resource di Compose
 

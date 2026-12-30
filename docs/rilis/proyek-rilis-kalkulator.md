@@ -38,7 +38,7 @@ Klik **Sync Now**, lalu **Build > Make Project** sekali, supaya `BuildConfig` di
 
 ## 2. Ikon sendiri
 
-Sejak Android 8, ikon terdiri dari dua lapis: **latar** dan **gambar depan**. HP memotongnya menjadi lingkaran, kotak tumpul, atau bentuk lain, sesuai mereknya.
+Sejak Android 8, ikon terdiri dari dua lapis: **latar** dan **gambar depan**. HP memotongnya menjadi lingkaran, kotak tumpul, atau bentuk lain, sesuai mereknya. Penjelasan rincinya ada di [Mengganti Ikon Aplikasi](../dasar-android/mengganti-ikon-aplikasi.md).
 
 ```text
 108 dp  seluruh kanvas, tepinya bisa terpotong
