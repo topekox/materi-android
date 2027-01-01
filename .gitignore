@@ -8,3 +8,6 @@ venv-freeze.txt
 # Hasil build ekstensi Java di VS Code
 android/halo-android/latihan-kotlin/bin/
 android/restoran-server/bin/
+
+# File bawaan macOS
+.DS_Store
