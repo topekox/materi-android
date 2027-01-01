@@ -343,7 +343,9 @@ Setelah tersambung lagi dan **Kirim** diketuk sekali lagi, isi database tetap sa
     Satu database punya satu file rules. Kalau proyekmu sudah dipakai aplikasi lain, misalnya Buku Tamu dari Bab 6, tambahkan cabang `kabar` di sebelah aturan yang sudah ada. Jangan mengganti seluruh isinya.
 
 !!! success "Yang sudah kami uji"
-    Semua percobaan di atas dijalankan dengan emulator Firebase, termasuk kode yang sudah dikecilkan seperti versi rilis. Rules `kabar` belum kami pasang di server asli.
+    Semua percobaan di atas dijalankan dengan emulator Firebase, termasuk kode yang sudah dikecilkan seperti versi rilis.
+
+    Versi rilisnya juga kami coba di server asli dengan satu akun di emulator Android: masuk, mengirim kabar, membuka ulang aplikasi, lalu menghapus kabarnya. Rules `kabar` dipasang bersama rules Buku Tamu dan Game Kuis. Yang belum kami coba di sana: dua HP dengan akun berbeda.
 
 ## Kalau ada masalah
 

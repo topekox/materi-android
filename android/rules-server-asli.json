@@ -1,0 +1,48 @@
+{
+  "rules": {
+    "pesan": {
+      ".read": "auth !== null",
+      ".indexOn": "uid",
+      "$id": {
+        ".write": "auth !== null && (!data.exists() || (data.child('uid').val() === auth.uid && !newData.exists()))",
+        ".validate": "newData.hasChildren(['uid', 'nama', 'isi', 'waktu'])",
+        "uid": { ".validate": "newData.val() === auth.uid" },
+        "nama": { ".validate": "newData.val() === auth.token.name" },
+        "isi": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 300" },
+        "waktu": { ".validate": "newData.val() === now" },
+        "$lainnya": { ".validate": false }
+      }
+    },
+    "kuis": {
+      "soal": {
+        ".read": "auth !== null"
+      },
+      "skor": {
+        ".read": "auth !== null",
+        ".indexOn": "skor",
+        "$uid": {
+          ".write": "auth !== null && auth.uid === $uid",
+          ".validate": "newData.hasChildren(['nama', 'skor', 'waktu'])",
+          "nama": { ".validate": "newData.val() === auth.token.name" },
+          "skor": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1750 && newData.val() % 5 === 0 && (!data.exists() || newData.val() > data.val())" },
+          "waktu": { ".validate": "newData.val() === now" },
+          "$lainnya": { ".validate": false }
+        }
+      }
+    },
+    "kabar": {
+      ".read": "auth !== null",
+      "$id": {
+        ".write": "auth !== null && (!data.exists() || data.child('uid').val() === auth.uid)",
+        ".validate": "newData.hasChildren(['uid', 'nama', 'judul', 'isi', 'waktu'])",
+        "uid": { ".validate": "newData.val() === auth.uid" },
+        "nama": { ".validate": "newData.val() === auth.token.name" },
+        "judul": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 60" },
+        "isi": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 500" },
+        "waktu": { ".validate": "newData.val() === now" },
+        "foto": { ".validate": "newData.isBoolean()" },
+        "$lainnya": { ".validate": false }
+      }
+    }
+  }
+}

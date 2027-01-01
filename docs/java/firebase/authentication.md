@@ -311,7 +311,7 @@ Setelah aplikasinya siap dipakai orang lain:
 3. Ubah `emulatorFirebase` menjadi `false`, atau jalankan versi rilis.
 
 !!! success "Yang sudah kami uji"
-    Semua langkah di atas dijalankan di emulator Android dengan emulator Firebase, dan versi rilisnya terbuka tanpa masalah. Proyek Java ini belum kami coba mendaftar di server asli. Layanan yang sama sudah dipakai di server asli oleh [versi Kotlin-nya](../../api-firebase/authentication.md).
+    Semua langkah di atas dijalankan di emulator Android dengan emulator Firebase, dan versi rilisnya terbuka tanpa masalah. Di server asli, kami sudah mencoba **masuk** dengan akun yang ada, memakai versi rilis dari proyek lanjutannya di 10.7.3. Mendaftar akun baru dari proyek Java ini belum kami coba di sana; [versi Kotlin-nya](../../api-firebase/authentication.md) sudah.
 
 ## Kalau ada masalah
 
